@@ -73,6 +73,7 @@ export function LibraryPage() {
   const text = params.get('q') ?? (proto === 'vazio' ? 'subida no caixote com mochila' : '');
   const equipFilter = (params.get('equip') ?? (proto === 'filtro' ? 'dumbbells' : null)) as EquipmentFilterId | null;
   const [picked, setPicked] = useState<string[]>(() => (proto === 'lista' || proto === 'filtro' ? ['one-arm-dumbbell-row', 'dumbbell-pullover'] : []));
+  const [swapPick, setSwapPick] = useState<string | null>(null);
   const workout = useQuery({ queryKey: keys.workout(ctx.swap?.workoutId ?? ''), queryFn: ({ signal }) => uc.getWorkout(ctx.swap!.workoutId, { signal }), enabled: !!ctx.swap });
   const swapping = ctx.swap && workout.data ? workout.data.exercises[ctx.swap.index] : undefined;
   const search = useQuery({
@@ -117,6 +118,8 @@ export function LibraryPage() {
     await add.mutateAsync([ctx.add, chosen]);
     navigate(backHref(ctx, keep));
   };
+  // Swap: one choice (radio) confirmed by "Trocar"; the prototype state starts on the first suggestion.
+  const swapChoice = (search.data ?? []).find((e) => e.exerciseId === (swapPick ?? (proto === 'trocar' ? shown[0]?.exerciseId : undefined)));
   const pickSwap = async (x: ExerciseSummary) => {
     if (!workout.data || !ctx.swap) return;
     const next = workout.data.exercises.map((e, i) => (i === ctx.swap!.index ? swapExercise(e, x) : e));
@@ -140,6 +143,14 @@ export function LibraryPage() {
             <div className="tp-dock">
               <button type="button" className="mfp-button mfp-button--primary mfp-button--lg" disabled={chosen.length === 0} onClick={() => void confirmAdd()}>
                 {dayName ? t.exercises.addCountToDay(chosen.length, dayName) : t.exercises.addCount(chosen.length)}
+              </button>
+            </div>
+          </ActionDock>
+        ) : ctx.swap ? (
+          <ActionDock aria-label={t.common.mainAction} role="group">
+            <div className="tp-dock">
+              <button type="button" className="mfp-button mfp-button--primary mfp-button--lg" disabled={!swapChoice} onClick={() => swapChoice && void pickSwap(swapChoice)}>
+                {t.workouts.swap}
               </button>
             </div>
           </ActionDock>
@@ -204,10 +215,10 @@ export function LibraryPage() {
                   <ExerciseArt equipment={e.equipment} className="bl-art" />
                 </span>
                 {ctx.swap ? (
-                  <button type="button" className="mfp-list-item__content bl-pick" onClick={() => void pickSwap(e)} style={{ textAlign: 'left', background: 'none', border: 0, padding: 0, font: 'inherit', color: 'inherit', cursor: 'pointer' }}>
+                  <label className="mfp-list-item__content bl-pick" htmlFor={`bl-swap-${e.exerciseId}`} style={{ cursor: 'pointer' }}>
                     <span className="mfp-list-item__title">{e.name}</span>
                     <span className="mfp-list-item__meta">{exerciseMeta(e)}</span>
-                  </button>
+                  </label>
                 ) : (
                   <Link className="mfp-list-item__content" to={detailHref(e.exerciseId)} style={{ textDecoration: 'none', color: 'inherit' }}>
                     <span className="mfp-list-item__title">{e.name}</span>
@@ -216,6 +227,7 @@ export function LibraryPage() {
                 )}
                 <span className="mfp-list-item__trailing" style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
                   {e.origin === 'family' ? <Badge tone="module-saude">{t.exercises.familyBadge}</Badge> : null}
+                  {ctx.swap ? <input className="bl-check" id={`bl-swap-${e.exerciseId}`} type="radio" name="bl-swap" aria-label={t.exercises.select(e.name)} checked={swapChoice?.exerciseId === e.exerciseId} onChange={() => setSwapPick(e.exerciseId)} /> : null}
                   {ctx.add ? <input className="bl-check" type="checkbox" aria-label={t.exercises.select(e.name)} checked={picked.includes(e.exerciseId)} onChange={() => toggle(e.exerciseId)} /> : null}
                 </span>
               </div>

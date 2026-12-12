@@ -9,8 +9,8 @@ import { useQuery } from '@tanstack/react-query';
 import { useEffect, useMemo, useRef, useState, type DragEvent, type ReactNode } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
 import type { PlanOverview } from '../../../application/library-use-cases.ts';
-import { useLibraryUseCases, useProtoState, useSessionUseCases } from '../../../di/workouts-dependencies.tsx';
-import { blocksOf, cycleCount, makeSuperset, moveCyclePosition, moveExercise, moveExerciseTo, newWorkoutExercise, nextInWeek, removeExercise, supersetRestSeconds, swapExercise, undoSuperset, weekOf, WEEKDAYS, workoutMuscles } from '../../../domain/plan.ts';
+import { useLibraryUseCases, useProtoState, useProtoTyped, useSessionUseCases } from '../../../di/workouts-dependencies.tsx';
+import { blocksOf, cycleCount, editedMinutes, estimateMinutes, makeSuperset, moveCyclePosition, moveExercise, moveExerciseTo, newWorkoutExercise, nextInWeek, removeExercise, supersetRestSeconds, swapExercise, undoSuperset, weekOf, WEEKDAYS, workoutMuscles } from '../../../domain/plan.ts';
 import { doneExerciseCount, type ActiveSession } from '../../../domain/session.ts';
 import type { ExerciseSummary, Household, Member, Plan, PlanDay, Weekday, Workout, WorkoutExercise } from '../../../domain/workouts.ts';
 import { BodyMapIcon, ClockIcon, ExerciseArt, HandleIcon, LinkIcon, LoadState, MembersHeader, MoreIcon, PlanIcon, PlusIcon, SearchIcon, TrashIcon, EditIcon, CopyIcon, keys, memberParam, nameOf, toneOf, useCommand, useHousehold, useMember, withParams, WorkoutsTopBar } from './library-common.tsx';
@@ -50,8 +50,9 @@ function planMeta(plan: Plan, view: PlanOverview, household: Household, member: 
     const workouts = countText(c.workouts, t.workouts.countWorkoutsOne, t.workouts.countWorkouts);
     const rests = countText(c.rests, t.workouts.countRestsOne, t.workouts.countRests);
     const next = view.view.next;
-    if (builtBy) return dot(t.workouts.planByStructure, t.workouts.workoutsAndRests(workouts, rests), t.workouts.builtBy(builtBy.displayName));
-    return dot(t.workouts.planByStructure, t.workouts.cycleSummary(c.days, workouts, rests), next && next.position != null ? t.workouts.nextRef(t.workouts.dayWithName(next.position + 1, next.workoutName)) : null);
+    const nextRef = next && next.position != null ? t.workouts.nextRef(t.workouts.dayWithName(next.position + 1, next.workoutName)) : null;
+    if (builtBy) return dot(t.workouts.planByStructure, t.workouts.workoutsAndRests(workouts, rests), t.workouts.builtBy(builtBy.displayName), nextRef);
+    return dot(t.workouts.planByStructure, t.workouts.cycleSummary(c.days, workouts, rests), nextRef);
   }
   const n = (plan.days ?? []).filter((d) => d.workoutId).length;
   return dot(t.workouts.planByWeekday, countText(n, t.workouts.countWorkoutsOne, t.workouts.countWorkouts), builtBy ? t.workouts.builtBy(builtBy.displayName) : null, weeklyNext ? t.workouts.nextRef(weeklyWhen(weeklyNext)) : null);
@@ -492,7 +493,7 @@ export function PlanPage() {
       </Sheet>
       <Dialog
         open={overlay?.kind === 'deleteWorkout'}
-        title={t.workouts.deleteWorkout}
+        title={t.workouts.deleteTitle(workout?.name ?? '')}
         body={t.workouts.deleteWorkoutBody}
         onClose={close}
         actions={
@@ -621,7 +622,11 @@ function DayNumber(props: { readonly n: number; readonly small?: string }) {
 }
 
 /** Exercises of the day: single exercises and supersets (one block that moves together), each with its menu. */
-function DayExercises(props: { readonly exercises: ReadonlyArray<WorkoutExercise>; readonly onMenu: (index: number) => void; readonly onUndo: (group: number) => void; readonly onMove: (from: number, to: number) => void }) {
+/**
+ * `flat` (the workout form): one row per exercise, supersets are made and undone in the day view; `plainArt`: the
+ * generic art of the form instead of the equipment's.
+ */
+function DayExercises(props: { readonly exercises: ReadonlyArray<WorkoutExercise>; readonly onMenu: (index: number) => void; readonly onUndo: (group: number) => void; readonly onMove: (from: number, to: number) => void; readonly flat?: boolean; readonly plainArt?: boolean }) {
   const { exercises } = props;
   const [drag, setDrag] = useState<number | null>(null);
   const row = (i: number, handle: boolean) => {
@@ -634,7 +639,7 @@ function DayExercises(props: { readonly exercises: ReadonlyArray<WorkoutExercise
         {...(handle ? { draggable: true, onDragStart: () => setDrag(i), onDragOver: (ev: DragEvent) => ev.preventDefault(), onDrop: (ev: DragEvent) => { ev.preventDefault(); if (drag !== null) props.onMove(drag, i); setDrag(null); } } : {})}
       >
         {handle ? <HandleIcon /> : null}
-        <ExerciseArt equipment={e.equipment} />
+        <ExerciseArt equipment={props.plainArt ? 'barbell' : e.equipment} />
         <span>
           <p className="tp-ex__name">{e.exerciseName}</p>
           <p className="tp-ex__target">{target(e)}</p>
@@ -647,7 +652,7 @@ function DayExercises(props: { readonly exercises: ReadonlyArray<WorkoutExercise
   };
   return (
     <ul className="tp-ex" aria-label={t.workouts.dayExercises}>
-      {blocksOf(exercises).map((block) => {
+      {(props.flat ? exercises.map((_, i) => [i]) : blocksOf(exercises)).map((block) => {
         if (block.length === 1) return row(block[0]!, true);
         const members = block.map((i) => exercises[i]!);
         const group = members[0]!.supersetGroup!;
@@ -784,7 +789,8 @@ function WeeklySheet(props: { readonly open: boolean; readonly plan: Plan | null
 }
 
 function CreatePlanDialog(props: { readonly open: boolean; readonly onClose: () => void; readonly onCreate: (name: string, model: 'cycle' | 'weekly') => void }) {
-  const [name, setName] = useState('');
+  const typed = useProtoTyped();
+  const [name, setName] = useState(typed);
   const [model, setModel] = useState<'cycle' | 'weekly'>('cycle');
   const [error, setError] = useState(false);
   const ok = name.trim().length >= 1 && name.trim().length <= 60;
@@ -805,8 +811,11 @@ function CreatePlanDialog(props: { readonly open: boolean; readonly onClose: () 
         </>
       }
     >
-      <div className="tp-sets-sheet">
-        <Field label={t.common.name} value={name} onChange={(e) => setName(e.target.value)} {...(error && !ok ? { error: t.common.nameInvalid } : {})} />
+      <Field label={t.common.name} value={name} onChange={(e) => setName(e.target.value)} {...(error && !ok ? { error: t.common.nameInvalid } : {})} />
+      <div>
+        <p className="mfp-field__label" aria-hidden="true" style={{ margin: '0 0 8px' }}>
+          {t.workouts.planModel}
+        </p>
         <SegmentedControl mode="radio" label={t.workouts.planModel} value={model} onChange={setModel} items={[{ id: 'cycle', label: t.workouts.planByStructure }, { id: 'weekly', label: t.workouts.planByWeekday }]} />
       </div>
     </Dialog>
@@ -871,7 +880,11 @@ export function WorkoutEditPage() {
   const create = useCommand(uc.createWorkout);
   const save = useCommand(uc.saveExercises);
   const remove = useCommand(uc.deleteWorkout);
+  const proto = useProtoState();
 
+  useEffect(() => {
+    if (proto === 'excluirTreino' && workoutId) setOverlay({ kind: 'deleteWorkout' });
+  }, [proto, workoutId]);
   useEffect(() => {
     if (editing.data && exercises === null) {
       setName(editing.data.name);
@@ -905,23 +918,37 @@ export function WorkoutEditPage() {
       form
       gap={5}
       aria-labelledby="we-title"
-      topBar={<WorkoutsTopBar overline={member.kind === 'dependent' && hh.viewerKind !== 'dependent' ? t.health.overlineMember(member.displayName) : t.exercises.title === '' ? '' : t.health.overlineWorkouts} title={<span id="we-title">{workoutId ? t.workouts.editTitle : t.workouts.newWorkout}</span>} back={withParams(ROOT, { ...keep, ...(workoutId ? { workout: workoutId } : {}) })} />}
+      topBar={
+        <WorkoutsTopBar
+          overline={editing.data ? editing.data.name : member.kind === 'dependent' && hh.viewerKind !== 'dependent' ? t.health.overlineMember(member.displayName) : t.health.overlineWorkouts}
+          title={<span id="we-title">{workoutId ? t.workouts.editTitle : t.workouts.newWorkout}</span>}
+          back={withParams(ROOT, { ...keep, ...(workoutId ? { workout: workoutId } : {}) })}
+          actions={
+            <Link to={addHref} className={iconButtonClass()} aria-label={t.workouts.libraryLabel}>
+              <SearchIcon />
+            </Link>
+          }
+        />
+      }
       dock={
-        overlay ? undefined : (
-          <ActionDock aria-label={t.common.mainAction} role="group">
-            <div className="tp-dock">
-              <button type="button" className="mfp-button mfp-button--primary mfp-button--lg" onClick={() => void submit()}>
-                {t.common.save}
-              </button>
-            </div>
-          </ActionDock>
-        )
+        <ActionDock aria-label={t.common.mainAction} role="group">
+          <div className="tp-dock">
+            <button type="button" className="mfp-button mfp-button--primary mfp-button--lg" onClick={() => void submit()}>
+              {t.common.save}
+            </button>
+          </div>
+        </ActionDock>
       }
     >
       <div className="tp-editor">
         <Field label={t.workouts.workoutName} value={name} maxLength={80} onChange={(e) => setName(e.target.value)} {...(errors.name ? { error: t.common.nameInvalid } : {})} />
         {list_.length ? (
-          <DayExercises exercises={list_} onMenu={(index) => setOverlay({ kind: 'actions', index })} onUndo={(g) => setExercises(undoSuperset(list_, g))} onMove={(from, to) => setExercises(moveExerciseTo(list_, from, to))} />
+          <DayExercises flat plainArt exercises={list_} onMenu={(index) => setOverlay({ kind: 'actions', index })} onUndo={(g) => setExercises(undoSuperset(list_, g))} onMove={(from, to) => setExercises(moveExerciseTo(list_, from, to))} />
+        ) : null}
+        {list_.length ? (
+          <p className="mfp-text-body-sm mfp-text-secondary" style={{ margin: 0 }}>
+            {t.workouts.estimatedDuration(duration(editing.data ? editedMinutes(editing.data, list_) : estimateMinutes(list_)))}
+          </p>
         ) : null}
         {errors.exercises && list_.length === 0 ? (
           <p className="mfp-field__error" role="alert" style={{ margin: 0 }}>
@@ -993,7 +1020,7 @@ export function WorkoutEditPage() {
       />
       <Dialog
         open={overlay?.kind === 'deleteWorkout'}
-        title={t.workouts.deleteWorkout}
+        title={t.workouts.deleteTitle(name)}
         body={t.workouts.deleteWorkoutBody}
         onClose={close}
         actions={

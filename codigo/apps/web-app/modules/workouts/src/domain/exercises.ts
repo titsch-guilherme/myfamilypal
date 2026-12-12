@@ -139,14 +139,15 @@ export function similarityTier(exercise: ExerciseSummary, source: ExerciseSummar
 /**
  * Search of the library (RN-SAU-EXERCICIO-004): name and synonyms without accents or case; muscle (primary or
  * secondary) and equipment filters; exact match first, then the ones the member used (most recent first), then
- * alphabetical. In a swap, the similarity tiers come before (and same equipment first inside the first tier).
+ * alphabetical. In a swap, the similarity tiers (and same equipment first inside the first tier), then alphabetical.
  */
 export function searchLibrary<T extends SearchableExercise>(all: ReadonlyArray<T>, query: LibraryQuery, locale: Locale): T[] {
   const source = query.similarTo ?? null;
   const key = (e: T): Array<number | string> => {
     const used = e.lastUsedAt ? -Date.parse(e.lastUsedAt) : Number.POSITIVE_INFINITY;
     const swap = source ? [similarityTier(e, source), e.equipment === source.equipment ? 0 : 1] : [];
-    return [...swap, isExact(e, query.text) ? 0 : 1, e.lastUsedAt ? 0 : 1, used];
+    // A swap ranks by closeness only (RN-SAU-TREINO-014), then by name; the plain search puts the member's recent ones first.
+    return source ? [...swap, isExact(e, query.text) ? 0 : 1] : [isExact(e, query.text) ? 0 : 1, e.lastUsedAt ? 0 : 1, used];
   };
   const collator = new Intl.Collator(locale, { sensitivity: 'base' });
   return all
