@@ -206,7 +206,9 @@ export function personalRecords(exercise: ExerciseSummary, history: ReadonlyArra
   const offer = (kind: RecordKind, value: number | null, item: ExerciseHistoryItem, detail: { loadKg?: number; reps?: number }) => {
     if (value === null || value <= 0) return;
     const current = best.get(kind);
-    if (!current || value > current.value) best.set(kind, { value, item, detail });
+    // Most reps: the same count with a heavier load is the better set (Pullover: 12 with 14 kg beats 12 with 12,5 kg).
+    const heavierTie = kind === 'max_reps' && !!current && value === current.value && (detail.loadKg ?? 0) > (current.detail.loadKg ?? 0);
+    if (!current || value > current.value || heavierTie) best.set(kind, { value, item, detail });
   };
   for (const item of sessions) {
     for (const set of item.sets) {
