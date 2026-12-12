@@ -23,7 +23,7 @@ describe('RF-SAU-EXECUCAO-008 Salvar ou descartar a sessão e atualizar o treino
     await heading('Treino concluído');
     const option = screen.getByRole('checkbox', { name: /Atualizar o treino com essas mudanças/ }) as HTMLInputElement;
     expect(option.checked).toBe(false);
-    expect(screen.getByText('Remada curvada com barra vira Remada unilateral com halter em “Puxar 1”')).toBeTruthy();
+    expect(screen.getByText('Remada curvada com barra vira Remada baixa no cabo em “Puxar 1”')).toBeTruthy();
     await click(/Atualizar o treino com essas mudanças/, 'checkbox');
     await click('Salvar treino');
     await waitFor(() => expect(fake.state.session.finished).toHaveLength(1));

@@ -43,7 +43,7 @@ import {
 import type { ExerciseChoice } from '../../../domain/session-gateway.ts';
 import type { ExerciseHistoryItem, Household, Member } from '../../../domain/workouts.ts';
 import { ICON, Icon, artOf } from './session-icons.tsx';
-import { equipmentText, formatDayMonth, formatElapsed, formatKg, formatLongDate, formatNumber, formatRest, formatTime, listAnd, musclesText, parseNumber } from './session-format.ts';
+import { equipmentText, formatDayMonth, formatElapsed, formatKg, formatLongDate, formatNumber, formatRest, formatShortTime, formatTime, listAnd, musclesText, parseNumber } from './session-format.ts';
 import { leadsDependent, useSerial, useSessionData } from './session-state.ts';
 import { t } from './texts.ts';
 import './session.css';
@@ -595,14 +595,15 @@ function ActiveSessionView({ household, member, session, setSession }: ViewProps
   );
 }
 
-/** "ontem às 19:10", or the date and time for older sessions. */
+/** "hoje às 7:42", "ontem às 19:10", or the date and time for older sessions. */
 function whenText(iso: string, nowMs: number): string {
   const day = (ms: number) => {
     const d = new Date(ms);
     return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
   };
   const diff = Math.round((day(nowMs) - day(Date.parse(iso))) / 86_400_000);
-  return diff === 1 ? t.session.yesterdayAt(formatTime(iso)) : t.health.joinDot(formatLongDate(iso), formatTime(iso));
+  const time = formatShortTime(iso);
+  return diff === 0 ? t.session.todayAt(time) : diff === 1 ? t.session.yesterdayAt(time) : t.health.joinDot(formatLongDate(iso), formatTime(iso));
 }
 
 /** "Costas, peito · halteres em par · 1RM estimado: 19,5 kg" (RF-SAU-EXERCICIO-006). */
