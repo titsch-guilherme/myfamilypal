@@ -29,7 +29,7 @@
 .bl-metric { width: 100%; }
 @media (min-width: 600px) {
   .tp-dock { justify-content: flex-end; }
-  .tp-dock .mfp-button--primary { flex: none; min-width: 280px; }
+  .tp-dock .mfp-button--primary { flex: none; }
   .bl-form { max-width: var(--mfp-size-form-max, 560px); width: 100%; margin-inline: auto; }
 }
 

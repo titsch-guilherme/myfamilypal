@@ -97,7 +97,8 @@ export function PlanPage() {
   const dayParam = params.get('day');
   const workoutParam = params.get('workout');
   const dayLike = !!dayParam || !!workoutParam || DAY_STATES.includes(proto ?? '');
-  const protoDay = !dayParam && !workoutParam && DAY_STATES.includes(proto ?? '') && plan?.model === 'cycle' && member?.memberId === hh?.viewerMemberId ? PROTO_DAY : null;
+  // Prototype states select Dia 3 (Pernas 1) as the day shown beside or after the overview.
+  const protoDay = !dayParam && !workoutParam && !!proto && plan?.model === 'cycle' && member?.memberId === hh?.viewerMemberId ? PROTO_DAY : null;
   const position = dayParam ? Number(dayParam) - 1 : protoDay !== null ? protoDay - 1 : !workoutParam && plan?.model === 'cycle' ? nextPosition : null;
   const selectedId = workoutParam ?? (position !== null && plan?.cycle ? (plan.cycle[position]?.workoutId ?? null) : (weeklyNext?.day.workoutId ?? data?.view.next?.workoutId ?? null));
   const workout = selectedId ? (data?.workouts.get(selectedId) ?? null) : null;
