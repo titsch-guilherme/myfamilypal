@@ -392,7 +392,15 @@ export function createFakeSessionGateway(state: FakeSessionState, library: Libra
         state.sessions.set(session.memberId, { ...session, unsynced: true });
         return { next, offline: true };
       }
-      if (!state.finished.some((f) => f.session.sessionId === session.sessionId)) state.finished.push({ session, options });
+      if (!state.finished.some((f) => f.session.sessionId === session.sessionId)) {
+        state.finished.push({ session, options });
+        // Free workout saved as a new one: today's exercises and sets become the workout (RN-SAU-EXECUCAO-006).
+        if (options.saveAsNewWorkoutName)
+          await library.createWorkout(session.memberId, {
+            name: options.saveAsNewWorkoutName,
+            exercises: session.exercises.map((e) => ({ exerciseId: e.exerciseId, sets: e.sets.map(({ completedAt: _c, ...v }) => v), restSeconds: e.restSeconds })),
+          });
+      }
       state.sessions.delete(session.memberId);
       return { next, offline: false };
     },
