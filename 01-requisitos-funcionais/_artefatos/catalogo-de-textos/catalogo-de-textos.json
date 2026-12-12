@@ -6573,7 +6573,8 @@
         "n:number"
       ],
       "destinos": [
-        "android:workouts"
+        "android:workouts",
+        "web:workouts"
       ],
       "nota": "Snackbar com \"Desfazer\" ao remover uma série ainda não feita (RF-SAU-EXECUCAO-003)."
     },
