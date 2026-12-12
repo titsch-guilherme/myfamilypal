@@ -23,19 +23,19 @@ Administrador, membro adulto (cadastram e editam), dependente com conta vinculad
 | RF-ALI-ALIMENTO-001 | Buscar alimento por nome | pedido (iteração 1), protótipo `Alimento` | rascunho |
 | RF-ALI-ALIMENTO-002 | Buscar alimento por código de barras | pedido (iteração 1), protótipo `Alimento` | rascunho |
 | RF-ALI-ALIMENTO-003 | Ver detalhes do alimento | protótipo `Alimento` | rascunho |
-| RF-ALI-ALIMENTO-004 | Adicionar alimento do catálogo base ao catálogo da família | protótipo `Alimento`; [sugestão ALI-P-13] | rascunho |
+| RF-ALI-ALIMENTO-004 | Adicionar alimento do catálogo base ao catálogo da família | protótipo `Alimento`; (decidido em 2026-12-12, ALI-P-13) | rascunho |
 | RF-ALI-ALIMENTO-005 | Cadastrar alimento próprio | pedido (iteração 1) | rascunho |
 | RF-ALI-ALIMENTO-006 | Editar alimento próprio | derivado | rascunho |
 | RF-ALI-ALIMENTO-007 | Excluir alimento próprio | derivado | rascunho |
 | RF-ALI-ALIMENTO-008 | Código de barras não encontrado | derivado de RF-ALI-ALIMENTO-002 | rascunho |
-| RF-ALI-ALIMENTO-009 | Catálogo base somente leitura para a família | derivado; [sugestão ALI-P-13] | rascunho |
-| RF-ALI-ALIMENTO-010 | Medidas do alimento ("Quanto?") | referência Lifesum (fatia, colher, porção padrão, gramas); [sugestão ALI-P-28] | rascunho |
+| RF-ALI-ALIMENTO-009 | Catálogo base somente leitura para a família | derivado; (decidido em 2026-12-12, ALI-P-13) | rascunho |
+| RF-ALI-ALIMENTO-010 | Medidas do alimento ("Quanto?") | referência Lifesum (fatia, colher, porção padrão, gramas); (decidido em 2026-12-12, ALI-P-28) | rascunho |
 | RF-ALI-ALIMENTO-011 | Alimento líquido em mililitros | referência Lifesum ("grams (g)" ou "milliliter (ml)") | rascunho |
 | RF-ALI-ALIMENTO-012 | Categoria do alimento | referência Lifesum ("Category") | rascunho |
-| RF-ALI-ALIMENTO-013 | Informação nutricional completa | referência Lifesum ("Nutritional information"); [sugestão ALI-P-27] | rascunho |
+| RF-ALI-ALIMENTO-013 | Informação nutricional completa | referência Lifesum ("Nutritional information"); (decidido em 2026-12-12, ALI-P-27) | rascunho |
 | RF-ALI-ALIMENTO-014 | Distribuição das calorias por macro | referência Lifesum (anéis de carboidrato, proteína e gordura em %) | rascunho |
-| RF-ALI-ALIMENTO-015 | Selo de alimento verificado | referência Lifesum ("Verified by …"); [sugestão ALI-P-32] | rascunho |
-| RF-ALI-ALIMENTO-016 | Cadastrar alimento com os valores de uma porção do rótulo | referência Lifesum ("Create food" em etapas: informações básicas, porção, valores); [sugestão ALI-P-28] | rascunho |
+| RF-ALI-ALIMENTO-015 | Selo de alimento verificado | referência Lifesum ("Verified by …"); (decidido em 2026-12-12, ALI-P-32) | rascunho |
+| RF-ALI-ALIMENTO-016 | Cadastrar alimento com os valores de uma porção do rótulo | referência Lifesum ("Create food" em etapas: informações básicas, porção, valores); (decidido em 2026-12-12, ALI-P-28) | rascunho |
 
 ## Documentos
 

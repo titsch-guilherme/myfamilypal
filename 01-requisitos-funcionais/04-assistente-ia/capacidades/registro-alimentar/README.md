@@ -12,13 +12,13 @@ atualizado: 2026-12-12
 
 O assistente **registra no diário alimentar o que a pessoa conta que comeu**, em linguagem livre ("almocei um prato de arroz, feijão e um filé de frango"). Ele separa os itens, acha cada um no catálogo (família primeiro, depois base), estima a quantidade só quando a pessoa diz a medida e mostra um **cartão para confirmar** antes de registrar. É requisito **próprio do assistente**: o módulo `02-alimentacao` define o que é o diário e um registro (`RN-ALI-DIARIO-001`); aqui fica só o que a conversa faz (mesma divisão de `planos-de-treino`, decidida em 2026-12-09, `SAU-P-14`).
 
-Referência de funcionalidade: o registro por conversa e por IA do Lifesum. **Sugestão a confirmar** ([sugestão ALI-P-33]; depende de [sugestão ALI-P-21]).
+Referência de funcionalidade: o registro por conversa e por IA do Lifesum. **Decisão adiada** pelo responsável em 2026-12-12 (revisão r01 do 02, ALI-P-33): o requisito fica neste módulo e é decidido quando o módulo do assistente for desenvolvido (`ADI-013`).
 
 ## Requisitos
 
 | ID | Título | Origem | Status |
 |---|---|---|---|
-| RF-IA-REGISTRO-001 | Registrar uma refeição a partir de uma descrição livre | referência Lifesum (registro por IA); [sugestão ALI-P-33] | rascunho |
+| RF-IA-REGISTRO-001 | Registrar uma refeição a partir de uma descrição livre | referência Lifesum (registro por IA); adiado (ALI-P-33, `ADI-013`) | rascunho |
 
 Documentos: [histórias](historias-de-usuario/README.md) · [regras](regras-de-negocio/README.md) · [fluxos](fluxos/README.md) · [uso via assistente](uso-via-assistente/README.md).
 

@@ -11,7 +11,7 @@ atualizado: 2026-12-12
 
 # Catálogo de nutrientes
 
-Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define os nutrientes que um alimento pode informar, com unidade, ordem de exibição e o "pai" na árvore (fibras e açúcares sob carboidrato; saturada, insaturada e trans sob gordura), e os fatores de energia (4/4/9 kcal por g) usados nas contas (`RN-ALI-ALIMENTO-014`, `-016`). Referência de funcionalidade: "Nutritional information" do Lifesum. `core: true` marca calorias e macros, que continuam obrigatórios; os demais são opcionais. **Rascunho, [sugestão ALI-P-27].**
+Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define os nutrientes que um alimento pode informar, com unidade, ordem de exibição e o "pai" na árvore (fibras e açúcares sob carboidrato; saturada, insaturada e trans sob gordura), e os fatores de energia (4/4/9 kcal por g) usados nas contas (`RN-ALI-ALIMENTO-014`, `-016`). Referência de funcionalidade: "Nutritional information" do Lifesum. `core: true` marca calorias e macros, que continuam obrigatórios; os demais são opcionais. **Rascunho, (decidido em 2026-12-12, ALI-P-27).**
 
 | Arquivo | O que é |
 |---|---|

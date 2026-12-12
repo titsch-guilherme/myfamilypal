@@ -14,7 +14,7 @@ atualizado: 2026-12-07
 
 ## Atores
 
-Administrador e membro adulto (geram, ajustam, aprovam [sugestão ALI-P-05]); todos os membros consultam (dependente com conta vinculada só vê); assistente.
+Administrador e membro adulto (geram, ajustam, aprovam (decidido em 2026-12-12, ALI-P-05)); todos os membros consultam (dependente com conta vinculada só vê); assistente.
 
 ## Requisitos
 
@@ -22,13 +22,13 @@ Administrador e membro adulto (geram, ajustam, aprovam [sugestão ALI-P-05]); to
 |---|---|---|---|
 | RF-ALI-CARDAPIO-001 | Ver o cardápio da semana | protótipo `Cardapio` | rascunho |
 | RF-ALI-CARDAPIO-002 | Gerar o cardápio da semana | pedido (iteração 1), protótipo `Assistente` | rascunho |
-| RF-ALI-CARDAPIO-003 | Ver a cobertura das metas por membro e por dia | protótipo `Cardapio`; [sugestão ALI-P-03]; (decidido em 2026-12-07, PQ-028) | rascunho |
-| RF-ALI-CARDAPIO-004 | Ajustar uma refeição | protótipo `Cardapio`; [sugestão ALI-P-05] | rascunho |
-| RF-ALI-CARDAPIO-005 | Aprovar o cardápio | protótipo `Cardapio` ("Aprovar cardápio da semana"); [sugestão ALI-P-05] | rascunho |
+| RF-ALI-CARDAPIO-003 | Ver a cobertura das metas por membro e por dia | protótipo `Cardapio`; (decidido em 2026-12-12, ALI-P-03); (decidido em 2026-12-07, PQ-028) | rascunho |
+| RF-ALI-CARDAPIO-004 | Ajustar uma refeição | protótipo `Cardapio`; (decidido em 2026-12-12, ALI-P-05) | rascunho |
+| RF-ALI-CARDAPIO-005 | Aprovar o cardápio | protótipo `Cardapio` ("Aprovar cardápio da semana"); (decidido em 2026-12-12, ALI-P-05) | rascunho |
 | RF-ALI-CARDAPIO-006 | Gerar de novo, substituindo o cardápio existente | protótipo `Assistente`; derivado | rascunho |
-| RF-ALI-CARDAPIO-007 | Gerar com preferências pontuais | protótipo `Assistente` ("sem peixe"); [sugestão ALI-P-06] | rascunho |
-| RF-ALI-CARDAPIO-008 | Navegar entre semanas e consultar semanas passadas | derivado; [sugestão ALI-P-20] | rascunho |
-| RF-ALI-CARDAPIO-009 | Avisos quando não é possível atender as metas | derivado; [sugestão ALI-P-07] | rascunho |
+| RF-ALI-CARDAPIO-007 | Gerar com preferências pontuais | protótipo `Assistente` ("sem peixe"); (decidido em 2026-12-12, ALI-P-06) | rascunho |
+| RF-ALI-CARDAPIO-008 | Navegar entre semanas e consultar semanas passadas | derivado; (decidido em 2026-12-12, ALI-P-20) | rascunho |
+| RF-ALI-CARDAPIO-009 | Avisos quando não é possível atender as metas | derivado; (decidido em 2026-12-12, ALI-P-07) | rascunho |
 | RF-ALI-CARDAPIO-010 | Replicar (duplicar) uma refeição de outro dia ou refeição | (decidido em 2026-12-07, PQ-145): entra como feature de backlog, substitui o antigo tipo "sobra" | proposto |
 | RF-ALI-CARDAPIO-012 | Replicar (duplicar) um cardápio semanal anterior | (decidido em 2026-12-07, PQ-145) | proposto |
 | RF-ALI-CARDAPIO-011 | Consultar o cardápio de hoje | jornada `VIS-JOR-04` ("O que tem para o jantar hoje?") | rascunho |

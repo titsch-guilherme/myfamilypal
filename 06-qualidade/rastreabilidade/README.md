@@ -223,7 +223,7 @@ Contratos: [`catalogo-alimentacao.md`](../../03-arquitetura/01-sistema/03-cqrs-e
 | RF-ALI-MACRO-005 | Remover meta de macros | and, ios, web, ali, agente | CMD-DeleteMemberMacroTargets, EVT-MacroTargetsDeleted | RNF-AGENTE-SEG-007, RNF-PRIV-006 | ADR-0017, ADR-0047 | R1 MetaNutricional | NI |
 | RF-ALI-MACRO-006 | Adulto vê e edita a meta de outro adulto (sem delegação) | ali, agente | CMD-SetMemberMacroTargets | RNF-AGENTE-SEG-008, RNF-PRIV-004 | ADR-0017, ADR-0047 | R1 MetaNutricional | NI |
 | RF-ALI-MACRO-007 | Visibilidade da meta entre membros | ali, agente | QRY-GetMemberMacroTargets, QRY-GetWeeklyMenu | RNF-AGENTE-SEG-008, RNF-PRIV-004 | ADR-0017, ADR-0047 | R1 MetaNutricional | NI |
-| RF-ALI-MACRO-008 | Histórico de alterações da meta [sugestão ALI-P-16] | and, ios, web, ali, agente | QRY-GetMemberMacroTargets | RNF-PRIV-007 | ADR-0020, ADR-0047 | R1 MetaNutricional | NI |
+| RF-ALI-MACRO-008 | Histórico de alterações da meta (decidido em 2026-12-12, ALI-P-16) | and, ios, web, ali, agente | QRY-GetMemberMacroTargets | RNF-PRIV-007 | ADR-0020, ADR-0047 | R1 MetaNutricional | NI |
 | RF-ALI-MACRO-009 | Definir a meta por calorias e distribuição em % | and, ios, web, ali, agente | CMD-SetMemberMacroTargets, EVT-MacroTargetsSet | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 MetaNutricional | NI |
 | RF-ALI-MACRO-010 | Calcular uma meta sugerida a partir do objetivo de peso | and, ios, web, ali, agente | QRY-CalculateSuggestedMacroTargets | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 MetaNutricional | NI |
 | RF-ALI-MACRO-011 | Restaurar a distribuição padrão | and, ios, web, ali, agente | CMD-SetMemberMacroTargets | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 MetaNutricional | NI |
@@ -250,23 +250,23 @@ Contratos: [`catalogo-alimentacao.md`](../../03-arquitetura/01-sistema/03-cqrs-e
 
 | RF | Título | Componentes | Contratos | RNF | ADR | Tela | Teste |
 |---|---|---|---|---|---|---|---|
-| RF-ALI-DIARIO-001 | Ver o diário do dia | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-002 | Navegar entre dias | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-003 | Registrar um alimento numa refeição | and, ios, web, ali, agente | CMD-LogFood, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 AdicionarAlimento | NI |
-| RF-ALI-DIARIO-004 | Registrar pelo leitor de código de barras | and, ios, ali, agente | CMD-LogFood, QRY-LookupFoodByBarcode | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0048, ADR-0049 | R1 AdicionarAlimento | NI |
-| RF-ALI-DIARIO-005 | Registrar uma receita da família | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 AdicionarAlimento | NI |
-| RF-ALI-DIARIO-006 | Registrar a refeição planejada no cardápio ("Comi o planejado") | and, ios, web, ali, agente | CMD-LogPlannedMeal, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-007 | Registrar calorias rápidas | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 AdicionarAlimento | NI |
-| RF-ALI-DIARIO-008 | Editar e remover um registro | and, ios, web, ali, agente | CMD-DeleteDiaryEntry, CMD-UpdateDiaryEntry, EVT-DiaryEntryDeleted, EVT-DiaryEntryUpdated | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-009 | Favoritos e recentes | and, ios, web, ali, agente | CMD-SetFavoriteItem, QRY-ListRecentAndFavoriteItems, EVT-FavoriteItemSet | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 AdicionarAlimento | NI |
-| RF-ALI-DIARIO-010 | Copiar uma refeição de outro dia | and, ios, web, ali, agente | CMD-CopyDiaryMeal, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-011 | Diário de outro membro (adulto e dependente) | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-012 | Nutrientes do dia | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-013 | Faixa recomendada de calorias por refeição | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-014 | Resumo do dia: consumido, restante e por macro | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-015 | Adicionar pelo botão principal, escolhendo a refeição | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-016 | Detalhe da refeição registrada | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 Diario | NI |
-| RF-ALI-DIARIO-017 | Adicionar vários alimentos de uma vez | and, ios, web, ali, agente | CMD-LogFood, QRY-ListRecentAndFavoriteItems | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0049 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-001 | Ver o diário do dia | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-002 | Navegar entre dias | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-003 | Registrar um alimento numa refeição | and, ios, web, ali, agente | CMD-LogFood, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-004 | Registrar pelo leitor de código de barras | and, ios, ali, agente | CMD-LogFood, QRY-LookupFoodByBarcode | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047, ADR-0048 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-005 | Registrar uma receita da família | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-006 | Registrar a refeição planejada no cardápio ("Comi o planejado") | and, ios, web, ali, agente | CMD-LogPlannedMeal, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-007 | Registrar calorias rápidas | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-008 | Editar e remover um registro | and, ios, web, ali, agente | CMD-DeleteDiaryEntry, CMD-UpdateDiaryEntry, EVT-DiaryEntryDeleted, EVT-DiaryEntryUpdated | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-009 | Favoritos e recentes | and, ios, web, ali, agente | CMD-SetFavoriteItem, QRY-ListRecentAndFavoriteItems, EVT-FavoriteItemSet | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 AdicionarAlimento | NI |
+| RF-ALI-DIARIO-010 | Copiar uma refeição de outro dia | and, ios, web, ali, agente | CMD-CopyDiaryMeal, EVT-DiaryEntriesLogged | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-011 | Diário de outro membro (adulto e dependente) | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-012 | Nutrientes do dia | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-013 | Faixa recomendada de calorias por refeição | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-014 | Resumo do dia: consumido, restante e por macro | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-015 | Adicionar pelo botão principal, escolhendo a refeição | and, ios, web, ali, agente | CMD-LogFood | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-016 | Detalhe da refeição registrada | and, ios, web, ali, agente | QRY-GetFoodDiary | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 Diario | NI |
+| RF-ALI-DIARIO-017 | Adicionar vários alimentos de uma vez | and, ios, web, ali, agente | CMD-LogFood, QRY-ListRecentAndFavoriteItems | RNF-PRIV-002, RNF-PRIV-004 | ADR-0018, ADR-0047 | R1 AdicionarAlimento | NI |
 
 #### Preferências e restrições (`preferencias-e-restricoes`)
 

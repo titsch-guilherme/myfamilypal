@@ -44,4 +44,4 @@ A partir de `expanded`, a meta fica à esquerda e as ações à direita; os form
 
 ## Critério para aprovar
 
-Todas as telas em `3-aprovado` e as sugestões `ALI-P-12`, `ALI-P-15`, `ALI-P-16`, `ALI-P-19`, `ALI-P-23`, `ALI-P-24`, `ALI-P-25`, `ALI-P-26` e `ALI-P-28` decididas.
+Todas as telas em `3-aprovado` (as perguntas que o fluxo usa foram decididas na revisão r01 de 2026-12-12).

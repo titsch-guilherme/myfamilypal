@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://my-family-pal.com/contracts/nutrition/queries/GetFoodDiary.v1.json",
   "title": "GetFoodDiary",
-  "description": "Diário do membro num dia: registros por refeição, totais, restante, macros, faixas por refeição com situação e nutrientes (parciais marcados).",
+  "description": "Diário do membro num dia: registros por refeição, totais, restante, macros, faixas por refeição com situação e nutrientes (parciais marcados). Em dia futuro, devolve as refeições planejadas no cardápio e o consumo estimado (RN-ALI-DIARIO-005).",
   "x-contract": {
     "id": "QRY-GetFoodDiary",
     "service": "nutrition",
@@ -475,6 +475,60 @@
           },
           "minItems": 0,
           "maxItems": 20
+        },
+        "estimated": {
+          "type": "boolean",
+          "description": "true em dia futuro: totals e remainingKcal são o consumo estimado se o membro seguir o cardápio; entries vem vazio."
+        },
+        "plannedMeals": {
+          "type": "array",
+          "maxItems": 5,
+          "description": "Dia futuro: refeições do cardápio com a porção do membro. Não são registros.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "meal": {
+                "type": "string",
+                "enum": [
+                  "breakfast",
+                  "lunch",
+                  "afternoon_snack",
+                  "dinner",
+                  "late_snack"
+                ]
+              },
+              "recipeId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "recipeName": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "portion": {
+                "type": "number",
+                "minimum": 0.5,
+                "maximum": 3,
+                "multipleOf": 0.25
+              },
+              "kcal": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10000,
+                "multipleOf": 0.1
+              }
+            },
+            "required": [
+              "meal",
+              "recipeId",
+              "recipeName",
+              "portion",
+              "kcal"
+            ]
+          }
         }
       },
       "required": [

@@ -83,7 +83,7 @@ Cenário: Dependente com conta vinculada
 
 **Como** membro adulto, **quero** adicionar um alimento do catálogo base ao catálogo da família, ajustando a porção padrão, **para** tê-lo à mão nas receitas.
 
-- Origem: protótipo `Alimento.dc.html` (botão "Adicionar ao catálogo da família", campo "Porção padrão (g)"); [sugestão ALI-P-13]. Regras: `RN-ALI-ALIMENTO-003`. Fluxo: `FL-ALI-ALIMENTO-01`.
+- Origem: protótipo `Alimento.dc.html` (botão "Adicionar ao catálogo da família", campo "Porção padrão (g)"); (decidido em 2026-12-12, ALI-P-13). Regras: `RN-ALI-ALIMENTO-003`. Fluxo: `FL-ALI-ALIMENTO-01`.
 
 ```gherkin
 Cenário: Adicionar
@@ -178,7 +178,7 @@ Cenário: Código desconhecido
 
 **Como** equipe do produto, **quero** que as famílias só leiam o catálogo base, **para** garantir uma fonte confiável e única.
 
-- Origem: derivado (curadoria no backoffice); [sugestão ALI-P-13]. Regras: `RN-ALI-ALIMENTO-001`.
+- Origem: derivado (curadoria no backoffice); (decidido em 2026-12-12, ALI-P-13). Regras: `RN-ALI-ALIMENTO-001`.
 
 ```gherkin
 Cenário: Tentativa de alterar item do base
@@ -196,7 +196,7 @@ Cenário: Item desativado no catálogo base
 
 **Como** membro, **quero** usar a medida que conheço (fatia, colher de sopa, unidade), **para** não ter que pesar o que vou usar ou comer.
 
-- Origem: referência Lifesum (seletor "How much?" com a porção do produto e "Gram"; ingredientes em "0.5 Tablespoon (15 ml)", "0.25 medium (114 g)", "standard serving"); artefato `_artefatos/catalogo-de-medidas-de-porcao`; [sugestão ALI-P-28]. Muda a sugestão `ALI-P-09` (medidas caseiras fora). Regras: `RN-ALI-ALIMENTO-013`.
+- Origem: referência Lifesum (seletor "How much?" com a porção do produto e "Gram"; ingredientes em "0.5 Tablespoon (15 ml)", "0.25 medium (114 g)", "standard serving"); artefato `_artefatos/catalogo-de-medidas-de-porcao`; (decidido em 2026-12-12, ALI-P-28). Muda a sugestão `ALI-P-09` (medidas caseiras fora). Regras: `RN-ALI-ALIMENTO-013`.
 
 ```gherkin
 Cenário: Escolher a medida
@@ -252,7 +252,7 @@ Cenário: Filtrar a busca
 
 **Como** membro, **quero** ver fibras, açúcares, gorduras saturadas e sódio do alimento, **para** escolher melhor.
 
-- Origem: referência Lifesum ("Nutritional information": calorias; carboidrato com fibras e açúcares; proteína; gordura com saturada e insaturada; colesterol, sódio e potássio); artefato `_artefatos/catalogo-de-nutrientes`; [sugestão ALI-P-27]. Muda a sugestão `ALI-P-14`. Regras: `RN-ALI-ALIMENTO-014`.
+- Origem: referência Lifesum ("Nutritional information": calorias; carboidrato com fibras e açúcares; proteína; gordura com saturada e insaturada; colesterol, sódio e potássio); artefato `_artefatos/catalogo-de-nutrientes`; (decidido em 2026-12-12, ALI-P-27). Muda a sugestão `ALI-P-14`. Regras: `RN-ALI-ALIMENTO-014`.
 
 ```gherkin
 Cenário: Detalhe com nutrientes
@@ -291,7 +291,7 @@ Cenário: Alimento sem calorias de macros
 
 **Como** membro, **quero** saber quais valores foram conferidos pela equipe, **para** confiar mais neles.
 
-- Origem: referência Lifesum ("Verified by Lifesum"); [sugestão ALI-P-32]. Regras: `RN-ALI-ALIMENTO-017`.
+- Origem: referência Lifesum ("Verified by Lifesum"); (decidido em 2026-12-12, ALI-P-32). Regras: `RN-ALI-ALIMENTO-017`.
 
 ```gherkin
 Cenário: Item curado do catálogo base
@@ -308,7 +308,7 @@ Cenário: Alimento da família
 
 **Como** membro adulto, **quero** copiar os valores do rótulo como estão, por porção, **para** não fazer a conta para 100 g.
 
-- Origem: referência Lifesum ("Create food" em três etapas: título, marca, categoria e código de barras; porção padrão ou personalizada, nome da porção, "1 Serving = … g"; depois os valores); [sugestão ALI-P-28]. Regras: `RN-ALI-ALIMENTO-005`, `-013`, `-018`. Fluxo: `FL-ALI-ALIMENTO-02`.
+- Origem: referência Lifesum ("Create food" em três etapas: título, marca, categoria e código de barras; porção padrão ou personalizada, nome da porção, "1 Serving = … g"; depois os valores); (decidido em 2026-12-12, ALI-P-28). Regras: `RN-ALI-ALIMENTO-005`, `-013`, `-018`. Fluxo: `FL-ALI-ALIMENTO-02`.
 
 ```gherkin
 Cenário: Valores por porção

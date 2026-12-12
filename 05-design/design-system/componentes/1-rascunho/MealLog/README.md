@@ -19,7 +19,7 @@ Referência de funcionalidade: as refeições do diário do Lifesum ("Recommende
 | Com itens | Lista de itens (nome, quantidade e medida, kcal); tocar abre as ações do item |
 | Vazia | Só cabeçalho e "Adicionar" |
 | Com o planejado | Faixa tracejada "No cardápio: …" com "Comi o planejado" |
-| Item pendente | Meta do item termina com "· Aguardando conexão" (cor `warning-fg`, ADR-0049) |
+| Item planejado | Dia futuro: meta do item termina com "· Planejado"; a refeição não tem ações (ALI-P-31) |
 | Sem meta | Sem faixa e sem situação |
 | Dentro da faixa | Situação com `success-bg`/`success-fg`; abaixo ou acima ficam neutras |
 

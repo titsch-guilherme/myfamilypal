@@ -28,7 +28,7 @@ O assistente age com as permissões do usuário do chat (`RN-IA-LIMITES-001`). O
 |---|---|
 | "Quanto falta pra minha meta hoje?" | `get_food_diary`; responde com o restante em kcal e por macro. |
 | "Comi o jantar do cardápio" | `log_planned_meal` no jantar de hoje; cartão com a receita, a porção e "Desfazer". |
-| "Registra 2 fatias de pão italiano no café da Lia" | Se o usuário é responsável pela Lia: `search_foods` e `log_food` no diário dela. Senão, explica que só os responsáveis registram para a Lia. |
+| "Registra 2 fatias de pão italiano no café da Lia" | Se o usuário é adulto da família: `search_foods` e `log_food` no diário dela. Se é outro dependente, explica que ele só registra no próprio diário. |
 | "Copia meu café de ontem pra hoje" | `copy_diary_meal`. |
 | "Apaga o pão do café" | `delete_diary_entry` com confirmação simples. |
 | "O que eu comi na terça?" | `get_food_diary` da terça passada; lista por refeição. |
@@ -36,7 +36,7 @@ O assistente age com as permissões do usuário do chat (`RN-IA-LIMITES-001`). O
 ## Permissões e limites
 
 - Dependente com conta vinculada usa as ferramentas só sobre o próprio diário.
-- O assistente nunca registra em dia futuro (`RN-ALI-DIARIO-005`) e não inventa valores nutricionais: quando não acha o alimento, oferece calorias rápidas com o valor que o usuário disser, ou cadastrar o alimento (adulto).
+- O assistente nunca registra em dia futuro; para um dia futuro, responde com o planejado e o consumo estimado (`RN-ALI-DIARIO-005`) e não inventa valores nutricionais: quando não acha o alimento, oferece calorias rápidas com o valor que o usuário disser, ou cadastrar o alimento (adulto).
 - Avisos de restrição (`RN-ALI-DIARIO-012`) aparecem no cartão do registro.
 
 ## O que não é feito pelo assistente

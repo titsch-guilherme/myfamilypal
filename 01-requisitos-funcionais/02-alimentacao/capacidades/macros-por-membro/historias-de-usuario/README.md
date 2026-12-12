@@ -22,7 +22,7 @@ Cenário: Meta completa
   Quando informa proteína 160 g, carboidrato 300 g e gordura 70 g e salva
   Então a meta fica ativa
   E o app mostra as calorias derivadas (160×4 + 300×4 + 70×9 = 2.470 kcal)
-  E o app exibe o aviso de que não substitui orientação de profissional de saúde [sugestão ALI-P-15]
+  E o app exibe o aviso de que não substitui orientação de profissional de saúde (decidido em 2026-12-12, ALI-P-15)
 
 Cenário: Meta parcial
   Quando informa só proteína 160 g
@@ -45,9 +45,10 @@ Cenário: Responsável define a meta
   Quando abre as metas diárias de macros no perfil da Lia e informa proteína 30 g
   Então a meta é salva sem aprovação de ninguém
 
-Cenário: Membro que não é responsável
-  Dado que "Marina" é adulta e não é responsável pela Lia
-  Então ela não vê a ação de definir meta da Lia
+Cenário: Outro adulto da família
+  Dado que "Marina" é adulta sem papel de administrador
+  Quando define a meta de proteína da Lia em 30 g
+  Então a meta é salva, porque todo adulto é responsável pelos dependentes (decidido em 2026-12-12, revisão r01 do 02)
 
 Cenário: Dependente com conta vinculada
   Dado que "Lia" é dependente com conta vinculada
@@ -76,7 +77,7 @@ Cenário: Sem meta
 
 **Como** dono da meta (ou responsável), **quero** alterar os valores, **para** acompanhar a evolução dos objetivos.
 
-- Origem: derivado; [sugestão ALI-P-16]. Regras: `RN-ALI-MACRO-009`, `-010`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-16). Regras: `RN-ALI-MACRO-009`, `-010`.
 
 ```gherkin
 Cenário: Alteração
@@ -134,14 +135,14 @@ Cenário: Adulto vê a meta de outro adulto
 Cenário: Dependente
   Dado que "Guilherme" é responsável pela "Lia"
   Então ele vê e edita os valores da meta da Lia
-  E um membro adulto que não é administrador não gerencia a meta da Lia, só vê a cobertura dela no cardápio
+  E "Marina", adulta sem papel de administrador, também vê e edita a meta da Lia (decidido em 2026-12-12, revisão r01 do 02)
 ```
 
-### RF-ALI-MACRO-008 — Histórico de alterações da meta [sugestão ALI-P-16]
+### RF-ALI-MACRO-008 — Histórico de alterações da meta (decidido em 2026-12-12, ALI-P-16)
 
 **Como** dono da meta (ou responsável), **quero** ver como minha meta mudou ao longo do tempo, **para** relacioná-la ao meu progresso.
 
-- Origem: [sugestão ALI-P-16]. Regras: `RN-ALI-MACRO-010`.
+- Origem: (decidido em 2026-12-12, ALI-P-16). Regras: `RN-ALI-MACRO-010`.
 
 ```gherkin
 Cenário: Histórico
@@ -154,7 +155,7 @@ Cenário: Histórico
 
 **Como** membro adulto, **quero** informar quantas calorias quero por dia e quanto delas vem de cada macro, **para** não ter que calcular os gramas.
 
-- Origem: referência Lifesum ("Adjust calories" e "Adjust macronutrients": calorias por dia e carboidrato, proteína e gordura em % que somam 100%); [sugestão ALI-P-23]. Regras: `RN-ALI-MACRO-011`, `-012`. Fluxo: `FL-ALI-MACRO-04`.
+- Origem: referência Lifesum ("Adjust calories" e "Adjust macronutrients": calorias por dia e carboidrato, proteína e gordura em % que somam 100%); (decidido em 2026-12-12, ALI-P-23). Regras: `RN-ALI-MACRO-011`, `-012`. Fluxo: `FL-ALI-MACRO-04`.
 
 ```gherkin
 Cenário: Meta por calorias
@@ -183,14 +184,14 @@ Cenário: Trocar de modo
 
 **Como** membro adulto, **quero** que o app sugira minhas calorias e macros a partir do meu objetivo de peso, **para** começar com um número razoável sem saber a conta.
 
-- Origem: referência Lifesum ("What's your goal?": perder, manter ou ganhar peso; peso atual, peso alvo e ritmo por semana; "You've set a new goal!" com calorias e distribuição); artefato `_artefatos/catalogo-de-objetivos-nutricionais`; [sugestão ALI-P-24]; dados pessoais: [sugestão ALI-P-25]. Muda a sugestão `ALI-P-15` (`RN-ALI-MACRO-004`). Regras: `RN-ALI-MACRO-013`, `-014`, `-015`; `RN-SAU-OBJETIVO-002`. Fluxo: `FL-ALI-MACRO-05`.
+- Origem: referência Lifesum ("What's your goal?": perder, manter ou ganhar peso; peso atual, peso alvo e ritmo por semana; "You've set a new goal!" com calorias e distribuição); artefato `_artefatos/catalogo-de-objetivos-nutricionais`; (decidido em 2026-12-12, ALI-P-24); dados pessoais: (decidido em 2026-12-12, ALI-P-25). Muda a sugestão `ALI-P-15` (`RN-ALI-MACRO-004`). Regras: `RN-ALI-MACRO-013`, `-014`, `-015`; `RN-SAU-OBJETIVO-002`. Fluxo: `FL-ALI-MACRO-05`.
 
 ```gherkin
 Cenário: Perder peso
   Dado que "Marina" é adulta, com 35 anos, sexo feminino, 165 cm e 72 kg no último registro de peso
-  Quando abre "Calcular meta", escolhe "Perder peso", alvo 68 kg, ritmo 0,5 kg por semana e nível de atividade "Moderado"
-  Então o app mostra a conta: gasto estimado de 2.190 kcal por dia, menos 550 kcal pelo ritmo
-  E sugere 1.640 kcal com a distribuição padrão de "Perder peso"
+  Quando abre "Calcular meta", escolhe "Perder peso", alvo 68 kg, ritmo 0,5% do peso por semana e nível de atividade "Moderado"
+  Então o app mostra a conta: gasto estimado de 2.190 kcal por dia, menos 396 kcal pelo ritmo (0,5% de 72 kg = 0,36 kg por semana)
+  E sugere 1.800 kcal com a distribuição padrão de "Perder peso"
   E mostra o aviso de que é uma estimativa e não substitui orientação de profissional de saúde
   E oferece "Usar esta meta" e "Ajustar"
 
@@ -203,6 +204,15 @@ Cenário: Objetivo de peso já existe
   Dado que "Marina" tem o objetivo de peso ativo "Chegar a 68 kg"
   Quando abre "Calcular meta"
   Então o app já traz "Perder peso" e o alvo de 68 kg, e pergunta só o ritmo e o nível de atividade
+
+Cenário: Gasto em repouso informado (decidido em 2026-12-12, revisão r01 do 02, ALI-P-15)
+  Dado que "Guilherme" sabe o próprio gasto em repouso, 1.750 kcal por dia
+  Quando abre "Calcular meta", toca em "Informar meu gasto em repouso" e digita 1.750
+  Então o app usa 1.750 × o fator do nível de atividade, sem pedir altura, sexo nem data de nascimento
+
+Cenário: Ritmos aceitos
+  Quando escolhe o ritmo
+  Então vê 0,5%, 0,75% e 1% do peso por semana, cada um também em kg, com 0,5% marcado como recomendado
 
 Cenário: Manter o peso
   Quando escolhe "Manter peso"
@@ -220,8 +230,8 @@ Cenário: Falta altura, sexo ou idade
   E, se ela não informar, o cálculo não é feito e a meta manual continua disponível
 
 Cenário: Dependente
-  Dado que "Guilherme" é responsável por "Lia"
-  Quando abre as metas da Lia
+  Dado que "Lia" é dependente
+  Quando "Guilherme" abre as metas da Lia
   Então "Calcular meta" não aparece (RN-ALI-MACRO-004)
 ```
 
@@ -229,7 +239,7 @@ Cenário: Dependente
 
 **Como** membro, **quero** voltar à distribuição padrão depois de mexer nos %, **para** desfazer ajustes sem lembrar os números.
 
-- Origem: referência Lifesum ("Set to original" e "Reset to default"); [sugestão ALI-P-23]. Regras: `RN-ALI-MACRO-012`.
+- Origem: referência Lifesum ("Set to original" e "Reset to default"); (decidido em 2026-12-12, ALI-P-23). Regras: `RN-ALI-MACRO-012`.
 
 ```gherkin
 Cenário: Restaurar
@@ -247,7 +257,7 @@ Cenário: Meta calculada
 
 **Como** membro com meta calculada, **quero** saber quando meu peso mudou o bastante para refazer a conta, **para** a meta acompanhar o meu progresso.
 
-- Origem: derivado; [sugestão ALI-P-24]. Regras: `RN-ALI-MACRO-016`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-24). Regras: `RN-ALI-MACRO-016`.
 
 ```gherkin
 Cenário: Peso mudou

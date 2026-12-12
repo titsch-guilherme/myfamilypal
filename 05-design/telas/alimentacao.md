@@ -10,7 +10,7 @@ atualizado: 2026-12-12
 
 Protótipo navegável do módulo [`02-alimentacao`](../../01-requisitos-funcionais/02-alimentacao/README.md), feito a pedido do responsável em 2026-12-12 junto com os requisitos do diário alimentar. Um app de nutrição de mercado (Lifesum) serviu só de **referência de funcionalidades**: resumo do dia com restante e macros, refeições com faixa recomendada, botão de adicionar escolhendo a refeição, busca com recentes, favoritos e vários itens escolhidos, detalhe do alimento com medidas, distribuição de macros e nutrientes, leitor de código de barras e selo de verificado. Marca, ícones, cores, layout e textos são **próprios** do My Family Pal; nenhuma captura de tela foi copiada para o repositório, e os dados mostrados são os [dados de exemplo canônicos](../../01-requisitos-funcionais/_artefatos/dados-de-exemplo/README.md) (`ART-DADOS-EXEMPLO`): Guilherme ("Você"), Marina e a dependente Lia.
 
-Design é nível 4: o protótipo **não cria requisitos**. As sugestões `ALI-P-21` a `ALI-P-36` ainda não foram decididas; o selo "A decidir" da barra do protótipo cita as de cada estado.
+Design é nível 4: o protótipo **não cria requisitos**. As perguntas `ALI-P-21` a `ALI-P-36` foram decididas na revisão r01 de 2026-12-12 (`ALI-P-33` adiada); o selo "A decidir" só aparece onde algo segue aberto (`ALI-P-12`).
 
 ## Como abrir
 
@@ -98,4 +98,4 @@ Regras aplicadas: as cores dos macros são só os tokens `--mfp-macro-proteina` 
 
 ## Critério para aprovar
 
-Todas as telas e os componentes novos em `3-aprovado`, e as sugestões `ALI-P-21` a `ALI-P-36` decididas.
+Todas as telas e os componentes novos em `3-aprovado`.

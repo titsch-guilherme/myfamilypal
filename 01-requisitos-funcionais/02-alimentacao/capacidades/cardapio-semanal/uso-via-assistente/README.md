@@ -16,7 +16,7 @@ O assistente age com as permissões do usuário do chat. A cobertura por membro 
 |---|---|---|---|---|---|
 | `get_weekly_menu` | query | Devolve o cardápio de uma semana ou dia (refeições, porções, cobertura, estado) | qualquer membro (cobertura conforme `RN-ALI-MACRO-006`) | nenhuma | RF-ALI-CARDAPIO-001, -003, -008, -011 |
 | `generate_weekly_menu` | command | Gera o cardápio da semana (opções: refeições, preferências pontuais) | membro adulto | nenhuma se a semana não tem cardápio; **simples** se substitui um existente | RF-ALI-CARDAPIO-002, -006, -007, -009 |
-| `update_menu_meal` | command | Troca receita, adiciona ou remove receita, ajusta porções | membro adulto | nenhuma em Rascunho; simples em Aprovado [sugestão ALI-P-05] | RF-ALI-CARDAPIO-004 |
+| `update_menu_meal` | command | Troca receita, adiciona ou remove receita, ajusta porções | membro adulto | nenhuma em Rascunho; simples em Aprovado (decidido em 2026-12-12, ALI-P-05) | RF-ALI-CARDAPIO-004 |
 | `duplicate_meal` | command | Replica uma refeição (receitas e porções) para outra refeição ou dia (proposto, backlog) | membro adulto | nenhuma em Rascunho; simples em Aprovado | RF-ALI-CARDAPIO-010 |
 | `duplicate_weekly_menu` | command | Replica um cardápio semanal anterior para outra semana, em Rascunho (proposto, backlog) | membro adulto | **simples** se substitui cardápio existente | RF-ALI-CARDAPIO-012 |
 | `approve_weekly_menu` | command | Aprova o cardápio em Rascunho | membro adulto | simples | RF-ALI-CARDAPIO-005 |

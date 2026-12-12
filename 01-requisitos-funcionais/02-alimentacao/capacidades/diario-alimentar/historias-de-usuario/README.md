@@ -8,13 +8,13 @@ atualizado: 2026-12-12
 
 # historias-de-usuario — diario-alimentar
 
-Todos os requisitos tratam **dado de saúde** (e de dependente): ver `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformidade`. Os nomes das refeições seguem `RN-INI-RESUMO-003`. Toda a capacidade depende de [sugestão ALI-P-21].
+Todos os requisitos tratam **dado de saúde** (e de dependente): ver `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformidade`. Os nomes das refeições seguem `RN-INI-RESUMO-003`. Toda a capacidade depende de (decidido em 2026-12-12, ALI-P-21).
 
 ### RF-ALI-DIARIO-001 — Ver o diário do dia
 
 **Como** membro, **quero** ver o que comi hoje em cada refeição e quanto falta para a minha meta, **para** decidir o que comer no resto do dia.
 
-- Origem: referência Lifesum (diário); [sugestão ALI-P-21]. Regras: `RN-ALI-DIARIO-001` a `-004`. Fluxo: `FL-ALI-DIARIO-01`.
+- Origem: referência Lifesum (diário); (decidido em 2026-12-12, ALI-P-21). Regras: `RN-ALI-DIARIO-001` a `-004`. Fluxo: `FL-ALI-DIARIO-01`.
 
 ```gherkin
 Cenário: Dia com registros e meta completa
@@ -44,9 +44,9 @@ Cenário: Dia vazio
 
 ### RF-ALI-DIARIO-002 — Navegar entre dias
 
-**Como** membro, **quero** voltar a dias anteriores, **para** registrar o que esqueci ou conferir o que comi.
+**Como** membro, **quero** voltar a dias anteriores e ver os próximos, **para** registrar o que esqueci, conferir o que comi e saber quanto vou comer se seguir o cardápio.
 
-- Origem: referência Lifesum (setas e calendário no topo do diário); [sugestão ALI-P-31]. Regras: `RN-ALI-DIARIO-005`.
+- Origem: referência Lifesum (setas e calendário no topo do diário); (decidido em 2026-12-12, revisão r01 do 02), ALI-P-31. Regras: `RN-ALI-DIARIO-005`.
 
 ```gherkin
 Cenário: Dia anterior pelas setas
@@ -59,18 +59,28 @@ Cenário: Escolher a data no calendário
   Então vê o diário daquele dia
   E o botão "Hoje" volta para o dia atual
 
-Cenário: Dia futuro não é aceito
-  Dado que "Marina" está no diário de hoje
-  Então a seta para frente fica desativada
-  E o calendário não deixa escolher datas depois de hoje
-  E o app explica que o planejamento dos próximos dias fica no cardápio [sugestão ALI-P-31]
+Cenário: Dia futuro mostra o planejado
+  Dado que o cardápio aprovado de amanhã tem almoço e jantar para "Marina"
+  Quando ela toca na seta para frente
+  Então vê o diário de amanhã com as refeições do cardápio, cada uma com a porção dela e a marca "Planejado"
+  E o topo mostra "Consumo estimado se seguir o cardápio" contra a meta dela
+  E não há "Adicionar alimento" nesse dia
+
+Cenário: Planejado não conta como consumido
+  Dado que hoje "Marina" ainda não registrou o jantar planejado
+  Então o jantar não entra no consumido de hoje até ela tocar em "Comi o planejado"
+
+Cenário: Dia futuro sem cardápio
+  Dado que não há cardápio para a semana que vem
+  Quando "Marina" abre um dia da semana que vem
+  Então vê "Ainda não há cardápio para este dia." com o atalho para o cardápio
 ```
 
 ### RF-ALI-DIARIO-003 — Registrar um alimento numa refeição
 
 **Como** membro, **quero** registrar um alimento com a quantidade que comi, **para** que o diário some as calorias e os macros.
 
-- Origem: referência Lifesum (detalhe do alimento com quantidade, medida, refeição e "Track"); [sugestão ALI-P-21]. Regras: `RN-ALI-DIARIO-001`, `-002`, `-006`, `-012`; `RN-ALI-ALIMENTO-013`. Fluxo: `FL-ALI-DIARIO-01`.
+- Origem: referência Lifesum (detalhe do alimento com quantidade, medida, refeição e "Track"); (decidido em 2026-12-12, ALI-P-21). Regras: `RN-ALI-DIARIO-001`, `-002`, `-006`, `-012`; `RN-ALI-ALIMENTO-013`. Fluxo: `FL-ALI-DIARIO-01`.
 
 ```gherkin
 Cenário: Registro com a medida do alimento
@@ -264,7 +274,7 @@ Cenário: Refeição de destino já tem itens
 
 **Como** responsável, **quero** registrar o que o meu filho comeu, **para** acompanhar a alimentação dele; **como** adulto, **quero** ver o diário do meu cônjuge, **para** planejar juntos.
 
-- Origem: contexto familiar; regra de adultos (decidido em 2026-12-07: adultos veem e editam as informações uns dos outros) aplicada ao diário [sugestão ALI-P-22]. Regras: `RN-ALI-DIARIO-008`; `RN-IDF-MEMBRO-005`, `-012`.
+- Origem: contexto familiar; regra de adultos (decidido em 2026-12-07: adultos veem e editam as informações uns dos outros) aplicada ao diário (decidido em 2026-12-12, ALI-P-22). Regras: `RN-ALI-DIARIO-008`; `RN-IDF-MEMBRO-005`, `-012`.
 
 ```gherkin
 Cenário: Responsável registra para o dependente
@@ -282,16 +292,16 @@ Cenário: Dependente com conta vê só o próprio
   Então o seletor de membro do diário não aparece para ela
   E ela registra e edita só o próprio diário
 
-Cenário: Membro adulto que não é responsável
-  Dado que "Marina" é adulta e não é responsável pela Lia
-  Então "Lia" não aparece no seletor de membro do diário dela
+Cenário: Outro adulto da família
+  Dado que "Marina" é adulta sem papel de administrador
+  Então "Lia" aparece no seletor de membro do diário dela, porque todo adulto é responsável pelos dependentes (decidido em 2026-12-12, revisão r01 do 02)
 ```
 
 ### RF-ALI-DIARIO-012 — Nutrientes do dia
 
 **Como** membro, **quero** ver fibras, açúcares e sódio do que comi no dia, **para** acompanhar mais do que calorias.
 
-- Origem: referência Lifesum (informação nutricional do alimento e da refeição); artefato `_artefatos/catalogo-de-nutrientes`; [sugestão ALI-P-27]. Regras: `RN-ALI-DIARIO-013`; `RN-ALI-ALIMENTO-014`.
+- Origem: referência Lifesum (informação nutricional do alimento e da refeição); artefato `_artefatos/catalogo-de-nutrientes`; (decidido em 2026-12-12, ALI-P-27). Regras: `RN-ALI-DIARIO-013`; `RN-ALI-ALIMENTO-014`.
 
 ```gherkin
 Cenário: Nutrientes somados
@@ -308,7 +318,7 @@ Cenário: Nutriente com dado parcial
 
 **Como** membro com meta de calorias, **quero** ver quanto é razoável comer em cada refeição, **para** distribuir a meta ao longo do dia.
 
-- Origem: referência Lifesum ("Recommended … kcal" em cada refeição); artefato `_artefatos/catalogo-de-objetivos-nutricionais`; [sugestão ALI-P-29]. Regras: `RN-ALI-DIARIO-004`.
+- Origem: referência Lifesum ("Recommended … kcal" em cada refeição); artefato `_artefatos/catalogo-de-objetivos-nutricionais`; (decidido em 2026-12-12, ALI-P-29). Regras: `RN-ALI-DIARIO-004`.
 
 ```gherkin
 Cenário: Faixa no jantar
@@ -330,7 +340,7 @@ Cenário: Sem meta de calorias
 
 **Como** membro, **quero** ver no topo do diário quanto comi, quanto falta e como estão os macros, **para** decidir a próxima refeição.
 
-- Origem: referência Lifesum (topo do diário com "Eaten", "Remaining", meta e cartões de carboidrato, proteína e gordura; cartão "Daily intake" na busca com "Adjust macronutrients"); [sugestão ALI-P-34] (sem calorias gastas). Regras: `RN-ALI-DIARIO-003`, `RN-ALI-DIARIO-015`; `RN-ALI-MACRO-001`.
+- Origem: referência Lifesum (topo do diário com "Eaten", "Remaining", meta e cartões de carboidrato, proteína e gordura; cartão "Daily intake" na busca com "Adjust macronutrients"); (decidido em 2026-12-12, ALI-P-34) (sem calorias gastas). Regras: `RN-ALI-DIARIO-003`, `RN-ALI-DIARIO-015`; `RN-ALI-MACRO-001`.
 
 ```gherkin
 Cenário: Resumo com meta

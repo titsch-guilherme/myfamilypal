@@ -14,7 +14,9 @@
     "calorieGoalLimits",
     "staleWeightDeltaKg",
     "mealDistribution",
-    "mealsSource"
+    "mealsSource",
+    "paceUnit",
+    "basalSource"
   ],
   "additionalProperties": false,
   "properties": {
@@ -233,6 +235,20 @@
     },
     "mealsSource": {
       "const": "RN-INI-RESUMO-003"
+    },
+    "paceUnit": {
+      "const": "percent-of-body-weight-per-week",
+      "description": "Unit of goals[].paces: percent of current body weight per week (0.5 = 0.5%). Decided in review r01 of module 02 (ALI-P-15)."
+    },
+    "basalSource": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "informed",
+          "calculated"
+        ]
+      },
+      "description": "Where the resting expenditure comes from: the value the person informs, or the formula."
     }
   },
   "$defs": {

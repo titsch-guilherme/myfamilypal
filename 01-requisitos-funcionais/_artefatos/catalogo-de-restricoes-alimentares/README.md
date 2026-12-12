@@ -11,7 +11,7 @@ atualizado: 2026-12-12
 
 # Catálogo de restrições alimentares
 
-Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define as **dietas** (vegetariana, vegana, pescetariana), o que cada uma exclui, os **alérgenos** que um alimento pode conter e as **alergias e intolerâncias** que um membro pode ter, cada uma ligada aos alérgenos (`RN-ALI-RESTRICAO-001`, `-002`). Referência de funcionalidade: "Dietary needs & preferences" do Lifesum; a lista de alérgenos segue os nove alérgenos principais dos EUA (`usMajor: true`: leite, ovo, peixe, crustáceos, castanhas e nozes, amendoim, trigo, soja e gergelim), mais moluscos e cereais com glúten. **Rascunho, [sugestão ALI-P-26].**
+Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define as **dietas** (vegetariana, vegana, pescetariana), o que cada uma exclui, os **alérgenos** que um alimento pode conter e as **alergias e intolerâncias** que um membro pode ter, cada uma ligada aos alérgenos (`RN-ALI-RESTRICAO-001`, `-002`). Referência de funcionalidade: "Dietary needs & preferences" do Lifesum; a lista de alérgenos segue os nove alérgenos principais dos EUA (`usMajor: true`: leite, ovo, peixe, crustáceos, castanhas e nozes, amendoim, trigo, soja e gergelim), mais moluscos e cereais com glúten. **Rascunho, (decidido em 2026-12-12, ALI-P-26).**
 
 | Arquivo | O que é |
 |---|---|

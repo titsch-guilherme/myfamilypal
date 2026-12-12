@@ -22,7 +22,7 @@ O assistente age com as permissões do usuário do chat (`RN-IA-LIMITES-001`). A
 
 | Pedido do usuário | Comportamento esperado |
 |---|---|
-| "A Lia é alérgica a amendoim" | Se o usuário é responsável pela Lia: `set_dietary_restrictions` com confirmação simples; oferece gerar de novo o cardápio em rascunho. |
+| "A Lia é alérgica a amendoim" | Se o usuário é adulto da família: `set_dietary_restrictions` com confirmação simples; oferece gerar de novo o cardápio em rascunho. |
 | "Alguém aqui tem alergia?" | `get_dietary_restrictions` de todos os membros visíveis. |
 | "Esse strogonoff tem lactose?" | `get_recipe`; responde pelos alérgenos herdados e diz se algum ingrediente não tem dado. |
 
@@ -40,8 +40,8 @@ Cenário: Alergia de dependente pelo chat
   Então o assistente mostra "Alergia a amendoim" como mudança nas restrições da Lia com "Confirmar" e "Cancelar"
   E só chama set_dietary_restrictions após o toque em "Confirmar"
 
-Cenário: Membro que não é responsável
-  Dado que "Marina" é adulta e não é responsável pela Lia
-  Quando pede "marca que a Lia é alérgica a ovo"
-  Então o assistente explica que só os responsáveis pela Lia alteram as restrições dela
+Cenário: Dependente pede para outro membro
+  Dado que o usuário do chat é "Lia", dependente com conta vinculada
+  Quando pede "marca que a Marina é vegetariana"
+  Então o assistente explica que ela só altera as próprias restrições
 ```

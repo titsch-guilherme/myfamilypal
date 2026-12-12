@@ -11,7 +11,7 @@ atualizado: 2026-12-12
 
 # Catálogo de objetivos nutricionais
 
-Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Guarda os parâmetros da meta sugerida e das distribuições padrão (`RN-ALI-MACRO-011` a `-016`, `RN-ALI-DIARIO-004`): objetivos (perder, manter, ganhar peso) com ritmos aceitos, ritmo recomendado e distribuição padrão de macros; níveis de atividade com o fator; a fórmula de Mifflin-St Jeor; 7.700 kcal por kg; arredondamento; pisos diários por sexo; limites da meta de calorias; a diferença de peso que torna a meta antiga; e a participação de cada refeição na meta, com e sem lanche da noite. Os nomes e as janelas das refeições não ficam aqui: a casa é `RN-INI-RESUMO-003`. Referência de funcionalidade: "My goal" e "Adjust macronutrients" do Lifesum. **Rascunho, [sugestão ALI-P-24] e [sugestão ALI-P-29].**
+Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Guarda os parâmetros da meta sugerida e das distribuições padrão (`RN-ALI-MACRO-011` a `-016`, `RN-ALI-DIARIO-004`): objetivos (perder, manter, ganhar peso) com ritmos aceitos, ritmo recomendado e distribuição padrão de macros; níveis de atividade com o fator; a fórmula de Mifflin-St Jeor; 7.700 kcal por kg; arredondamento; pisos diários por sexo; limites da meta de calorias; a diferença de peso que torna a meta antiga; e a participação de cada refeição na meta, com e sem lanche da noite. Os nomes e as janelas das refeições não ficam aqui: a casa é `RN-INI-RESUMO-003`. Referência de funcionalidade: "My goal" e "Adjust macronutrients" do Lifesum. **Rascunho, (decidido em 2026-12-12, ALI-P-24) e (decidido em 2026-12-12, ALI-P-29).**
 
 | Arquivo | O que é |
 |---|---|
@@ -22,8 +22,9 @@ Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-aliment
 
 | Seção | Conteúdo |
 |---|---|
-| `goals` | Perder (0,25 a 1 kg/semana, 0,5 recomendado, 45/25/30), manter (50/20/30), ganhar (0,25 a 0,5 kg/semana, 0,25 recomendado, 45/25/30) |
+| `goals` | Perder (0,5% a 1% do peso por semana, 0,5% recomendado, 45/25/30), manter (50/20/30), ganhar (0,5% a 1% do peso por semana, 0,5% recomendado, 45/25/30). `paceUnit`: % do peso atual por semana (decidido em 2026-12-12, revisão r01 do 02, ALI-P-15) |
 | `activityLevels` | Sedentário 1,2 · leve 1,375 · moderado 1,55 · ativo 1,725 · muito ativo 1,9 |
+| `basalSource` | Gasto em repouso informado pela pessoa ou calculado pela fórmula (decidido em 2026-12-12, revisão r01 do 02, ALI-P-15) |
 | `formula` | 10 × peso + 6,25 × altura − 5 × idade + 5 (homem) ou − 161 (mulher); 7.700 kcal/kg; arredondar a 10 kcal |
 | `minimumDailyKcal` | 1.500 (homem), 1.200 (mulher) |
 | `calorieGoalLimits` | 800 a 6.000 kcal |

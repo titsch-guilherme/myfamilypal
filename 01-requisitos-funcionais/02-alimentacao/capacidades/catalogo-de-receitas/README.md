@@ -23,12 +23,12 @@ Administrador e membro adulto (criam, editam, excluem), dependente com conta vin
 | RF-ALI-RECEITA-001 | Listar e buscar receitas da família | protótipo `Receitas` | rascunho |
 | RF-ALI-RECEITA-002 | Ver receita | protótipo `Receitas` | rascunho |
 | RF-ALI-RECEITA-003 | Criar receita | pedido (iteração 1) | rascunho |
-| RF-ALI-RECEITA-004 | Editar receita | derivado; [sugestão ALI-P-10] | rascunho |
-| RF-ALI-RECEITA-005 | Excluir receita | derivado; [sugestão ALI-P-10] | rascunho |
+| RF-ALI-RECEITA-004 | Editar receita | derivado; (decidido em 2026-12-12, ALI-P-10) | rascunho |
+| RF-ALI-RECEITA-005 | Excluir receita | derivado; (decidido em 2026-12-12, ALI-P-10) | rascunho |
 | RF-ALI-RECEITA-006 | Macros calculados da receita | pedido (iteração 1), protótipo `Receitas` | rascunho |
 | RF-ALI-RECEITA-007 | Foto da receita | referência Lifesum ("Photo of meal") | rascunho |
-| RF-ALI-RECEITA-008 | Ingrediente numa medida do alimento | referência Lifesum ("0.5 tablespoon (15 ml)"); [sugestão ALI-P-28] | rascunho |
-| RF-ALI-RECEITA-009 | Valores por ingrediente e nutrientes por porção | referência Lifesum ("Meal content (per serving)", "Nutritional information (per serving)"); [sugestão ALI-P-27] | rascunho |
+| RF-ALI-RECEITA-008 | Ingrediente numa medida do alimento | referência Lifesum ("0.5 tablespoon (15 ml)"); (decidido em 2026-12-12, ALI-P-28) | rascunho |
+| RF-ALI-RECEITA-009 | Valores por ingrediente e nutrientes por porção | referência Lifesum ("Meal content (per serving)", "Nutritional information (per serving)"); (decidido em 2026-12-12, ALI-P-27) | rascunho |
 
 ## Documentos
 

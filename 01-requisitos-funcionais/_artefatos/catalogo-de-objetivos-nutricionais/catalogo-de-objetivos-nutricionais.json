@@ -19,7 +19,6 @@
       },
       "direction": -1,
       "paces": [
-        0.25,
         0.5,
         0.75,
         1.0
@@ -62,10 +61,11 @@
       },
       "direction": 1,
       "paces": [
-        0.25,
-        0.5
+        0.5,
+        0.75,
+        1.0
       ],
-      "recommendedPace": 0.25,
+      "recommendedPace": 0.5,
       "macroSplit": {
         "carbohydrate": 45,
         "protein": 25,
@@ -73,6 +73,7 @@
       }
     }
   ],
+  "paceUnit": "percent-of-body-weight-per-week",
   "activityLevels": [
     {
       "id": "sedentary",
@@ -173,5 +174,9 @@
       "late-night-snack": 10
     }
   },
-  "mealsSource": "RN-INI-RESUMO-003"
+  "mealsSource": "RN-INI-RESUMO-003",
+  "basalSource": [
+    "informed",
+    "calculated"
+  ]
 }

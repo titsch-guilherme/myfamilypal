@@ -1,12 +1,14 @@
 ---
 id: ADR-0049
-status: proposto
+status: rejeitado
 deriva_de: [ADR-0042, ADR-0038, 01-requisitos-funcionais/02-alimentacao (RF-ALI-DIARIO-003, -006, -008, -017; RN-ALI-DIARIO-019; ALI-P-36)]
 afeta: [app-android, app-ios, servico-alimentacao, codigo/contratos/nutrition]
 atualizado: 2026-12-12
 ---
 
 # ADR-0049 — Registro no próprio diário sem conexão (exceção ao ADR-0042)
+
+> **Rejeitado em 2026-12-12** pelo responsável na revisão r01 do módulo 02 (ALI-P-36): "ações são online first, offline first é apenas leitura". O diário segue o ADR-0042 sem exceção: sem conexão, só leitura (`RN-ALI-DIARIO-019`). O texto abaixo fica como registro da proposta.
 
 ## Contexto
 

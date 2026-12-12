@@ -56,7 +56,7 @@ Cenário: Sem receitas
 
 **Como** membro adulto, **quero** ver quanto das metas de cada pessoa o cardápio atende em cada dia, **para** saber se o plano é bom.
 
-- Origem: protótipo `Cardapio.dc.html` ("Metas atendidas no dia": Prot. 98% Carb. 97% Gord. 96% por membro); [sugestão ALI-P-03]; (decidido em 2026-12-07, PQ-028). Regras: `RN-ALI-CARDAPIO-005`, `RN-ALI-MACRO-006`.
+- Origem: protótipo `Cardapio.dc.html` ("Metas atendidas no dia": Prot. 98% Carb. 97% Gord. 96% por membro); (decidido em 2026-12-12, ALI-P-03); (decidido em 2026-12-07, PQ-028). Regras: `RN-ALI-CARDAPIO-005`, `RN-ALI-MACRO-006`.
 
 ```gherkin
 Cenário: Cobertura do dia
@@ -78,7 +78,7 @@ Cenário: Membro sem meta
 
 **Como** membro adulto, **quero** trocar a receita de uma refeição, remover ou ajustar porções, **para** adaptar o plano à semana.
 
-- Origem: protótipo `Cardapio.dc.html` (rascunho, depois aprovação); [sugestão ALI-P-05]. Regras: `RN-ALI-CARDAPIO-003`, `-004`, `-009`. Fluxo: `FL-ALI-CARDAPIO-02`.
+- Origem: protótipo `Cardapio.dc.html` (rascunho, depois aprovação); (decidido em 2026-12-12, ALI-P-05). Regras: `RN-ALI-CARDAPIO-003`, `-004`, `-009`. Fluxo: `FL-ALI-CARDAPIO-02`.
 
 ```gherkin
 Cenário: Trocar a receita
@@ -100,7 +100,7 @@ Cenário: Receita de categoria incompatível
 
 **Como** membro adulto, **quero** aprovar o cardápio, **para** que ele passe a ser o plano oficial da família.
 
-- Origem: protótipo `Cardapio.dc.html` ("Aprovar cardápio da semana"); [sugestão ALI-P-05]. Regras: `RN-ALI-CARDAPIO-002`, `-010`.
+- Origem: protótipo `Cardapio.dc.html` ("Aprovar cardápio da semana"); (decidido em 2026-12-12, ALI-P-05). Regras: `RN-ALI-CARDAPIO-002`, `-010`.
 
 ```gherkin
 Cenário: Aprovação
@@ -112,7 +112,7 @@ Cenário: Aprovação
 Cenário: Edição de cardápio aprovado
   Dado o cardápio Aprovado
   Quando o usuário ajusta uma refeição
-  Então o cardápio continua Aprovado e a alteração é registrada [sugestão ALI-P-05]
+  Então o cardápio continua Aprovado e a alteração é registrada (decidido em 2026-12-12, ALI-P-05)
 ```
 
 ### RF-ALI-CARDAPIO-006 — Gerar de novo, substituindo o cardápio existente
@@ -138,7 +138,7 @@ Cenário: Cancelar
 
 **Como** membro adulto, **quero** pedir o cardápio com condições da semana (sem peixe, jantar de quarta mais leve), **para** que o plano reflita o que preciso agora.
 
-- Origem: protótipo `Assistente.dc.html` ("Monta o cardápio da semana que vem, sem peixe e com o jantar de quarta mais leve."); [sugestão ALI-P-06]. Regras: `RN-ALI-CARDAPIO-008`.
+- Origem: protótipo `Assistente.dc.html` ("Monta o cardápio da semana que vem, sem peixe e com o jantar de quarta mais leve."); (decidido em 2026-12-12, ALI-P-06). Regras: `RN-ALI-CARDAPIO-008`.
 
 ```gherkin
 Cenário: Excluir um ingrediente
@@ -158,7 +158,7 @@ Cenário: Preferência que não pode ser atendida
 
 **Como** membro, **quero** ver outras semanas, **para** planejar adiante e consultar o que foi servido.
 
-- Origem: derivado; [sugestão ALI-P-20]. Regras: `RN-ALI-CARDAPIO-011`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-20). Regras: `RN-ALI-CARDAPIO-011`.
 
 ```gherkin
 Cenário: Navegação
@@ -174,7 +174,7 @@ Cenário: Semana passada
 
 **Como** membro adulto, **quero** ser avisado quando o catálogo ou as metas não permitem um bom plano, **para** saber o que fazer.
 
-- Origem: derivado; [sugestão ALI-P-07]. Regras: `RN-ALI-CARDAPIO-007`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-07). Regras: `RN-ALI-CARDAPIO-007`.
 
 ```gherkin
 Cenário: Cobertura baixa

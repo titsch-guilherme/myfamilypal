@@ -8,13 +8,13 @@ atualizado: 2026-12-12
 
 # historias-de-usuario — preferencias-e-restricoes
 
-Alergia e intolerância são **dado de saúde**: `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformidade`. Toda a capacidade depende de [sugestão ALI-P-26]. Dietas e alérgenos: `_artefatos/catalogo-de-restricoes-alimentares`.
+Alergia e intolerância são **dado de saúde**: `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformidade`. Toda a capacidade depende de (decidido em 2026-12-12, ALI-P-26). Dietas e alérgenos: `_artefatos/catalogo-de-restricoes-alimentares`.
 
 ### RF-ALI-RESTRICAO-001 — Definir a dieta do membro
 
 **Como** membro adulto, **quero** dizer que sou vegetariano, **para** que o cardápio e os avisos considerem isso.
 
-- Origem: referência Lifesum ("Food preferences": Vegan, Vegetarian, Pescatarian); artefato `_artefatos/catalogo-de-restricoes-alimentares`; [sugestão ALI-P-26]. Regras: `RN-ALI-RESTRICAO-001`, `-002`, `-007`. Fluxo: `FL-ALI-RESTRICAO-01`.
+- Origem: referência Lifesum ("Food preferences": Vegan, Vegetarian, Pescatarian); artefato `_artefatos/catalogo-de-restricoes-alimentares`; (decidido em 2026-12-12, ALI-P-26). Regras: `RN-ALI-RESTRICAO-001`, `-002`, `-007`. Fluxo: `FL-ALI-RESTRICAO-01`.
 
 ```gherkin
 Cenário: Escolher uma dieta
@@ -36,7 +36,7 @@ Cenário: Sem dieta
 
 **Como** membro adulto, **quero** marcar que sou intolerante à lactose, **para** ser avisado e não receber receitas com leite no cardápio.
 
-- Origem: referência Lifesum ("Allergies": nuts, fish, shellfish, egg, milk, lactose, gluten, wheat); artefato `_artefatos/catalogo-de-restricoes-alimentares` (alérgenos principais dos EUA); [sugestão ALI-P-26]. Regras: `RN-ALI-RESTRICAO-001`, `-002`, `-007`.
+- Origem: referência Lifesum ("Allergies": nuts, fish, shellfish, egg, milk, lactose, gluten, wheat); artefato `_artefatos/catalogo-de-restricoes-alimentares` (alérgenos principais dos EUA); (decidido em 2026-12-12, ALI-P-26). Regras: `RN-ALI-RESTRICAO-001`, `-002`, `-007`.
 
 ```gherkin
 Cenário: Marcar alergias
@@ -64,16 +64,16 @@ Cenário: Responsável define
   Quando abre "Dieta e alergias" no perfil da Lia e liga "Alergia a amendoim"
   Então a alergia fica nas restrições da Lia
 
-Cenário: Membro que não é responsável
-  Dado que "Marina" é adulta e não é responsável pela Lia
-  Então ela vê as alergias da Lia nos avisos do cardápio, mas não as altera
+Cenário: Outro adulto da família
+  Dado que "Marina" é adulta sem papel de administrador
+  Então ela também vê e altera as alergias da Lia (decidido em 2026-12-12, revisão r01 do 02)
 ```
 
 ### RF-ALI-RESTRICAO-004 — Cardápio respeita as restrições de quem come
 
 **Como** quem planeja o cardápio, **quero** que o app não proponha receitas que alguém da família não pode comer, **para** não ter que conferir cada refeição.
 
-- Origem: derivado do cardápio único da família; [sugestão ALI-P-26]. Regras: `RN-ALI-RESTRICAO-004`, `-005`; `RN-ALI-CARDAPIO-007`, `-008`.
+- Origem: derivado do cardápio único da família; (decidido em 2026-12-12, ALI-P-26). Regras: `RN-ALI-RESTRICAO-004`, `-005`; `RN-ALI-CARDAPIO-007`, `-008`.
 
 ```gherkin
 Cenário: Receita com alérgeno fica de fora

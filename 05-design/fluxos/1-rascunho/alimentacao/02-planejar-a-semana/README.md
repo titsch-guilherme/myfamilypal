@@ -48,4 +48,4 @@ A partir de `expanded`, a cobertura das metas fica à esquerda e as refeições 
 
 ## Critério para aprovar
 
-Todas as telas em `3-aprovado` e as sugestões `ALI-P-04`, `ALI-P-10`, `ALI-P-20`, `ALI-P-26`, `ALI-P-28` e `ALI-P-35` decididas.
+Todas as telas em `3-aprovado` (as perguntas que o fluxo usa foram decididas na revisão r01 de 2026-12-12).

@@ -77,7 +77,7 @@ Cenário: Sem permissão
 
 **Como** membro adulto, **quero** alterar uma receita, **para** corrigi-la ou adaptá-la.
 
-- Origem: derivado; [sugestão ALI-P-10]. Regras: `RN-ALI-RECEITA-006`. Fluxo: `FL-ALI-RECEITA-03`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-10). Regras: `RN-ALI-RECEITA-006`. Fluxo: `FL-ALI-RECEITA-03`.
 
 ```gherkin
 Cenário: Alterar ingrediente
@@ -96,7 +96,7 @@ Cenário: Cardápios existentes
 
 **Como** membro adulto, **quero** excluir uma receita que a família não faz mais, **para** que ela não seja planejada.
 
-- Origem: derivado; [sugestão ALI-P-10]. Regras: `RN-ALI-RECEITA-006`. Fluxo: `FL-ALI-RECEITA-03`.
+- Origem: derivado; (decidido em 2026-12-12, ALI-P-10). Regras: `RN-ALI-RECEITA-006`. Fluxo: `FL-ALI-RECEITA-03`.
 
 ```gherkin
 Cenário: Exclusão confirmada
@@ -149,7 +149,7 @@ Cenário: Sem permissão
 
 **Como** membro adulto, **quero** informar "meia colher de sopa de molho inglês", **para** montar a receita como ela é escrita.
 
-- Origem: referência Lifesum (ingredientes como "0.5 tablespoon (15 ml)", "0.25 medium (114 g)", "2 standard serving (120 g)"); artefato `_artefatos/catalogo-de-medidas-de-porcao`; [sugestão ALI-P-28]. Regras: `RN-ALI-RECEITA-003`; `RN-ALI-ALIMENTO-013`.
+- Origem: referência Lifesum (ingredientes como "0.5 tablespoon (15 ml)", "0.25 medium (114 g)", "2 standard serving (120 g)"); artefato `_artefatos/catalogo-de-medidas-de-porcao`; (decidido em 2026-12-12, ALI-P-28). Regras: `RN-ALI-RECEITA-003`; `RN-ALI-ALIMENTO-013`.
 
 ```gherkin
 Cenário: Ingrediente em colher de sopa
@@ -166,7 +166,7 @@ Cenário: Medida que o alimento não tem
 
 **Como** membro, **quero** ver quanto cada ingrediente pesa nas calorias da receita, **para** saber o que mudar para deixá-la mais leve.
 
-- Origem: referência Lifesum ("Meal content (per serving)" com kcal e macros de cada ingrediente; "Nutritional information (per serving)"); [sugestão ALI-P-27]. Regras: `RN-ALI-RECEITA-004`, `-010`; `RN-ALI-ALIMENTO-016`.
+- Origem: referência Lifesum ("Meal content (per serving)" com kcal e macros de cada ingrediente; "Nutritional information (per serving)"); (decidido em 2026-12-12, ALI-P-27). Regras: `RN-ALI-RECEITA-004`, `-010`; `RN-ALI-ALIMENTO-016`.
 
 ```gherkin
 Cenário: Conteúdo por porção

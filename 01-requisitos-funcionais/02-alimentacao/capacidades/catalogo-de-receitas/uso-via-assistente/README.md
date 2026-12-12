@@ -37,7 +37,7 @@ O assistente age com as permissões do usuário do chat. Receitas não são dado
 
 ## O que não é feito pelo assistente
 
-- Importar receitas de sites ou fotos nesta fase [sugestão ALI-P-11].
+- Importar receitas de sites ou fotos nesta fase (decidido em 2026-12-12, ALI-P-11).
 
 ## Critérios de aceite
 

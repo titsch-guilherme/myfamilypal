@@ -38,7 +38,7 @@ Dado sensível: `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformid
 
 - Ator principal: responsável.
 - Requisitos: RF-ALI-MACRO-002.
-- Pré-condições: o usuário é administrador; existe o perfil do dependente.
+- Pré-condições: o usuário é adulto da família (qualquer adulto é responsável, decidido em 2026-12-12, revisão r01 do 02); existe o perfil do dependente.
 
 **Caminho feliz**
 1. No perfil do dependente (`05-design/telas/3-aprovado/identidade-e-familia/Dependente/Dependente.dc.html`), toca em "Metas diárias de macros".
@@ -46,7 +46,7 @@ Dado sensível: `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformid
 3. O responsável informa os valores e salva, como em `FL-ALI-MACRO-01`.
 
 **Erros**
-- E1 — o usuário não é responsável: a ação não é oferecida; se a chamada chegar ao serviço, é recusada (`RN-IDF-MEMBRO-013`).
+- E1 — o usuário é dependente: a ação não é oferecida; se a chamada chegar ao serviço, é recusada (`RN-IDF-MEMBRO-013`).
 
 ### FL-ALI-MACRO-03 — Adulto edita a meta de outro adulto (sem delegação)
 
@@ -64,7 +64,7 @@ Não há etapa de consentimento nem revogação.
 ### FL-ALI-MACRO-04 — Definir a meta por calorias e distribuição
 
 - Ator principal: membro adulto (ou responsável, para o dependente).
-- Requisitos: RF-ALI-MACRO-009, -011. [sugestão ALI-P-23]
+- Requisitos: RF-ALI-MACRO-009, -011. (decidido em 2026-12-12, ALI-P-23)
 
 **Caminho feliz**
 1. Na tela de metas, escolhe o modo "Calorias e %".
@@ -78,7 +78,7 @@ Não há etapa de consentimento nem revogação.
 ### FL-ALI-MACRO-05 — Calcular uma meta sugerida
 
 - Ator principal: membro adulto, para si ou para outro adulto.
-- Requisitos: RF-ALI-MACRO-010, -012. [sugestão ALI-P-24]
+- Requisitos: RF-ALI-MACRO-010, -012. (decidido em 2026-12-12, ALI-P-24)
 - Pré-condições: o membro-alvo é adulto.
 
 **Caminho feliz**
@@ -86,9 +86,9 @@ Não há etapa de consentimento nem revogação.
 2. Escolhe o objetivo: "Perder peso", "Manter peso" ou "Ganhar peso" (já marcado se há objetivo de peso ativo no módulo Saúde).
 3. Confirma o peso atual (último registro) ou informa um novo.
 4. Informa o peso alvo (perder ou ganhar).
-5. Escolhe o ritmo por semana, com o recomendado em destaque (perder ou ganhar).
+5. Escolhe o ritmo por semana: 0,5%, 0,75% ou 1% do peso atual, cada um também em kg, com 0,5% em destaque (perder ou ganhar; decidido em 2026-12-12, ALI-P-15).
 6. Escolhe o nível de atividade.
-7. Se faltar altura, sexo ou data de nascimento, o app pede só o que falta, com a explicação.
+7. Escolhe de onde vem o gasto em repouso: "Calcular pelo perfil" ou "Informar meu gasto em repouso". Calculando, se faltar altura, sexo ou data de nascimento, o app pede só o que falta, com a explicação.
 8. O app mostra a sugestão: calorias, distribuição, a conta em linguagem simples e o aviso de saúde.
 9. Toca em "Usar esta meta"; a meta vira uma nova versão com origem "calculada" e o objetivo de peso é criado, se não existia.
 

@@ -18,7 +18,7 @@ atualizado: 2026-12-12
 
 ```
 Alimentação (seletor de seção: Cardápio | Diário | Receitas | Alimentos; abre em Cardápio, ALI-P-35)
- > Diário  (Chips: Você | Marina | Lia)   ‹ dia ›  (futuro ──▶ `futuro` "Os próximos dias ficam no cardápio.")
+ > Diário  (Chips: Você | Marina | Lia)   ‹ dia ›  (próximo dia ──▶ `futuro`: o planejado e o consumo estimado)
    [Diario `hoje`] resumo do dia (consumido, restante, meta, macros) + 5 refeições com faixa e situação
      ├─ refeição vazia com cardápio ──▶ "Comi o planejado" ──▶ [`comiPlanejado`] Snackbar com Desfazer
      ├─ toca no cabeçalho da refeição ──▶ [`refeicao`] total, faixa, distribuição, itens e nutrientes
@@ -44,8 +44,8 @@ Alimentação (seletor de seção: Cardápio | Diário | Receitas | Alimentos; a
 
 ## Desvios e erros
 
-- Sem conexão nos apps: o registro fica no aparelho, marcado "Aguardando conexão" ([`semConexao`]), e entra no diário quando a conexão volta (RN-ALI-DIARIO-019, ADR-0049, sugestão `ALI-P-36`). Na web, sem conexão, o registro não é feito.
-- Dia futuro: a seta de próximo dia fica desativada em hoje; uma data futura escolhida pelo calendário mostra o aviso e o atalho para o cardápio.
+- Sem conexão: o diário mostra os dias guardados, só para leitura; adicionar avisa que precisa de conexão e nada fica em fila ([`semConexao`], RN-ALI-DIARIO-019, ALI-P-36).
+- Dia futuro: a seta de próximo dia e o calendário levam ao planejado do cardápio, com o consumo estimado e sem "Adicionar" ([`futuro`], RN-ALI-DIARIO-005, ALI-P-31).
 - Restrição: o aviso não bloqueia (RN-ALI-DIARIO-012).
 - Outro membro: adultos registram uns nos outros; o dependente é registrado pelos responsáveis (`marina`, `lia`).
 
@@ -55,4 +55,4 @@ A partir de `expanded`, o resumo do dia fica à esquerda e as refeições à dir
 
 ## Critério para aprovar
 
-Todas as telas em `3-aprovado` e as sugestões `ALI-P-21`, `ALI-P-22`, `ALI-P-26`, `ALI-P-27`, `ALI-P-31`, `ALI-P-34`, `ALI-P-35` e `ALI-P-36` decididas.
+Todas as telas em `3-aprovado` (as perguntas que o fluxo usa foram decididas na revisão r01 de 2026-12-12).

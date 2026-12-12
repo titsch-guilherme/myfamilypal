@@ -12,7 +12,7 @@ atualizado: 2026-12-12
 
 **Como** membro, **quero** contar ao assistente o que comi, **para** registrar a refeição sem procurar cada alimento.
 
-- Origem: referência Lifesum (registro por IA); [sugestão ALI-P-33]. Regras: `RN-IA-REGISTRO-001` a `-005`. Fluxo: `FL-IA-REGISTRO-01`.
+- Origem: referência Lifesum (registro por IA); (adiado, ALI-P-33, `ADI-013`). Regras: `RN-IA-REGISTRO-001` a `-005`. Fluxo: `FL-IA-REGISTRO-01`.
 
 ```gherkin
 Cenário: Descrição com medidas

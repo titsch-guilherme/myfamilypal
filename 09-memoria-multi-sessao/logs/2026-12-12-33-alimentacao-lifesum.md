@@ -39,6 +39,10 @@ Requisitos funcionais do módulo de alimentação com o Lifesum como referência
 
 A branch recebeu a main com o PR 44: `divergencias.md` resolvido mantendo as duas partes (DIV-001 a 010 da main, DIV-011 a 014 deste módulo); arquivos de revisão do módulo 03 ficaram com a versão da main. Os nomes dos exemplos seguem `ART-DADOS-EXEMPLO`: Guilherme ("Você"), Marina e a dependente Lia (tom 4). "Carlos", "Theo" e "Pedro" saíram dos Gherkin do 02 e do registro alimentar do 04; nos protótipos, Lia substitui Theo, Guilherme tem intolerância à lactose, Marina é vegetariana e Lia tem alergia a amendoim, como nos RFs. `dados_de_exemplo.py verificar --modulo alimentacao`: 0 diferenças. Rodada r01 gerada de novo e artefato republicado.
 
+## Decisões da rodada r01 e rodada r02
+
+O responsável decidiu 34 itens da r01 (25 aprovados, 9 rejeitados com resposta), registrados sem `--propagar`; ata em `08-governanca/atas-e-decisoes/2026-12-12-revisao-r01-alimentacao.md`. Retrabalho: qualquer adulto gerencia os dependentes (módulos 01 e 03 em `DIV-015`); meta sugerida com ritmo de 0,5% a 1% do peso por semana e gasto em repouso informado ou calculado; meta única na semana e gasto extra por atividade no backlog (`BL-ALI-MACRO-01`); diário mostra o planejado e o consumo estimado nos dias futuros; offline só leitura (ADR-0049 rejeitado); Open Food Facts como banco separado sob ODbL (ADR-0046) e área de licenças no backlog (`BL-IDF-LIC-01`); registro por descrição livre adiado (`ADI-013`). Auditoria: só faltam aprovações. Rodada r02 gerada (110 itens) e artefato republicado.
+
 ## Pendências
 
 - Revisão r01 do módulo 02 pelo responsável; registrar `decisoes.json` e propagar.

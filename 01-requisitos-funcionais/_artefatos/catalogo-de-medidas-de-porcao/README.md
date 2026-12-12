@@ -11,7 +11,7 @@ atualizado: 2026-12-12
 
 # Catálogo de medidas de porção
 
-Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define as medidas de massa e volume que valem para qualquer alimento (gramas, mL, onça, libra, colher de chá 5 mL, colher de sopa 15 mL, onça fluida, xícara americana de 240 mL) e os tipos de medida própria de um alimento (porção padrão, unidade, fatia, pedaço, pequeno, médio, grande, personalizada), que cada alimento define com a sua equivalência em g ou mL (`RN-ALI-ALIMENTO-013`). Volume em alimento sólido só com a densidade do alimento (`volumeOnSolidsRequiresDensity`). **Rascunho, [sugestão ALI-P-28].**
+Artefato **anexo aos requisitos** do módulo [`02-alimentacao`](../../02-alimentacao/README.md). Define as medidas de massa e volume que valem para qualquer alimento (gramas, mL, onça, libra, colher de chá 5 mL, colher de sopa 15 mL, onça fluida, xícara americana de 240 mL) e os tipos de medida própria de um alimento (porção padrão, unidade, fatia, pedaço, pequeno, médio, grande, personalizada), que cada alimento define com a sua equivalência em g ou mL (`RN-ALI-ALIMENTO-013`). Volume em alimento sólido só com a densidade do alimento (`volumeOnSolidsRequiresDensity`). **Rascunho, (decidido em 2026-12-12, ALI-P-28).**
 
 | Arquivo | O que é |
 |---|---|

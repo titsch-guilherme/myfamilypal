@@ -71,7 +71,7 @@ Para permitir escrita em paralelo, os números foram reservados por tema. Novos 
 | [ADR-0021](0021-frontends-web-em-react-com-vite.md) | Frontends web em React + Vite: SPAs e landing pré-renderizada (linha do `web-app` substituída pelo ADR-0032) | `aprovado` |
 | [ADR-0022](0022-mobile-nativo-versoes-minimas-e-layout-adaptativo.md) | Apps mobile nativos: Kotlin/Compose (minSdk 30) e Swift/SwiftUI (iOS 26), adaptativos | `aprovado` |
 | [ADR-0023](0023-convites-por-link-universal-e-deferred-deep-link.md) | Convites por link universal, share nativo e deferred deep link sem terceiros | `aprovado` |
-| [ADR-0024](0024-provedor-llm-amazon-bedrock.md) | Provedor de LLM: Amazon Bedrock (proposto) | `proposto` — **decisão adiada** (2026-12-07; retomar ao implementar o `api-agente`) |
+| [ADR-0024](0024-provedor-llm-amazon-bedrock.md) | Provedor de LLM: Amazon Bedrock (proposto) | `proposto` — **decisão adiada** (2026-12-07, reafirmado em 2026-12-12 na revisão r01 do 02; retomar ao implementar o `api-agente`) |
 
 ### Design system e plataformas visuais
 
@@ -141,10 +141,10 @@ Criados pelo agente devops-qualidade; a seção "CI e testes" de cada componente
 
 | ADR | Título | Status |
 |---|---|---|
-| [ADR-0046](0046-catalogo-base-de-alimentos-fontes-e-licencas.md) | Catálogo base de alimentos: cópia própria e versionada, USDA FoodData Central como fonte inicial e Open Food Facts só com a licença resolvida | `proposto` |
+| [ADR-0046](0046-catalogo-base-de-alimentos-fontes-e-licencas.md) | Catálogo base de alimentos: cópia própria e versionada, USDA FoodData Central e Open Food Facts (banco separado sob ODbL) | `proposto` (revisto em 2026-12-12) |
 | [ADR-0047](0047-valores-nutricionais-medidas-e-valores-congelados.md) | Valores nutricionais por 100 g ou 100 mL, medidas convertidas no serviço e valores congelados no registro | `proposto` |
 | [ADR-0048](0048-leitor-de-codigo-de-barras.md) | Leitor de código de barras no aparelho, sem enviar imagem, e digitação na web | `proposto` |
-| [ADR-0049](0049-registro-do-diario-sem-conexao.md) | Registro no próprio diário sem conexão (exceção ao ADR-0042) | `proposto` |
+| [ADR-0049](0049-registro-do-diario-sem-conexao.md) | Registro no próprio diário sem conexão (exceção ao ADR-0042) | `rejeitado` (2026-12-12, ALI-P-36: ações online first, offline só leitura) |
 | [ADR-0050](0050-geracao-do-cardapio-por-otimizacao-no-servico.md) | Geração do cardápio por otimização determinística no serviço; o assistente só pede e explica | `proposto` |
 
 ## Relações importantes entre ADRs

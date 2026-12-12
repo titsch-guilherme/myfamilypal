@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://my-family-pal.com/contracts/nutrition/queries/CalculateSuggestedMacroTargets.v1.json",
   "title": "CalculateSuggestedMacroTargets",
-  "description": "Calcula a meta sugerida de um adulto (Mifflin-St Jeor × atividade, ajuste pelo ritmo, piso por sexo) e mostra a conta; não grava nada.",
+  "description": "Calcula a meta sugerida de um adulto: gasto em repouso informado ou calculado (Mifflin-St Jeor) × atividade, ajuste pelo ritmo de 0,5% a 1% do peso por semana, piso por sexo; mostra a conta e não grava nada.",
   "x-contract": {
     "id": "QRY-CalculateSuggestedMacroTargets",
     "service": "nutrition",
@@ -17,7 +17,7 @@
     "exposed": true,
     "tool": "calculate_suggested_macro_targets",
     "confirmation": "none",
-    "description": "Calcula a meta sugerida de um adulto (Mifflin-St Jeor × atividade, ajuste pelo ritmo, piso por sexo) e mostra a conta; não grava nada."
+    "description": "Calcula a meta sugerida de um adulto: gasto em repouso informado ou calculado (Mifflin-St Jeor) × atividade, ajuste pelo ritmo de 0,5% a 1% do peso por semana, piso por sexo; mostra a conta e não grava nada."
   },
   "type": "object",
   "properties": {
@@ -45,11 +45,20 @@
             "gain"
           ]
         },
-        "paceKgPerWeek": {
+        "pacePercentPerWeek": {
           "type": "number",
-          "maximum": 1,
-          "multipleOf": 0.05,
-          "minimum": 0
+          "enum": [
+            0.5,
+            0.75,
+            1.0
+          ],
+          "description": "Ritmo em % do peso atual por semana (ART-OBJETIVOS-NUTRICIONAIS, paceUnit). Obrigatório para perder ou ganhar."
+        },
+        "restingKcal": {
+          "type": "integer",
+          "minimum": 800,
+          "maximum": 4000,
+          "description": "Gasto em repouso informado pela pessoa (kcal por dia). Sem ele, o serviço calcula pela fórmula com o perfil de saúde."
         },
         "activityLevel": {
           "type": "string",

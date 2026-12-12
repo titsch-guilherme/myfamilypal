@@ -12,22 +12,22 @@ atualizado: 2026-12-12
 
 Cada membro pode ter uma **dieta** (vegetariana, vegana, pescetariana) e **alergias e intolerâncias** permanentes. Os alimentos guardam os alérgenos e as dietas compatíveis. Com isso, o **cardápio único da família** deixa de fora receitas que alguém que come aquela refeição não pode comer, e o diário, o alimento e a receita avisam quando há conflito.
 
-Referência de funcionalidade: "Dietary needs & preferences" do Lifesum. A diferença é o contexto familiar: as restrições valem para o planejamento de todos, não só para um usuário. **Muda a sugestão `ALI-P-06`** (restrições permanentes fora desta fase): [sugestão ALI-P-26]. A lista de dietas e alérgenos é o artefato `_artefatos/catalogo-de-restricoes-alimentares`.
+Referência de funcionalidade: "Dietary needs & preferences" do Lifesum. A diferença é o contexto familiar: as restrições valem para o planejamento de todos, não só para um usuário. **Muda a sugestão `ALI-P-06`** (restrições permanentes fora desta fase): (decidido em 2026-12-12, ALI-P-26). A lista de dietas e alérgenos é o artefato `_artefatos/catalogo-de-restricoes-alimentares`.
 
 **Dado de saúde** (alergia e intolerância), e de dependente: `02-requisitos-nao-funcionais/01-sistema/privacidade-e-conformidade`.
 
 ## Atores
 
-Membro adulto (as próprias e, pela regra de adultos, as de outro adulto); responsável (as do dependente); dependente com conta vinculada (vê as próprias; altera as próprias, como a meta); assistente.
+Membro adulto (as próprias e, pela regra de adultos, as de outro adulto); responsável, que é qualquer adulto da família (as do dependente); dependente com conta vinculada (vê as próprias; altera as próprias, como a meta); assistente.
 
 ## Requisitos
 
 | ID | Título | Origem | Status |
 |---|---|---|---|
-| RF-ALI-RESTRICAO-001 | Definir a dieta do membro | referência Lifesum ("Food preferences"); [sugestão ALI-P-26] | rascunho |
-| RF-ALI-RESTRICAO-002 | Definir alergias e intolerâncias do membro | referência Lifesum ("Allergies"); [sugestão ALI-P-26] | rascunho |
+| RF-ALI-RESTRICAO-001 | Definir a dieta do membro | referência Lifesum ("Food preferences"); (decidido em 2026-12-12, ALI-P-26) | rascunho |
+| RF-ALI-RESTRICAO-002 | Definir alergias e intolerâncias do membro | referência Lifesum ("Allergies"); (decidido em 2026-12-12, ALI-P-26) | rascunho |
 | RF-ALI-RESTRICAO-003 | Restrições de um dependente | contexto familiar; `RN-IDF-MEMBRO-005` | rascunho |
-| RF-ALI-RESTRICAO-004 | Cardápio respeita as restrições de quem come | derivado do cardápio único da família; [sugestão ALI-P-26] | rascunho |
+| RF-ALI-RESTRICAO-004 | Cardápio respeita as restrições de quem come | derivado do cardápio único da família; (decidido em 2026-12-12, ALI-P-26) | rascunho |
 | RF-ALI-RESTRICAO-005 | Avisos de restrição no alimento, na receita e no diário | derivado | rascunho |
 | RF-ALI-RESTRICAO-006 | Marcar alérgenos e dietas de um alimento da família | derivado | rascunho |
 
