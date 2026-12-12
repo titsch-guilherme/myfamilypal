@@ -224,14 +224,11 @@
             "esperar": "Ana"
           },
           {
-            "clicar": "Início"
-          },
-          {
-            "pausa": 600
+            "pausa": 800
           }
         ]
       },
-      "como_chegar": "Abrir Família como administrador (o convite da Ana expirou) e voltar ao Início"
+      "como_chegar": "Abrir Família como administrador (o convite da Ana expirou)"
     },
     {
       "id": "nav-secoes",

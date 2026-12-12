@@ -1,8 +1,8 @@
 {
   "modulo": "00-compartilhado",
   "titulo": "00-compartilhado",
-  "gerado_em": "2026-12-12T06:52:00",
-  "sha": "e9c018a8",
+  "gerado_em": "2026-12-12T07:38:05",
+  "sha": "b24cc240",
   "rfs": [
     {
       "id": "RF-APP-DADOS-001",
@@ -61,96 +61,96 @@
             "nome": "[RF-APP-DADOS-001] dados-guardado",
             "classe": "[RF-APP-DADOS-001] dados-guardado",
             "status": "passou",
-            "tempo": "17.251",
+            "tempo": "16.207",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-001) C02 primeira vez sem nada guardado mostra o carregamento",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.047",
+            "tempo": "0.134",
             "criterios": [
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-001) C01 abre com o que está guardado e guarda o que chegou",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "2.043",
+            "tempo": "2.149",
             "criterios": [
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-001) C03 atualização mantém a lista e mostra só o indicador discreto",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.057",
+            "tempo": "0.2",
             "criterios": [
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-DADOS-001] o cache SwiftData guarda e apaga no logout (swiftDataCache)",
+            "nome": "[RF-APP-DADOS-001] C03 a atualização substitui o conteúdo sem passar por carregamento (refreshKeepsContent)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.046309334",
-            "criterios": [],
+            "tempo": "0.0359945",
+            "criterios": [
+              "C03"
+            ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-DADOS-001] C01 abre com o que está guardado no aparelho, mesmo sem rede (opensWithSaved)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.051520166",
+            "tempo": "0.036005583",
             "criterios": [
               "C01"
             ],
             "suite": "family",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-DADOS-001] C03 a atualização substitui o conteúdo sem passar por carregamento (refreshKeepsContent)",
-            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
-            "status": "passou",
-            "tempo": "0.051011584",
-            "criterios": [
-              "C03"
-            ],
-            "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-DADOS-001] C02 primeira vez sem nada guardado e sem rede mostra o erro, não uma lista vazia (firstTimeOffline)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.045118375",
+            "tempo": "0.029265042",
             "criterios": [
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-DADOS-001] o cache SwiftData guarda e apaga no logout (swiftDataCache)",
+            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "status": "passou",
+            "tempo": "0.034918792",
+            "criterios": [],
+            "suite": "family",
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-DADOS-001] dados-guardado",
             "classe": "[RF-APP-DADOS-001] dados-guardado",
             "status": "passou",
-            "tempo": "27.396",
+            "tempo": "15.72",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -158,24 +158,24 @@
             "nome": "RF-APP-DADOS-001 Abrir com o que está guardado e atualizar sozinho > [RF-APP-DADOS-001] C01 e C03 a atualização mantém a lista na tela e só mostra o indicador discreto",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.153833875",
+            "tempo": "0.413519625",
             "criterios": [
               "C01",
               "C03"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-001 Abrir com o que está guardado e atualizar sozinho > [RF-APP-DADOS-001] C02 primeira vez: estado de carregamento até os dados chegarem",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.023029083",
+            "tempo": "0.03835675",
             "criterios": [
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -423,73 +423,91 @@
       "testes": {
         "app-android": [
           {
+            "nome": "[RF-APP-DADOS-002] dados-atualizado",
+            "classe": "[RF-APP-DADOS-002] dados-atualizado",
+            "status": "passou",
+            "tempo": "12.891",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "(RF-APP-DADOS-002) C05 puxar sem conexão avisa com a hora dos dados e mantém a lista",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.049",
+            "tempo": "0.177",
             "criterios": [
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-002) C04 ao terminar anuncia \"Atualizado\"",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.039",
+            "tempo": "0.144",
             "criterios": [
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-002) C01 e C03 atualizar (gesto ou ação de acessibilidade \"Atualizar\") busca de novo",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.033",
+            "tempo": "0.178",
             "criterios": [
               "C01",
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-002) uma atualização em andamento não começa outra",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.035",
+            "tempo": "0.113",
             "criterios": [],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-DADOS-002] C05 puxar sem conexão avisa com a hora dos dados e não busca (pullOffline)",
-            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
-            "status": "passou",
-            "tempo": "0.050837292",
-            "criterios": [
-              "C05"
-            ],
-            "suite": "family",
-            "sha": "8fde0911"
-          },
-          {
             "nome": "[RF-APP-DADOS-002] C01 e C04 puxar busca de novo; C03 a ação Atualizar do VoiceOver usa o mesmo caminho e conta o fim para o anúncio \\\"Atualizado\\\" (pullRefreshes)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.052276375",
+            "tempo": "0.036732709",
             "criterios": [
               "C01",
               "C04",
               "C03"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-DADOS-002] C05 puxar sem conexão avisa com a hora dos dados e não busca (pullOffline)",
+            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "status": "passou",
+            "tempo": "0.03599025",
+            "criterios": [
+              "C05"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-DADOS-002] dados-atualizado",
+            "classe": "[RF-APP-DADOS-002] dados-atualizado",
+            "status": "passou",
+            "tempo": "10.771",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -497,60 +515,68 @@
             "nome": "RF-APP-DADOS-002 Puxar para atualizar > [RF-APP-DADOS-002] C01 puxar no topo da lista e soltar busca de novo",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.046451416",
+            "tempo": "0.068164083",
             "criterios": [
               "C01"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-002 Puxar para atualizar > [RF-APP-DADOS-002] C02 arrastar no meio da lista só rola, sem atualizar",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.066030833",
+            "tempo": "0.115187916",
             "criterios": [
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-002 Puxar para atualizar > [RF-APP-DADOS-002] C03 e C04 botão \"Atualizar\" na janela larga e anúncio \"Atualizado\"",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.017435125",
+            "tempo": "0.087852334",
             "criterios": [
               "C03",
               "C04"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-002 Puxar para atualizar > [RF-APP-DADOS-002] celular não tem o botão \"Atualizar\" (usa o gesto)",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.012175625",
+            "tempo": "0.045381458",
             "criterios": [],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-002 Puxar para atualizar > [RF-APP-DADOS-002] C05 puxar sem conexão mostra a hora dos dados e mantém a lista",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.019102333",
+            "tempo": "0.14984275",
             "criterios": [
               "C05"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
-      "capturas": [],
-      "design": [],
+      "capturas": [
+        "and-dados-atualizado-compact.png",
+        "ios-dados-atualizado-compact.png",
+        "web-dados-atualizado-compact.png"
+      ],
+      "design": [
+        "web-dados-atualizado-compact.png",
+        "and-dados-atualizado-compact.png",
+        "ios-dados-atualizado-compact.png"
+      ],
       "cenarios": [
         {
           "id": "C01",
@@ -810,19 +836,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "11 teste(s) passaram"
+          "detalhe": "13 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: DadosEConexao (Android), DadosEConexao (iOS), DadosEConexao (Web)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
           "status": "falha",
-          "detalhe": "sem comparação (`comparar-design.cjs`)"
+          "detalhe": "média 92% em 3 comparação(ões); reprovadas: web-dados-atualizado-compact.png 86%, and-dados-atualizado-compact.png 92% (1 divergência(s) localizada(s))"
         }
       ],
       "sem_linha": [],
@@ -886,86 +912,95 @@
             "nome": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao",
             "classe": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao",
             "status": "passou",
-            "tempo": "12.822",
+            "tempo": "16.152",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-003) C02 a conexão volta, atualiza sozinha e o aviso some",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.05",
+            "tempo": "0.175",
             "criterios": [
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-003) C03 com conexão não há aviso de dado antigo",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.037",
+            "tempo": "0.135",
             "criterios": [
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-003) o perfil guardado continua legível sem conexão",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.084",
+            "tempo": "0.445",
             "criterios": [],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-003) C01 sem conexão a tela continua legível, com o aviso e a hora",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.049",
+            "tempo": "0.124",
             "criterios": [
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
+            "nome": "[RF-APP-DADOS-003] C02 a conexão volta: atualiza sozinha e o aviso some (reconnectRefreshes)",
+            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "status": "passou",
+            "tempo": "0.046785125",
+            "criterios": [
+              "C02"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "[RF-APP-DADOS-003] C01 sem conexão mostra o aviso com a hora; C03 com conexão, nenhum aviso (offlineBanner)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.050453",
+            "tempo": "0.034337375",
             "criterios": [
               "C01",
               "C03"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-DADOS-003] o perfil guardado continua legível sem conexão (profileOffline)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.052191417",
+            "tempo": "0.0364435",
             "criterios": [],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
-            "nome": "[RF-APP-DADOS-003] C02 a conexão volta: atualiza sozinha e o aviso some (reconnectRefreshes)",
-            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "nome": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao-ios",
+            "classe": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao-ios",
             "status": "passou",
-            "tempo": "0.0620345",
-            "criterios": [
-              "C02"
-            ],
-            "suite": "family",
-            "sha": "8fde0911"
+            "tempo": "14.347",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -973,53 +1008,55 @@
             "nome": "RF-APP-DADOS-003 Sem conexão: a tela continua legível > [RF-APP-DADOS-003] C01 sem conexão mostra o guardado com o aviso e a hora",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.016031791",
+            "tempo": "0.046288667",
             "criterios": [
               "C01"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-003 Sem conexão: a tela continua legível > [RF-APP-DADOS-003] C02 a conexão volta: atualiza sozinha e o aviso some",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.019505583",
+            "tempo": "0.05396375",
             "criterios": [
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-003 Sem conexão: a tela continua legível > [RF-APP-DADOS-003] C03 com conexão não há aviso de dado antigo",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.013845833",
+            "tempo": "0.064267791",
             "criterios": [
               "C03"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS perfis de membro > [RF-APP-DADOS-003] C01 o perfil continua legível sem conexão, com o aviso e a hora",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.018538458",
+            "tempo": "0.065515958",
             "criterios": [
               "C01"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
       "capturas": [
         "and-dados-sem-conexao-compact.png",
+        "ios-dados-sem-conexao-compact.png",
         "web-dados-sem-conexao-compact.png"
       ],
       "design": [
+        "ios-dados-sem-conexao-compact.png",
         "web-dados-sem-conexao-compact.png",
         "and-dados-sem-conexao-compact.png"
       ],
@@ -1174,19 +1211,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "12 teste(s) passaram"
+          "detalhe": "13 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "aviso",
-          "detalhe": "2 captura(s); faltam: DadosEConexao (iOS)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "ok",
-          "detalhe": "média 91% em 2 comparação(ões)"
+          "status": "falha",
+          "detalhe": "média 89% em 3 comparação(ões); reprovadas: ios-dados-sem-conexao-compact.png 85%"
         }
       ],
       "sem_linha": [],
@@ -1250,69 +1287,78 @@
             "nome": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao",
             "classe": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao",
             "status": "passou",
-            "tempo": "12.822",
+            "tempo": "16.152",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-004) C02 ação da família sem conexão não é enviada nem enfileirada",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "2.809",
+            "tempo": "7.604",
             "criterios": [
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-004) C03 a ação volta com a conexão, sem sair da tela",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.102",
+            "tempo": "0.365",
             "criterios": [
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "(RF-APP-DADOS-004) C01 e C02 \"Adicionar membro\" indisponível sem conexão, com o aviso, e nada acontece",
             "classe": "com.myfamilypal.feature.family.DataAndConnectionTest",
             "status": "passou",
-            "tempo": "0.039",
+            "tempo": "0.104",
             "criterios": [
               "C01",
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
+            "nome": "[RF-APP-DADOS-004] C03 a ação volta com a conexão (actionBack)",
+            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "status": "passou",
+            "tempo": "0.03665025",
+            "criterios": [
+              "C03"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "[RF-APP-DADOS-004] C01 e C02 ação da família sem conexão avisa e não envia nem enfileira (actionOffline)",
             "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
             "status": "passou",
-            "tempo": "0.05072025",
+            "tempo": "0.035379458",
             "criterios": [
               "C01",
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
-            "nome": "[RF-APP-DADOS-004] C03 a ação volta com a conexão (actionBack)",
-            "classe": "MFPFeatureFamilyTests.DataAndConnectionTests",
+            "nome": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao-ios",
+            "classe": "[RF-APP-DADOS-003][RF-APP-DADOS-004] dados-sem-conexao-ios",
             "status": "passou",
-            "tempo": "0.052336708",
-            "criterios": [
-              "C03"
-            ],
-            "suite": "family",
-            "sha": "8fde0911"
+            "tempo": "14.347",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -1320,43 +1366,45 @@
             "nome": "RF-APP-DADOS-004 Sem conexão: ações da família ficam indisponíveis > [RF-APP-DADOS-004] C01 e C02 \"Adicionar membro\" indisponível, com o aviso, e nada é enfileirado",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.016976042",
+            "tempo": "0.151227833",
             "criterios": [
               "C01",
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS-004 Sem conexão: ações da família ficam indisponíveis > [RF-APP-DADOS-004] C03 a ação volta com a conexão, sem sair da tela",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.020279333",
+            "tempo": "0.064018417",
             "criterios": [
               "C03"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-DADOS perfis de membro > [RF-APP-DADOS-004] C02 ação no perfil sem conexão avisa e não envia nada",
             "classe": "tests/rf-app-dados.test.tsx",
             "status": "passou",
-            "tempo": "0.023688458",
+            "tempo": "0.121378708",
             "criterios": [
               "C02"
             ],
             "suite": "family",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
       "capturas": [
         "and-dados-sem-conexao-compact.png",
+        "ios-dados-sem-conexao-compact.png",
         "web-dados-sem-conexao-compact.png"
       ],
       "design": [
+        "ios-dados-sem-conexao-compact.png",
         "web-dados-sem-conexao-compact.png",
         "and-dados-sem-conexao-compact.png"
       ],
@@ -1511,19 +1559,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "9 teste(s) passaram"
+          "detalhe": "10 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "aviso",
-          "detalhe": "2 captura(s); faltam: DadosEConexao (iOS)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "ok",
-          "detalhe": "média 91% em 2 comparação(ões)"
+          "status": "falha",
+          "detalhe": "média 89% em 3 comparação(ões); reprovadas: ios-dados-sem-conexao-compact.png 85%"
         }
       ],
       "sem_linha": [],
@@ -1816,10 +1864,10 @@
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "9.98",
+            "tempo": "20.52",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 C01 ordem padrao",
@@ -1830,7 +1878,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 C03 modulo que ainda nao existe nao aparece",
@@ -1841,7 +1889,7 @@
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 C02 mesma ordem em todas as formas",
@@ -1852,7 +1900,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 C04 modulo novo entra no fim da ordem salva",
@@ -1863,62 +1911,62 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-NAV-001] C01 os cinco destinos na ordem padrão (defaultOrder)",
-            "classe": "MFPNavigationTests.DestinationsTests",
-            "status": "passou",
-            "tempo": "0.000247125",
-            "criterios": [
-              "C01"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
             "nome": "[RF-APP-NAV-001] C03 módulo que ainda não existe não aparece, nem desativado (unreleasedModuleHidden)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.006401209",
+            "tempo": "0.006819583",
             "criterios": [
               "C03"
             ],
             "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-001] C02 mesma ordem em todas as formas: barra, rail e gaveta usam a mesma lista (sameOrderEveryForm)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006479583",
-            "criterios": [
-              "C02"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-001] C04 destino novo entra no fim da ordem salva pelo membro (newModuleAtTheEnd)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.00647625",
+            "tempo": "0.006831625",
             "criterios": [
               "C04"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-001] C02 mesma ordem em todas as formas: barra, rail e gaveta usam a mesma lista (sameOrderEveryForm)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006832417",
+            "criterios": [
+              "C02"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-001] C01 os cinco destinos na ordem padrão (defaultOrder)",
+            "classe": "MFPNavigationTests.DestinationsTests",
+            "status": "passou",
+            "tempo": "0.000419916",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "17.92",
+            "tempo": "11.587",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -1926,63 +1974,63 @@
             "nome": "RF-APP-NAV-001 Destinos principais e ordem padrão > [RF-APP-NAV-001] C01 os cinco destinos, na ordem padrão, com rótulo escrito",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.035945375",
+            "tempo": "0.204762291",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 Destinos principais e ordem padrão > [RF-APP-NAV-001] C02 mesma ordem e nomes no rail e na gaveta",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.013487416",
+            "tempo": "0.057338709",
             "criterios": [
               "C02"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-001] C03 módulo que ainda não existe não aparece, nem desativado",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.004334375",
+            "tempo": "0.025215041",
             "criterios": [
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-001] C04 destino novo entra no fim da ordem salva pelo membro",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.00018325",
+            "tempo": "0.000553417",
             "criterios": [
               "C04"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 destinos e ordem padrão > Início, Alimentação, Saúde, Assistente e Família, nessa ordem",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.001369833",
+            "tempo": "0.005187",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-001 destinos e ordem padrão > módulo novo entra no fim e, na barra, vai para \"Mais\"",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000227792",
+            "tempo": "0.001960625",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -2273,10 +2321,10 @@
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "9.98",
+            "tempo": "20.52",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C02 foldable aberto mostra o rail",
@@ -2287,7 +2335,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C04 a largura decide - tablet em tela dividida com largura compact usa a barra",
@@ -2298,7 +2346,7 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C02 celular em paisagem mostra o rail",
@@ -2309,7 +2357,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C01 celular em retrato mostra a barra",
@@ -2320,7 +2368,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C03 tela larga mostra a gaveta com os destinos",
@@ -2331,7 +2379,7 @@
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-002 C05 mudar a largura nao perde o lugar",
@@ -2342,53 +2390,53 @@
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-NAV-002] C04 a largura decide: tablet em tela dividida com largura compact usa a barra (splitViewUsesBar)",
-            "classe": "MFPNavigationTests.DestinationsTests",
+            "nome": "[RF-APP-NAV-002] C05 mudar a largura não perde o lugar: a pilha e o destino não dependem da forma (widthChangeKeepsPlace)",
+            "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.000215958",
+            "tempo": "0.006859667",
             "criterios": [
-              "C04"
+              "C05"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-002] C01 celular em retrato: barra; C02 foldable, tablet ou celular em paisagem: rail; C03 tela larga: gaveta (formByWidth)",
             "classe": "MFPNavigationTests.DestinationsTests",
             "status": "passou",
-            "tempo": "0.000220958",
+            "tempo": "0.000433",
             "criterios": [
               "C01",
               "C02",
               "C03"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
-            "nome": "[RF-APP-NAV-002] C05 mudar a largura não perde o lugar: a pilha e o destino não dependem da forma (widthChangeKeepsPlace)",
-            "classe": "MFPNavigationTests.AppRouterTests",
+            "nome": "[RF-APP-NAV-002] C04 a largura decide: tablet em tela dividida com largura compact usa a barra (splitViewUsesBar)",
+            "classe": "MFPNavigationTests.DestinationsTests",
             "status": "passou",
-            "tempo": "0.0064065",
+            "tempo": "0.000467417",
             "criterios": [
-              "C05"
+              "C04"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "17.92",
+            "tempo": "11.587",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -2396,7 +2444,7 @@
             "nome": "RF-APP-NAV-002 Forma pela largura da janela > [RF-APP-NAV-002] C01, C02 e C03 barra, rail e gaveta pela classe de largura; C04 a largura decide",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.017419209",
+            "tempo": "0.131986958",
             "criterios": [
               "C01",
               "C02",
@@ -2404,18 +2452,18 @@
               "C04"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-002] C05 mudar a largura não perde o lugar",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.005062917",
+            "tempo": "0.027044375",
             "criterios": [
               "C05"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -2747,7 +2795,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-003 C03 e C04 tocar no destino atual volta a raiz e ja na raiz rola ao topo",
@@ -2759,7 +2807,7 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-003 C02 rascunho nao se perde ao trocar de destino",
@@ -2770,42 +2818,42 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
+            "nome": "[RF-APP-NAV-003] C01 voltar a um destino retoma onde parou (returnKeepsPlace)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006937667",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "[RF-APP-NAV-003] C03 tocar no destino atual numa tela interna volta à raiz (reselectGoesToRoot)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.006471208",
+            "tempo": "0.00692625",
             "criterios": [
               "C03"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-003] C04 tocar no destino atual já na raiz rola ao topo (reselectAtRootScrolls)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.006515583",
+            "tempo": "0.006817083",
             "criterios": [
               "C04"
             ],
             "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-003] C01 voltar a um destino retoma onde parou (returnKeepsPlace)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006460417",
-            "criterios": [
-              "C01"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -2813,34 +2861,34 @@
             "nome": "RF-APP-NAV-003 Trocar de destino sem perder o lugar > [RF-APP-NAV-003] C01 voltar a um destino retoma onde parou",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.01307575",
+            "tempo": "0.14541425",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-003 Trocar de destino sem perder o lugar > [RF-APP-NAV-003] C03 tocar no destino atual numa tela interna volta à raiz",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.006275292",
+            "tempo": "0.023119417",
             "criterios": [
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-003 Trocar de destino sem perder o lugar > [RF-APP-NAV-003] C04 tocar no destino atual já na raiz rola ao topo, sem navegar",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.005030958",
+            "tempo": "0.110436416",
             "criterios": [
               "C04"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -3125,10 +3173,10 @@
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "9.98",
+            "tempo": "20.52",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-004 C01 destino atual destacado e C02 anunciado como aba selecionada",
@@ -3140,7 +3188,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-004 C04 fonte grande mostra todos os rótulos",
@@ -3151,51 +3199,51 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
+            "nome": "[RF-APP-NAV-004] C01 destino atual destacado com a cor do módulo e o rótulo em negrito (currentHighlighted)",
+            "classe": "MFPDesignSystemTests.TabBarLookTests",
+            "status": "passou",
+            "tempo": "0.000271125",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "[RF-APP-NAV-004] C02 leitor de tela: o destino atual é anunciado como selecionado (announcedSelected)",
             "classe": "MFPDesignSystemTests.TabBarLookTests",
             "status": "passou",
-            "tempo": "0.000169",
+            "tempo": "0.000347125",
             "criterios": [
               "C02"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-004] C04 fonte grande: rótulo de 12 pt em uma linha, sem encolher, e ampliado ao segurar (largeFont)",
             "classe": "MFPDesignSystemTests.TabBarLookTests",
             "status": "passou",
-            "tempo": "9.8167e-05",
+            "tempo": "0.000321125",
             "criterios": [
               "C04"
             ],
             "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-004] C01 destino atual destacado com a cor do módulo e o rótulo em negrito (currentHighlighted)",
-            "classe": "MFPDesignSystemTests.TabBarLookTests",
-            "status": "passou",
-            "tempo": "0.000100416",
-            "criterios": [
-              "C01"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "classe": "[RF-APP-NAV-001][RF-APP-NAV-002][RF-APP-NAV-004] nav-barra",
             "status": "passou",
-            "tempo": "17.92",
+            "tempo": "11.587",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -3203,24 +3251,24 @@
             "nome": "RF-APP-NAV-004 Destino atual visível e anunciado > [RF-APP-NAV-004] C01/C02 destino atual com aria-current e cor do módulo; navegação nomeada",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.003890333",
+            "tempo": "0.047120959",
             "criterios": [
               "C01",
               "C02"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-004] C03 teclado no navegador: cada destino é um link focável que abre com Enter",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.004445542",
+            "tempo": "0.0985665",
             "criterios": [
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -3541,10 +3589,10 @@
             "nome": "[RF-APP-NAV-005] nav-tela-interna",
             "classe": "[RF-APP-NAV-005] nav-tela-interna",
             "status": "passou",
-            "tempo": "17.737",
+            "tempo": "12.539",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-005 C01 fluxos de entrada ficam por cima sem navegacao do app",
@@ -3555,7 +3603,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-005 C02 telas raiz com navegacao C03 tela interna no celular sem a barra",
@@ -3567,7 +3615,7 @@
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-005 C05 teclado aberto esconde a barra",
@@ -3578,7 +3626,7 @@
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-005 C04 tela interna em tela larga mantem rail e gaveta",
@@ -3589,63 +3637,63 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-NAV-005] C04 tela interna em tela larga: rail e gaveta continuam visíveis (wideKeepsRail)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006437958",
-            "criterios": [
-              "C04"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-005] C01 telas de entrada sem navegação (entryHidesNavigation)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.00641925",
-            "criterios": [
-              "C01"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-005] C05 teclado aberto esconde a barra (keyboardHidesBar)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006423958",
-            "criterios": [
-              "C05"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
             "nome": "[RF-APP-NAV-005] C02 telas raiz com navegação; C03 tela interna no celular sem a barra (rootShowsBarInnerHides)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.0064295",
+            "tempo": "0.006894042",
             "criterios": [
               "C02",
               "C03"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-005] C01 telas de entrada sem navegação (entryHidesNavigation)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006788084",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-005] C05 teclado aberto esconde a barra (keyboardHidesBar)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.00685675",
+            "criterios": [
+              "C05"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-005] C04 tela interna em tela larga: rail e gaveta continuam visíveis (wideKeepsRail)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006801208",
+            "criterios": [
+              "C04"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-005] nav-tela-interna",
             "classe": "[RF-APP-NAV-005] nav-tela-interna",
             "status": "passou",
-            "tempo": "22.081",
+            "tempo": "12.569",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -3653,46 +3701,46 @@
             "nome": "RF-APP-NAV-005 Onde a navegação aparece > [RF-APP-NAV-005] C01 telas de entrada sem navegação",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.003722291",
+            "tempo": "0.006376542",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-005 Onde a navegação aparece > [RF-APP-NAV-005] C03 tela interna no celular: sem barra; C04 em tela larga: rail continua",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.004997042",
+            "tempo": "0.036311208",
             "criterios": [
               "C03",
               "C04"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-005] C02 telas raiz com navegação",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.024448084",
+            "tempo": "0.087127583",
             "criterios": [
               "C02"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-005] C05 teclado aberto esconde a barra",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.005664708",
+            "tempo": "0.009104667",
             "criterios": [
               "C05"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -4010,6 +4058,15 @@
       "testes": {
         "app-android": [
           {
+            "nome": "[RF-APP-NAV-006] nav-selo",
+            "classe": "[RF-APP-NAV-006] nav-selo",
+            "status": "passou",
+            "tempo": "9.312",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "RF-APP-NAV-006 C01 selo com número e texto para o leitor de tela",
             "classe": "com.myfamilypal.core.designsystem.components.MfpNavigationSuiteTest",
             "status": "passou",
@@ -4018,7 +4075,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-006 C02 sem falha nenhum destino leva selo",
@@ -4029,7 +4086,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-006 C01 falha que exige ação publica o selo com número e texto",
@@ -4040,7 +4097,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-006 C02 novidade comum (contagem zero) não leva selo",
@@ -4051,7 +4108,7 @@
               "C02"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-006 C03 selo some quando resolvido",
@@ -4062,7 +4119,40 @@
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "(RF-APP-NAV-006) C01 convite expirado acende o selo de Família com o número e o texto do leitor de tela",
+            "classe": "com.myfamilypal.feature.family.DestinationBadgeTest",
+            "status": "passou",
+            "tempo": "0.083",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "unit-jvm",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "(RF-APP-NAV-006) C03 o selo some quando o convite é resolvido",
+            "classe": "com.myfamilypal.feature.family.DestinationBadgeTest",
+            "status": "passou",
+            "tempo": "0.106",
+            "criterios": [
+              "C03"
+            ],
+            "suite": "unit-jvm",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "(RF-APP-NAV-006) C02 convite em aberto e quem não é administrador não levam selo",
+            "classe": "com.myfamilypal.feature.family.DestinationBadgeTest",
+            "status": "passou",
+            "tempo": "0.07",
+            "criterios": [
+              "C02"
+            ],
+            "suite": "unit-jvm",
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
@@ -4070,44 +4160,138 @@
             "nome": "[RF-APP-NAV-006] C01 falha que exige ação publica o selo; C02 contagem zero não leva selo; C03 some quando resolvido (badges)",
             "classe": "MFPNavigationTests.DestinationsTests",
             "status": "passou",
-            "tempo": "0.004965208",
+            "tempo": "0.000490417",
             "criterios": [
               "C01",
               "C02",
               "C03"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-006] C01 convite expirado acende o selo de Família com o número e o texto do leitor de tela (expiredInviteLightsBadge)",
+            "classe": "MFPFeatureFamilyTests.DestinationBadgeTests",
+            "status": "passou",
+            "tempo": "0.027089",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-006] C03 o selo some quando o convite é resolvido (badgeClearsWhenResolved)",
+            "classe": "MFPFeatureFamilyTests.DestinationBadgeTests",
+            "status": "passou",
+            "tempo": "0.029790958",
+            "criterios": [
+              "C03"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-006] C02 convite em aberto e quem não é administrador não levam selo (noBadgeForOpenOrNonAdmin)",
+            "classe": "MFPFeatureFamilyTests.DestinationBadgeTests",
+            "status": "passou",
+            "tempo": "0.026982709",
+            "criterios": [
+              "C02"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-006] nav-selo",
+            "classe": "[RF-APP-NAV-006] nav-selo",
+            "status": "passou",
+            "tempo": "11.569",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
           {
+            "nome": "RF-APP-NAV-006 Selo de atenção num destino > [RF-APP-NAV-006] C01 convite expirado acende o selo de Família com o número e o texto do leitor de tela",
+            "classe": "tests/rf-app-nav-selo.test.tsx",
+            "status": "passou",
+            "tempo": "0.27951225",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "RF-APP-NAV-006 Selo de atenção num destino > [RF-APP-NAV-006] C01 com mais de um convite que falhou, o texto vai para o plural",
+            "classe": "tests/rf-app-nav-selo.test.tsx",
+            "status": "passou",
+            "tempo": "0.000633958",
+            "criterios": [
+              "C01"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "RF-APP-NAV-006 Selo de atenção num destino > [RF-APP-NAV-006] C02 convite em aberto e quem não é administrador não levam selo",
+            "classe": "tests/rf-app-nav-selo.test.tsx",
+            "status": "passou",
+            "tempo": "0.070959042",
+            "criterios": [
+              "C02"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "RF-APP-NAV-006 Selo de atenção num destino > [RF-APP-NAV-006] C03 o selo some quando o convite é resolvido",
+            "classe": "tests/rf-app-nav-selo.test.tsx",
+            "status": "passou",
+            "tempo": "0.124166",
+            "criterios": [
+              "C03"
+            ],
+            "suite": "family",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "RF-APP-NAV-006 Selo de atenção > [RF-APP-NAV-006] C01 selo com número e texto para o leitor de tela; C03 some quando resolvido",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.005131875",
+            "tempo": "0.025046834",
             "criterios": [
               "C01",
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-006] C02 novidade comum não leva selo",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.004152541",
+            "tempo": "0.020261",
             "criterios": [
               "C02"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
-      "capturas": [],
-      "design": [],
+      "capturas": [
+        "and-nav-selo-compact.png",
+        "ios-nav-selo-compact.png",
+        "web-nav-selo-compact.png"
+      ],
+      "design": [
+        "ios-nav-selo-compact.png",
+        "and-nav-selo-compact.png",
+        "web-nav-selo-compact.png"
+      ],
       "cenarios": [
         {
           "id": "C01",
@@ -4143,7 +4327,11 @@
           ],
           "sem_linha": [],
           "status": "ok",
-          "capturas": []
+          "capturas": [
+            "and-nav-selo-compact.png",
+            "ios-nav-selo-compact.png",
+            "web-nav-selo-compact.png"
+          ]
         },
         {
           "id": "C02",
@@ -4259,19 +4447,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "8 teste(s) passaram"
+          "detalhe": "20 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: NavegacaoPrincipal (Android), NavegacaoPrincipal (iOS), NavegacaoPrincipal (Web)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
           "status": "falha",
-          "detalhe": "sem comparação (`comparar-design.cjs`)"
+          "detalhe": "média 64% em 3 comparação(ões); reprovadas: ios-nav-selo-compact.png 62% (3 divergência(s) localizada(s)), and-nav-selo-compact.png 64% (3 divergência(s) localizada(s)), web-nav-selo-compact.png 66% (2 divergência(s) localizada(s))"
         }
       ],
       "sem_linha": [],
@@ -4340,6 +4528,15 @@
       "testes": {
         "app-android": [
           {
+            "nome": "[RF-APP-NAV-007] nav-secoes",
+            "classe": "[RF-APP-NAV-007] nav-secoes",
+            "status": "passou",
+            "tempo": "34.267",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "RF-APP-NAV-007 C01 secoes de Saude C06 voltar do Android leva a secao anterior C08 na primeira secao vale o voltar principal",
             "classe": "com.myfamilypal.core.navigation.MfpNavStateTest",
             "status": "passou",
@@ -4350,7 +4547,7 @@
               "C08"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007 C03 secao lembrada ao voltar ao destino",
@@ -4361,7 +4558,7 @@
               "C03"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007 C09 trocar pelo seletor tambem empilha",
@@ -4372,7 +4569,7 @@
               "C09"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007 C04 secoes na gaveta abrem o destino na secao C05 secoes de Alimentacao",
@@ -4384,33 +4581,42 @@
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
-            "nome": "[RF-APP-NAV-007] C01 seções de Saúde; C05 seções de Alimentação (sectionsAndOwners)",
-            "classe": "MFPNavigationTests.DestinationsTests",
-            "status": "passou",
-            "tempo": "0.000235583",
-            "criterios": [
-              "C01",
-              "C05"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
             "nome": "[RF-APP-NAV-007] C03 seção lembrada ao voltar ao destino; C04 tocar numa seção da gaveta abre o destino nela (sectionRemembered)",
             "classe": "MFPNavigationTests.AppRouterTests",
             "status": "passou",
-            "tempo": "0.006457167",
+            "tempo": "0.00681675",
             "criterios": [
               "C03",
               "C04"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-007] C01 seções de Saúde; C05 seções de Alimentação (sectionsAndOwners)",
+            "classe": "MFPNavigationTests.DestinationsTests",
+            "status": "passou",
+            "tempo": "0.000453333",
+            "criterios": [
+              "C01",
+              "C05"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-007] nav-secoes",
+            "classe": "[RF-APP-NAV-007] nav-secoes",
+            "status": "passou",
+            "tempo": "9.109",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -4418,87 +4624,95 @@
             "nome": "RF-APP-NAV-007 Seções dentro de um destino > [RF-APP-NAV-007] C01 Saúde abre em Treinos com o seletor Treinos · Objetivos · Medidas",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.005640708",
+            "tempo": "0.014993042",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007 Seções dentro de um destino > [RF-APP-NAV-007] C03 seção lembrada ao voltar ao destino",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.004603",
+            "tempo": "0.178141584",
             "criterios": [
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007 Seções dentro de um destino > [RF-APP-NAV-007] C04 seções na gaveta; C05 Alimentação abre em Cardápio",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.006257833",
+            "tempo": "0.110578084",
             "criterios": [
               "C04",
               "C05"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-007] C07 voltar do navegador leva à seção anterior",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.007821292",
+            "tempo": "0.017896875",
             "criterios": [
               "C07"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007/-009 destino dono, seções e endereços > cada destino abre a rota da primeira seção",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000144917",
+            "tempo": "0.000332083",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007/-009 destino dono, seções e endereços > seções de Saúde e de Alimentação",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000161542",
+            "tempo": "0.000439",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007/-009 destino dono, seções e endereços > perfil, conta e preferências ficam em Família; entrada e convite ficam fora",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000082209",
+            "tempo": "0.000225333",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-007/-009 destino dono, seções e endereços > tela raiz de destino ou seção",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000132792",
+            "tempo": "0.000987583",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
-      "capturas": [],
-      "design": [],
+      "capturas": [
+        "and-nav-secoes-compact.png",
+        "ios-nav-secoes-compact.png",
+        "web-nav-secoes-compact.png"
+      ],
+      "design": [
+        "web-nav-secoes-compact.png",
+        "ios-nav-secoes-compact.png",
+        "and-nav-secoes-compact.png"
+      ],
       "cenarios": [
         {
           "id": "C01",
@@ -4866,19 +5080,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "14 teste(s) passaram"
+          "detalhe": "16 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: NavegacaoPrincipal (Android), NavegacaoPrincipal (iOS), NavegacaoPrincipal (Web)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
           "status": "falha",
-          "detalhe": "sem comparação (`comparar-design.cjs`)"
+          "detalhe": "média 79% em 3 comparação(ões); reprovadas: web-nav-secoes-compact.png 76%, ios-nav-secoes-compact.png 79% (1 divergência(s) localizada(s)), and-nav-secoes-compact.png 81% (1 divergência(s) localizada(s))"
         }
       ],
       "sem_linha": [],
@@ -4939,6 +5153,15 @@
       "testes": {
         "app-android": [
           {
+            "nome": "[RF-APP-NAV-008] nav-dependente",
+            "classe": "[RF-APP-NAV-008] nav-dependente",
+            "status": "passou",
+            "tempo": "13.712",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "RF-APP-NAV-008 C01 dependente vê os mesmos destinos, na mesma ordem",
             "classe": "com.myfamilypal.core.navigation.MfpNavStateTest",
             "status": "passou",
@@ -4947,7 +5170,7 @@
               "C01"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
@@ -4955,12 +5178,21 @@
             "nome": "[RF-APP-NAV-008] C01 dependente vê os mesmos destinos, na mesma ordem (dependentSameDestinations)",
             "classe": "MFPNavigationTests.DestinationsTests",
             "status": "passou",
-            "tempo": "0.000224916",
+            "tempo": "0.000450375",
             "criterios": [
               "C01"
             ],
             "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-008] nav-dependente",
+            "classe": "[RF-APP-NAV-008] nav-dependente",
+            "status": "passou",
+            "tempo": "9.038",
+            "criterios": [],
+            "suite": "maestro",
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -4968,17 +5200,25 @@
             "nome": "RF-APP-NAV-008 Mesma navegação para o dependente > [RF-APP-NAV-008] C01 a dependente com conta vinculada vê os mesmos cinco destinos, na mesma ordem",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.002536167",
+            "tempo": "0.008416542",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
-      "capturas": [],
-      "design": [],
+      "capturas": [
+        "and-nav-dependente-compact.png",
+        "ios-nav-dependente-compact.png",
+        "web-nav-dependente-compact.png"
+      ],
+      "design": [
+        "ios-nav-dependente-compact.png",
+        "and-nav-dependente-compact.png",
+        "web-nav-dependente-compact.png"
+      ],
       "cenarios": [
         {
           "id": "C01",
@@ -5014,7 +5254,11 @@
           ],
           "sem_linha": [],
           "status": "ok",
-          "capturas": []
+          "capturas": [
+            "and-nav-dependente-compact.png",
+            "ios-nav-dependente-compact.png",
+            "web-nav-dependente-compact.png"
+          ]
         },
         {
           "id": "C02",
@@ -5050,7 +5294,11 @@
           ],
           "sem_linha": [],
           "status": "ok",
-          "capturas": []
+          "capturas": [
+            "and-nav-dependente-compact.png",
+            "ios-nav-dependente-compact.png",
+            "web-nav-dependente-compact.png"
+          ]
         }
       ],
       "checks": [
@@ -5094,19 +5342,19 @@
           "chave": "execucao",
           "rotulo": "Testes que citam o RF executados e passando, em cada componente",
           "status": "ok",
-          "detalhe": "3 teste(s) passaram"
+          "detalhe": "5 teste(s) passaram"
         },
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: NavegacaoPrincipal (Android), NavegacaoPrincipal (iOS), NavegacaoPrincipal (Web)"
+          "status": "ok",
+          "detalhe": "3 captura(s)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
           "status": "falha",
-          "detalhe": "sem comparação (`comparar-design.cjs`)"
+          "detalhe": "média 77% em 3 comparação(ões); reprovadas: ios-nav-dependente-compact.png 76% (1 divergência(s) localizada(s)), and-nav-dependente-compact.png 76% (1 divergência(s) localizada(s)), web-nav-dependente-compact.png 79%"
         }
       ],
       "sem_linha": [],
@@ -5175,7 +5423,7 @@
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-009 C04 voltar do Android numa tela interna volta dentro do destino",
@@ -5186,7 +5434,7 @@
               "C04"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -5194,34 +5442,34 @@
             "nome": "RF-APP-NAV-009 Endereços > [RF-APP-NAV-009] C01 endereço de cada destino",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.009035041",
+            "tempo": "0.053604041",
             "criterios": [
               "C01"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-009] C02 recarregar mantém o lugar",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.003866375",
+            "tempo": "0.012374708",
             "criterios": [
               "C02"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-009] C03 voltar e avançar do navegador",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.006553041",
+            "tempo": "0.018543",
             "criterios": [
               "C03"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -5489,19 +5737,19 @@
             "nome": "[RF-APP-NAV-010] nav-personalizar",
             "classe": "[RF-APP-NAV-010] nav-personalizar",
             "status": "passou",
-            "tempo": "15.136",
+            "tempo": "24.679",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-010] nav-mais-personalizar",
             "classe": "[RF-APP-NAV-010] nav-mais-personalizar",
             "status": "passou",
-            "tempo": "11.977",
+            "tempo": "17.016",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 C01 reordenar C02 Inicio fixo C03 Mais acima de cinco C04 cinco ou menos C06 gaveta mostra todos",
@@ -5516,7 +5764,7 @@
               "C06"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 C08 a ordem e de cada membro",
@@ -5527,7 +5775,7 @@
               "C08"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 C07 restaurar a ordem padrao",
@@ -5538,7 +5786,7 @@
               "C07"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 C05 destino atual dentro de Mais marca Mais",
@@ -5549,85 +5797,85 @@
               "C05"
             ],
             "suite": "unit-jvm",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "app-ios": [
           {
+            "nome": "[RF-APP-NAV-010] C07 restaurar a ordem padrão (restoreDefault)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006888042",
+            "criterios": [
+              "C07"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-010] C05 destino atual dentro de Mais: Mais aparece como atual (currentInsideMore)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006683958",
+            "criterios": [
+              "C05"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-010] C08 a ordem é de cada membro: a de um não muda a de outro (orderPerMember)",
+            "classe": "MFPNavigationTests.AppRouterTests",
+            "status": "passou",
+            "tempo": "0.006954",
+            "criterios": [
+              "C08"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
+            "nome": "[RF-APP-NAV-010] C01 reordenar: Assistente em segundo; C02 Início fixo na primeira posição (reorderKeepsHomeFirst)",
+            "classe": "MFPNavigationTests.DestinationsTests",
+            "status": "passou",
+            "tempo": "0.000406542",
+            "criterios": [
+              "C01",
+              "C02"
+            ],
+            "suite": "core",
+            "sha": "b24cc240"
+          },
+          {
             "nome": "[RF-APP-NAV-010] C03 mais de cinco destinos vão para Mais; C04 cinco ou menos sem Mais; C06 gaveta mostra todos (barWithMoreAboveFive)",
             "classe": "MFPNavigationTests.DestinationsTests",
             "status": "passou",
-            "tempo": "0.0002955",
+            "tempo": "0.000551416",
             "criterios": [
               "C03",
               "C04",
               "C06"
             ],
             "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-010] C01 reordenar: Assistente em segundo; C02 Início fixo na primeira posição (reorderKeepsHomeFirst)",
-            "classe": "MFPNavigationTests.DestinationsTests",
-            "status": "passou",
-            "tempo": "0.000232916",
-            "criterios": [
-              "C01",
-              "C02"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-010] C05 destino atual dentro de Mais: Mais aparece como atual (currentInsideMore)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006477583",
-            "criterios": [
-              "C05"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-010] C08 a ordem é de cada membro: a de um não muda a de outro (orderPerMember)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.0063895",
-            "criterios": [
-              "C08"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
-          },
-          {
-            "nome": "[RF-APP-NAV-010] C07 restaurar a ordem padrão (restoreDefault)",
-            "classe": "MFPNavigationTests.AppRouterTests",
-            "status": "passou",
-            "tempo": "0.006422083",
-            "criterios": [
-              "C07"
-            ],
-            "suite": "core",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-010] nav-personalizar",
             "classe": "[RF-APP-NAV-010] nav-personalizar",
             "status": "passou",
-            "tempo": "19.691",
+            "tempo": "12.379",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "[RF-APP-NAV-010] nav-mais-personalizar",
             "classe": "[RF-APP-NAV-010] nav-mais-personalizar",
             "status": "passou",
-            "tempo": "21.748",
+            "tempo": "10.142",
             "criterios": [],
             "suite": "maestro",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ],
         "web-app": [
@@ -5635,92 +5883,92 @@
             "nome": "RF-APP-NAV-010 Ordem configurável > [RF-APP-NAV-010] C01 reordenar: Assistente em segundo; C02 Início fixo; C08 a ordem é do membro",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.018158625",
+            "tempo": "0.06527",
             "criterios": [
               "C01",
               "C02",
               "C08"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 Ordem configurável > [RF-APP-NAV-010] C07 restaurar a ordem padrão, com confirmação",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.01301825",
+            "tempo": "0.167385959",
             "criterios": [
               "C07"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "Lacunas da navegação principal no web > [RF-APP-NAV-010] C03 mais de cinco destinos na barra: quatro e Mais; C05 destino atual dentro de Mais; C06 gaveta mostra todos",
             "classe": "tests/navegacao-principal.test.tsx",
             "status": "passou",
-            "tempo": "0.000138208",
+            "tempo": "0.000849292",
             "criterios": [
               "C03",
               "C05",
               "C06"
             ],
             "suite": "shell",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > reordenar: Assistente em segundo",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000131125",
+            "tempo": "0.001290125",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > o Início fica fixo na primeira posição",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000135333",
+            "tempo": "0.000324792",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > ordem salva com destino que não existe mais ou repetido é corrigida",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000059542",
+            "tempo": "0.000129375",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > cinco destinos ou menos: sem \"Mais\"; a gaveta lista todos",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.00032475",
+            "tempo": "0.001056417",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > sete destinos: quatro na barra + \"Mais\"; a gaveta mostra os sete",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.000098084",
+            "tempo": "0.0007055",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           },
           {
             "nome": "RF-APP-NAV-010 ordem do membro e \"Mais\" > restaurar padrão",
             "classe": "tests/destinations.test.ts",
             "status": "passou",
-            "tempo": "0.00006225",
+            "tempo": "0.000186792",
             "criterios": [],
             "suite": "web-navigation",
-            "sha": "8fde0911"
+            "sha": "b24cc240"
           }
         ]
       },
@@ -6164,17 +6412,17 @@
       },
       "visual": {
         "rotulo": "Capturas de cada tela do RF em cada plataforma",
-        "ok": 6,
-        "aviso": 2,
-        "falha": 7,
+        "ok": 12,
+        "aviso": 0,
+        "falha": 3,
         "na": 0,
         "adiado": 0
       },
       "design": {
         "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-        "ok": 8,
+        "ok": 6,
         "aviso": 0,
-        "falha": 6,
+        "falha": 8,
         "na": 0,
         "adiado": 1
       }
@@ -6185,12 +6433,12 @@
       "componente": "app-android",
       "nome": "maestro",
       "arquivo": "06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-android__maestro.xml",
-      "passou": 6,
+      "passou": 10,
       "falhou": 0,
       "pulou": 0,
-      "total": 6,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:28:29",
+      "total": 10,
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:34:55",
       "comando": "adb=${ANDROID_HOME:-$HOME/Library/Android/sdk}/platform-tools/adb; $adb ${MFP_ANDROID_DEVICE:+-s $MFP_ANDROID_DEVICE} shell pm set-app-links-user-selection --user 0 --package com.myfamilypal.app.dev true dev.my-family-pal.com || true; MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED=true maestro ${MFP_ANDROID_DEVICE:+--device $MFP_ANDROID_DEVICE} --platform android test flows/compartilhado --config config.yaml -e APP_ID=com.myfamilypal.app.dev -e PLAT=and --include-tags=and --format JUNIT --output /Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-android__maestro.xml --test-output-dir /Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-android__maestro/maestro",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6199,12 +6447,12 @@
       "componente": "app-android",
       "nome": "unit-jvm",
       "arquivo": "06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-android__unit-jvm.xml",
-      "passou": 242,
+      "passou": 245,
       "falhou": 0,
       "pulou": 0,
-      "total": 242,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:38",
+      "total": 245,
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:31:48",
       "comando": "./gradlew --console=plain :core:navigation:testDebugUnitTest :core:designsystem:testDebugUnitTest :feature:family:testDebugUnitTest",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6217,8 +6465,8 @@
       "falhou": 0,
       "pulou": 0,
       "total": 42,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:45",
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:31:50",
       "comando": "swift test --xunit-output .build/xunit.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6227,12 +6475,12 @@
       "componente": "app-ios",
       "nome": "family",
       "arquivo": "06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-ios__family.xml",
-      "passou": 83,
+      "passou": 86,
       "falhou": 0,
       "pulou": 0,
-      "total": 83,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:53",
+      "total": 86,
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:31:52",
       "comando": "swift test --xunit-output .build/xunit.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6241,12 +6489,12 @@
       "componente": "app-ios",
       "nome": "maestro",
       "arquivo": "06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-ios__maestro.xml",
-      "passou": 5,
+      "passou": 10,
       "falhou": 0,
       "pulou": 0,
-      "total": 5,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:30:52",
+      "total": 10,
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:37:13",
       "comando": "MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_CLI_ANALYSIS_NOTIFICATION_DISABLED=true maestro ${MFP_IOS_DEVICE:+--device $MFP_IOS_DEVICE} --platform ios test flows/compartilhado --config config.yaml -e APP_ID=com.myfamilypal.app.dev -e PLAT=ios --include-tags=ios --format JUNIT --output /Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-ios__maestro.xml --test-output-dir /Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/app-ios__maestro/maestro",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6255,12 +6503,12 @@
       "componente": "web-app",
       "nome": "family",
       "arquivo": "06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/web-app__family.xml",
-      "passou": 81,
+      "passou": 85,
       "falhou": 0,
       "pulou": 0,
-      "total": 81,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:36",
+      "total": 85,
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:22:49",
       "comando": "node_modules/.bin/vitest run --reporter=default --reporter=junit --outputFile.junit=/Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/web-app__family.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6273,8 +6521,8 @@
       "falhou": 0,
       "pulou": 0,
       "total": 60,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:35",
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:22:41",
       "comando": "node_modules/.bin/vitest run --reporter=default --reporter=junit --outputFile.junit=/Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/web-app__shell.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6287,8 +6535,8 @@
       "falhou": 0,
       "pulou": 0,
       "total": 28,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:37",
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:22:52",
       "comando": "node_modules/.bin/vitest run --reporter=default --reporter=junit --outputFile.junit=/Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/web-app__ui-web.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
@@ -6301,14 +6549,33 @@
       "falhou": 0,
       "pulou": 0,
       "total": 25,
-      "sha": "8fde0911",
-      "data": "2026-12-12T01:26:35",
+      "sha": "b24cc240",
+      "data": "2026-12-12T07:22:44",
       "comando": "node_modules/.bin/vitest run --reporter=default --reporter=junit --outputFile.junit=/Users/jessicatitschkoski/projects/my-family-pal/.claude/worktrees/amazing-haslett-e4617b/06-qualidade/auditorias-de-desenvolvimento/00-compartilhado/_local/testes/web-app__web-navigation.xml",
       "codigo_saida": 0,
       "maquina": "Darwin"
     }
   ],
   "capturas": [
+    {
+      "arquivo": "and-dados-atualizado-compact.png",
+      "tipo": "imagem",
+      "plataforma": "and",
+      "tela": "DadosEConexao",
+      "estado": "atualizado",
+      "rfs": [
+        "RF-APP-DADOS-002"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Fim de puxar para atualizar: a lista fica no mesmo lugar",
+      "roteiro": "dados-atualizado",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
+      "origem": "maestro"
+    },
     {
       "arquivo": "and-dados-guardado-compact.png",
       "tipo": "imagem",
@@ -6324,8 +6591,8 @@
       "descricao": "Família abre com o que está guardado, sem aviso de dado antigo",
       "roteiro": "dados-guardado",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
       "origem": "maestro"
     },
     {
@@ -6344,8 +6611,8 @@
       "descricao": "Sem conexão: banner com a hora dos dados e \"Adicionar membro\" indisponível",
       "roteiro": "dados-sem-conexao",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
       "origem": "maestro"
     },
     {
@@ -6365,8 +6632,30 @@
       "descricao": "Barra inferior no celular: cinco destinos na ordem padrão, Família ativa",
       "roteiro": "nav-barra",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "and-nav-dependente-compact.png",
+      "tipo": "imagem",
+      "plataforma": "and",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "rfs": [
+        "RF-APP-NAV-008"
+      ],
+      "criterios": [
+        "C01",
+        "C02"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "A Lia, com a conta vinculada de dependente: os mesmos cinco destinos e Família sem ações",
+      "roteiro": "nav-dependente",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
       "origem": "maestro"
     },
     {
@@ -6384,8 +6673,8 @@
       "descricao": "Entrada \"Personalizar navegação\" nas preferências do próprio perfil",
       "roteiro": "nav-mais-personalizar",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
       "origem": "maestro"
     },
     {
@@ -6403,8 +6692,48 @@
       "descricao": "Personalizar a ordem dos destinos (Início fixo, restaurar padrão)",
       "roteiro": "nav-personalizar",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "and-nav-secoes-compact.png",
+      "tipo": "imagem",
+      "plataforma": "and",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "rfs": [
+        "RF-APP-NAV-007"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Saúde com as seções Treinos, Objetivos e Medidas no topo",
+      "roteiro": "nav-secoes",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "and-nav-selo-compact.png",
+      "tipo": "imagem",
+      "plataforma": "and",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "rfs": [
+        "RF-APP-NAV-006"
+      ],
+      "criterios": [
+        "C01"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Selo \"1\" em Família pelo convite expirado da Ana, anunciado como \"Família, 1 convite falhou\"",
+      "roteiro": "nav-selo",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
       "origem": "maestro"
     },
     {
@@ -6422,8 +6751,27 @@
       "descricao": "Tela interna no celular: sem a barra de navegação",
       "roteiro": "nav-tela-interna",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:28:29",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:34:56",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "ios-dados-atualizado-compact.png",
+      "tipo": "imagem",
+      "plataforma": "ios",
+      "tela": "DadosEConexao",
+      "estado": "atualizado",
+      "rfs": [
+        "RF-APP-DADOS-002"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Fim de puxar para atualizar: a lista fica no mesmo lugar",
+      "roteiro": "dados-atualizado",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
     },
     {
@@ -6441,8 +6789,28 @@
       "descricao": "Família abre com o que está guardado, sem aviso de dado antigo",
       "roteiro": "dados-guardado",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:30:52",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "ios-dados-sem-conexao-compact.png",
+      "tipo": "imagem",
+      "plataforma": "ios",
+      "tela": "DadosEConexao",
+      "estado": "semConexao",
+      "rfs": [
+        "RF-APP-DADOS-003",
+        "RF-APP-DADOS-004"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Sem conexão: banner com a hora dos dados e \"Adicionar membro\" indisponível",
+      "roteiro": "dados-sem-conexao",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
     },
     {
@@ -6462,8 +6830,30 @@
       "descricao": "Barra inferior no celular: cinco destinos na ordem padrão, Família ativa",
       "roteiro": "nav-barra",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:30:52",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "ios-nav-dependente-compact.png",
+      "tipo": "imagem",
+      "plataforma": "ios",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "rfs": [
+        "RF-APP-NAV-008"
+      ],
+      "criterios": [
+        "C01",
+        "C02"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "A Lia, com a conta vinculada de dependente: os mesmos cinco destinos e Família sem ações",
+      "roteiro": "nav-dependente",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
     },
     {
@@ -6481,8 +6871,8 @@
       "descricao": "Entrada \"Personalizar navegação\" nas preferências do próprio perfil",
       "roteiro": "nav-mais-personalizar",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:30:52",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
     },
     {
@@ -6500,8 +6890,48 @@
       "descricao": "Personalizar a ordem dos destinos (Início fixo, restaurar padrão)",
       "roteiro": "nav-personalizar",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:30:52",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "ios-nav-secoes-compact.png",
+      "tipo": "imagem",
+      "plataforma": "ios",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "rfs": [
+        "RF-APP-NAV-007"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Saúde com as seções Treinos, Objetivos e Medidas no topo",
+      "roteiro": "nav-secoes",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
+      "origem": "maestro"
+    },
+    {
+      "arquivo": "ios-nav-selo-compact.png",
+      "tipo": "imagem",
+      "plataforma": "ios",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "rfs": [
+        "RF-APP-NAV-006"
+      ],
+      "criterios": [
+        "C01"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Selo \"1\" em Família pelo convite expirado da Ana, anunciado como \"Família, 1 convite falhou\"",
+      "roteiro": "nav-selo",
+      "dados": "app com adaptadores simulados",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
     },
     {
@@ -6519,9 +6949,28 @@
       "descricao": "Tela interna no celular: sem a barra de navegação",
       "roteiro": "nav-tela-interna",
       "dados": "app com adaptadores simulados",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:30:52",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:37:13",
       "origem": "maestro"
+    },
+    {
+      "arquivo": "web-dados-atualizado-compact.png",
+      "tipo": "imagem",
+      "plataforma": "web",
+      "tela": "DadosEConexao",
+      "estado": "atualizado",
+      "rfs": [
+        "RF-APP-DADOS-002"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Fim de puxar para atualizar: a lista fica no mesmo lugar",
+      "roteiro": "dados-atualizado",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:46",
+      "origem": "playwright"
     },
     {
       "arquivo": "web-dados-guardado-compact.png",
@@ -6537,9 +6986,9 @@
       "tema": "claro",
       "descricao": "Família abre com o que está guardado, sem aviso de dado antigo",
       "roteiro": "dados-guardado",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:24",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:30",
       "origem": "playwright"
     },
     {
@@ -6556,9 +7005,9 @@
       "tema": "claro",
       "descricao": "Família abre com o que está guardado, sem aviso de dado antigo",
       "roteiro": "dados-guardado",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:26",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:32",
       "origem": "playwright"
     },
     {
@@ -6576,9 +7025,9 @@
       "tema": "claro",
       "descricao": "Sem conexão: banner com a hora dos dados e \"Adicionar membro\" indisponível",
       "roteiro": "dados-sem-conexao",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:29",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:35",
       "origem": "playwright"
     },
     {
@@ -6597,9 +7046,31 @@
       "tema": "claro",
       "descricao": "Barra inferior no celular: cinco destinos na ordem padrão, Família ativa",
       "roteiro": "nav-barra",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:09",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:15",
+      "origem": "playwright"
+    },
+    {
+      "arquivo": "web-nav-dependente-compact.png",
+      "tipo": "imagem",
+      "plataforma": "web",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "rfs": [
+        "RF-APP-NAV-008"
+      ],
+      "criterios": [
+        "C01",
+        "C02"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "A Lia, com a conta vinculada de dependente: os mesmos cinco destinos e Família sem ações",
+      "roteiro": "nav-dependente",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:43",
       "origem": "playwright"
     },
     {
@@ -6618,9 +7089,9 @@
       "tema": "claro",
       "descricao": "Gaveta em tela larga",
       "roteiro": "nav-gaveta",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:13",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:19",
       "origem": "playwright"
     },
     {
@@ -6639,9 +7110,9 @@
       "tema": "claro",
       "descricao": "Gaveta em tela larga",
       "roteiro": "nav-gaveta",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:15",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:21",
       "origem": "playwright"
     },
     {
@@ -6658,9 +7129,9 @@
       "tema": "claro",
       "descricao": "Entrada \"Personalizar navegação\" nas preferências do próprio perfil",
       "roteiro": "nav-mais-personalizar",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:22",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:28",
       "origem": "playwright"
     },
     {
@@ -6677,9 +7148,9 @@
       "tema": "claro",
       "descricao": "Personalizar a ordem dos destinos (Início fixo, restaurar padrão)",
       "roteiro": "nav-personalizar",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:18",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:25",
       "origem": "playwright"
     },
     {
@@ -6696,9 +7167,9 @@
       "tema": "claro",
       "descricao": "Personalizar a ordem dos destinos (Início fixo, restaurar padrão)",
       "roteiro": "nav-personalizar",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:20",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:26",
       "origem": "playwright"
     },
     {
@@ -6717,9 +7188,49 @@
       "tema": "claro",
       "descricao": "Rail na largura média (foldable, tablet em retrato)",
       "roteiro": "nav-rail",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:11",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:17",
+      "origem": "playwright"
+    },
+    {
+      "arquivo": "web-nav-secoes-compact.png",
+      "tipo": "imagem",
+      "plataforma": "web",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "rfs": [
+        "RF-APP-NAV-007"
+      ],
+      "criterios": [],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Saúde com as seções Treinos, Objetivos e Medidas no topo",
+      "roteiro": "nav-secoes",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:40",
+      "origem": "playwright"
+    },
+    {
+      "arquivo": "web-nav-selo-compact.png",
+      "tipo": "imagem",
+      "plataforma": "web",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "rfs": [
+        "RF-APP-NAV-006"
+      ],
+      "criterios": [
+        "C01"
+      ],
+      "tamanho": "compact",
+      "tema": "claro",
+      "descricao": "Selo \"1\" em Família pelo convite expirado da Ana, anunciado como \"Família, 1 convite falhou\"",
+      "roteiro": "nav-selo",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:39",
       "origem": "playwright"
     },
     {
@@ -6736,9 +7247,9 @@
       "tema": "claro",
       "descricao": "Tela interna no celular: sem a barra de navegação",
       "roteiro": "nav-tela-interna",
-      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 86033)",
-      "sha": "8fde0911",
-      "capturado_em": "2026-12-12T01:26:17",
+      "dados": "adaptadores simulados · localhost:3450: servidor desta worktree (pid 11916)",
+      "sha": "b24cc240",
+      "capturado_em": "2026-12-12T07:31:23",
       "origem": "playwright"
     }
   ],
@@ -6747,8 +7258,42 @@
     "modulo": "00-compartilhado",
     "limiar": 0.95,
     "metodo": "imagens com desfoque leve; só regiões com conteúdo (fundo liso igual nas duas é ignorado); nota = 0,5 × estrutura (SSIM da luminância, alinhamento vertical) + 0,3 × layout (cobertura das áreas com conteúdo) + 0,2 × cor (histogramas RGB); divergência localizada = bloco ≥ 2% da tela com componente a mais, faltando ou fundo de outro tom",
-    "atualizado": "2026-12-12T06:31:20",
+    "atualizado": "2026-12-12T12:37:56",
     "comparacoes": [
+      {
+        "arquivo": "and-dados-atualizado-compact.png",
+        "plataforma": "and",
+        "roteiro": "dados-atualizado",
+        "tela": "DadosEConexao",
+        "estado": "atualizado",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
+        "prototipo_img": "proto-DadosEConexao-atualizado-compact-light-411x845.png",
+        "diff_img": "diff-and-dados-atualizado-compact.png",
+        "ssim": 0.861,
+        "layout": 0.9827,
+        "cor": 0.958,
+        "conteudo": 0.6238,
+        "aderencia": 0.9169,
+        "deslocamento": 0,
+        "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "faltando",
+            "area": 0.024,
+            "x": 0.66,
+            "y": 0.811,
+            "w": 0.33,
+            "h": 0.085
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:33"
+      },
       {
         "arquivo": "and-dados-guardado-compact.png",
         "plataforma": "and",
@@ -6760,28 +7305,28 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-guardado-compact-light-411x845.png",
         "diff_img": "diff-and-dados-guardado-compact.png",
-        "ssim": 0.8651,
-        "layout": 0.9826,
-        "cor": 0.9577,
+        "ssim": 0.861,
+        "layout": 0.9827,
+        "cor": 0.958,
         "conteudo": 0.6238,
-        "aderencia": 0.9189,
+        "aderencia": 0.9169,
         "deslocamento": 0,
         "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
         "barras": "cortadas",
         "regioes": [
           {
             "tipo": "faltando",
-            "area": 0.0242,
+            "area": 0.024,
             "x": 0.66,
             "y": 0.811,
             "w": 0.33,
-            "h": 0.094
+            "h": 0.085
           }
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:08",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:34",
         "excecao": "DEC-035"
       },
       {
@@ -6795,11 +7340,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-semConexao-compact-light-411x845.png",
         "diff_img": "diff-and-dados-sem-conexao-compact.png",
-        "ssim": 0.868,
+        "ssim": 0.8631,
         "layout": 0.9885,
-        "cor": 0.9984,
+        "cor": 0.9987,
         "conteudo": 0.6821,
-        "aderencia": 0.9303,
+        "aderencia": 0.9278,
         "deslocamento": 0,
         "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
         "barras": "cortadas",
@@ -6815,8 +7360,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:09",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:36",
         "excecao": "DEC-035"
       },
       {
@@ -6830,11 +7375,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-compact-light-411x845.png",
         "diff_img": "diff-and-nav-barra-compact.png",
-        "ssim": 0.3967,
-        "layout": 0.8333,
-        "cor": 0.9465,
+        "ssim": 0.3949,
+        "layout": 0.8336,
+        "cor": 0.945,
         "conteudo": 0.6907,
-        "aderencia": 0.6376,
+        "aderencia": 0.6365,
         "deslocamento": -28,
         "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
         "barras": "cortadas",
@@ -6866,9 +7411,43 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:10",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:37",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "and-nav-dependente-compact.png",
+        "plataforma": "and",
+        "roteiro": "nav-dependente",
+        "tela": "NavegacaoPrincipal",
+        "estado": "dependente",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-dependente-compact-light-411x845.png",
+        "diff_img": "diff-and-nav-dependente-compact.png",
+        "ssim": 0.6237,
+        "layout": 0.8357,
+        "cor": 0.9987,
+        "conteudo": 0.5275,
+        "aderencia": 0.7623,
+        "deslocamento": 0,
+        "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "a mais",
+            "area": 0.1798,
+            "x": 0.058,
+            "y": 0.349,
+            "w": 0.913,
+            "h": 0.208
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:38"
       },
       {
         "arquivo": "and-nav-mais-personalizar-compact.png",
@@ -6909,8 +7488,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:11",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:39",
         "excecao": "DEC-035"
       },
       {
@@ -6935,9 +7514,93 @@
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:13",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:40",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "and-nav-secoes-compact.png",
+        "plataforma": "and",
+        "roteiro": "nav-secoes",
+        "tela": "NavegacaoPrincipal",
+        "estado": "secoes",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-secoes-compact-light-411x845.png",
+        "diff_img": "diff-and-nav-secoes-compact.png",
+        "ssim": 0.6574,
+        "layout": 0.9317,
+        "cor": 0.9983,
+        "conteudo": 0.406,
+        "aderencia": 0.8079,
+        "deslocamento": -4,
+        "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "faltando",
+            "area": 0.0417,
+            "x": 0.058,
+            "y": 0.354,
+            "w": 0.913,
+            "h": 0.066
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:42"
+      },
+      {
+        "arquivo": "and-nav-selo-compact.png",
+        "plataforma": "and",
+        "roteiro": "nav-selo",
+        "tela": "NavegacaoPrincipal",
+        "estado": "selo",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-selo-compact-light-411x845.png",
+        "diff_img": "diff-and-nav-selo-compact.png",
+        "ssim": 0.3938,
+        "layout": 0.8327,
+        "cor": 0.9458,
+        "conteudo": 0.6915,
+        "aderencia": 0.6359,
+        "deslocamento": -28,
+        "aparelho": "Pixel 9 (420 dpi; emulador sdk_gphone64, barras medidas no dumpsys)",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "a mais",
+            "area": 0.0986,
+            "x": 0.058,
+            "y": 0.542,
+            "w": 0.913,
+            "h": 0.113
+          },
+          {
+            "tipo": "a mais",
+            "area": 0.0547,
+            "x": 0.058,
+            "y": 0.476,
+            "w": 0.913,
+            "h": 0.066
+          },
+          {
+            "tipo": "a mais",
+            "area": 0.0281,
+            "x": 0.058,
+            "y": 0.844,
+            "w": 0.583,
+            "h": 0.057
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:43"
       },
       {
         "arquivo": "and-nav-tela-interna-compact.png",
@@ -6970,9 +7633,34 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:14",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:44",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "ios-dados-atualizado-compact.png",
+        "plataforma": "ios",
+        "roteiro": "dados-atualizado",
+        "tela": "DadosEConexao",
+        "estado": "atualizado",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
+        "prototipo_img": "proto-DadosEConexao-atualizado-compact-light-402x778.png",
+        "diff_img": "diff-ios-dados-atualizado-compact.png",
+        "ssim": 0.9562,
+        "layout": 1,
+        "cor": 0.994,
+        "conteudo": 0.6737,
+        "aderencia": 0.9769,
+        "deslocamento": 0,
+        "aparelho": "iPhone 17 Pro / 18 Pro",
+        "barras": "cortadas",
+        "regioes": [],
+        "limiar": 0.95,
+        "status": "ok",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:45"
       },
       {
         "arquivo": "ios-dados-guardado-compact.png",
@@ -6985,19 +7673,44 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-guardado-compact-light-402x778.png",
         "diff_img": "diff-ios-dados-guardado-compact.png",
-        "ssim": 0.9598,
+        "ssim": 0.9562,
         "layout": 1,
-        "cor": 0.9952,
+        "cor": 0.994,
         "conteudo": 0.6737,
-        "aderencia": 0.9789,
+        "aderencia": 0.9769,
         "deslocamento": 0,
         "aparelho": "iPhone 17 Pro / 18 Pro",
         "barras": "cortadas",
         "regioes": [],
         "limiar": 0.95,
         "status": "ok",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:15"
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:47"
+      },
+      {
+        "arquivo": "ios-dados-sem-conexao-compact.png",
+        "plataforma": "ios",
+        "roteiro": "dados-sem-conexao",
+        "tela": "DadosEConexao",
+        "estado": "semConexao",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
+        "prototipo_img": "proto-DadosEConexao-semConexao-compact-light-402x778.png",
+        "diff_img": "diff-ios-dados-sem-conexao-compact.png",
+        "ssim": 0.7513,
+        "layout": 0.9738,
+        "cor": 0.9355,
+        "conteudo": 0.7568,
+        "aderencia": 0.8549,
+        "deslocamento": 0,
+        "aparelho": "iPhone 17 Pro / 18 Pro",
+        "barras": "cortadas",
+        "regioes": [],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:48"
       },
       {
         "arquivo": "ios-nav-barra-compact.png",
@@ -7010,11 +7723,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-compact-light-402x778.png",
         "diff_img": "diff-ios-nav-barra-compact.png",
-        "ssim": 0.3817,
+        "ssim": 0.3811,
         "layout": 0.8363,
-        "cor": 0.9084,
+        "cor": 0.9073,
         "conteudo": 0.7839,
-        "aderencia": 0.6234,
+        "aderencia": 0.6229,
         "deslocamento": -28,
         "aparelho": "iPhone 17 Pro / 18 Pro",
         "barras": "cortadas",
@@ -7046,9 +7759,43 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:17",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:49",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "ios-nav-dependente-compact.png",
+        "plataforma": "ios",
+        "roteiro": "nav-dependente",
+        "tela": "NavegacaoPrincipal",
+        "estado": "dependente",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-dependente-compact-light-402x778.png",
+        "diff_img": "diff-ios-nav-dependente-compact.png",
+        "ssim": 0.6225,
+        "layout": 0.8352,
+        "cor": 0.9963,
+        "conteudo": 0.5721,
+        "aderencia": 0.7611,
+        "deslocamento": 0,
+        "aparelho": "iPhone 17 Pro / 18 Pro",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "a mais",
+            "area": 0.1949,
+            "x": 0.06,
+            "y": 0.38,
+            "w": 0.915,
+            "h": 0.226
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:50"
       },
       {
         "arquivo": "ios-nav-mais-personalizar-compact.png",
@@ -7089,8 +7836,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:18",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:51",
         "excecao": "DEC-035"
       },
       {
@@ -7115,9 +7862,93 @@
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:19",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:52",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "ios-nav-secoes-compact.png",
+        "plataforma": "ios",
+        "roteiro": "nav-secoes",
+        "tela": "NavegacaoPrincipal",
+        "estado": "secoes",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-secoes-compact-light-402x778.png",
+        "diff_img": "diff-ios-nav-secoes-compact.png",
+        "ssim": 0.6421,
+        "layout": 0.8876,
+        "cor": 0.9975,
+        "conteudo": 0.4509,
+        "aderencia": 0.7868,
+        "deslocamento": 0,
+        "aparelho": "iPhone 17 Pro / 18 Pro",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "faltando",
+            "area": 0.1086,
+            "x": 0.06,
+            "y": 0.298,
+            "w": 0.915,
+            "h": 0.154
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:54"
+      },
+      {
+        "arquivo": "ios-nav-selo-compact.png",
+        "plataforma": "ios",
+        "roteiro": "nav-selo",
+        "tela": "NavegacaoPrincipal",
+        "estado": "selo",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-selo-compact-light-402x778.png",
+        "diff_img": "diff-ios-nav-selo-compact.png",
+        "ssim": 0.3803,
+        "layout": 0.8364,
+        "cor": 0.9083,
+        "conteudo": 0.7839,
+        "aderencia": 0.6227,
+        "deslocamento": -28,
+        "aparelho": "iPhone 17 Pro / 18 Pro",
+        "barras": "cortadas",
+        "regioes": [
+          {
+            "tipo": "a mais",
+            "area": 0.1091,
+            "x": 0.06,
+            "y": 0.591,
+            "w": 0.915,
+            "h": 0.123
+          },
+          {
+            "tipo": "a mais",
+            "area": 0.0579,
+            "x": 0.06,
+            "y": 0.509,
+            "w": 0.915,
+            "h": 0.082
+          },
+          {
+            "tipo": "a mais",
+            "area": 0.0559,
+            "x": 0.06,
+            "y": 0.828,
+            "w": 0.935,
+            "h": 0.082
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:55"
       },
       {
         "arquivo": "ios-nav-tela-interna-compact.png",
@@ -7150,9 +7981,32 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:20",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:56",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "web-dados-atualizado-compact.png",
+        "plataforma": "web",
+        "roteiro": "dados-atualizado",
+        "tela": "DadosEConexao",
+        "estado": "atualizado",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
+        "prototipo_img": "proto-DadosEConexao-atualizado-compact-light.png",
+        "diff_img": "diff-web-dados-atualizado-compact.png",
+        "ssim": 0.7241,
+        "layout": 0.9972,
+        "cor": 0.9988,
+        "conteudo": 0.6943,
+        "aderencia": 0.861,
+        "deslocamento": 8,
+        "regioes": [],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:15"
       },
       {
         "arquivo": "web-dados-guardado-compact.png",
@@ -7165,17 +8019,17 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-guardado-compact-light.png",
         "diff_img": "diff-web-dados-guardado-compact.png",
-        "ssim": 0.7261,
+        "ssim": 0.7241,
         "layout": 0.9972,
-        "cor": 0.999,
+        "cor": 0.9988,
         "conteudo": 0.6943,
-        "aderencia": 0.862,
+        "aderencia": 0.861,
         "deslocamento": 8,
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:30:54",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:16",
         "excecao": "DEC-035"
       },
       {
@@ -7189,11 +8043,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-guardado-large-light.png",
         "diff_img": "diff-web-dados-guardado-large.png",
-        "ssim": 0.5668,
-        "layout": 0.649,
-        "cor": 0.9962,
-        "conteudo": 0.3565,
-        "aderencia": 0.6773,
+        "ssim": 0.5651,
+        "layout": 0.6491,
+        "cor": 0.9952,
+        "conteudo": 0.3566,
+        "aderencia": 0.6763,
         "deslocamento": 0,
         "regioes": [
           {
@@ -7231,8 +8085,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:30:56",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:18",
         "excecao": "DEC-035"
       },
       {
@@ -7246,17 +8100,17 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/DadosEConexao/DadosEConexao.dc.html",
         "prototipo_img": "proto-DadosEConexao-semConexao-compact-light.png",
         "diff_img": "diff-web-dados-sem-conexao-compact.png",
-        "ssim": 0.7691,
+        "ssim": 0.7669,
         "layout": 0.9972,
-        "cor": 0.9992,
-        "conteudo": 0.7172,
-        "aderencia": 0.8835,
+        "cor": 0.9989,
+        "conteudo": 0.7166,
+        "aderencia": 0.8824,
         "deslocamento": 8,
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:30:57",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:19",
         "excecao": "DEC-035"
       },
       {
@@ -7270,11 +8124,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-compact-light.png",
         "diff_img": "diff-web-nav-barra-compact.png",
-        "ssim": 0.4523,
+        "ssim": 0.4506,
         "layout": 0.8497,
-        "cor": 0.9153,
+        "cor": 0.9143,
         "conteudo": 0.7443,
-        "aderencia": 0.6641,
+        "aderencia": 0.6631,
         "deslocamento": 0,
         "regioes": [
           {
@@ -7296,9 +8150,32 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:30:58",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:20",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "web-nav-dependente-compact.png",
+        "plataforma": "web",
+        "roteiro": "nav-dependente",
+        "tela": "NavegacaoPrincipal",
+        "estado": "dependente",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-dependente-compact-light.png",
+        "diff_img": "diff-web-nav-dependente-compact.png",
+        "ssim": 0.5854,
+        "layout": 0.9843,
+        "cor": 0.9993,
+        "conteudo": 0.376,
+        "aderencia": 0.7879,
+        "deslocamento": 4,
+        "regioes": [],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:21"
       },
       {
         "arquivo": "web-nav-gaveta-expanded.png",
@@ -7311,11 +8188,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-expanded-light.png",
         "diff_img": "diff-web-nav-gaveta-expanded.png",
-        "ssim": 0.4867,
+        "ssim": 0.4853,
         "layout": 0.6755,
-        "cor": 0.961,
+        "cor": 0.9604,
         "conteudo": 0.4552,
-        "aderencia": 0.6382,
+        "aderencia": 0.6374,
         "deslocamento": 0,
         "regioes": [
           {
@@ -7337,8 +8214,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:30:59",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:22",
         "excecao": "DEC-035"
       },
       {
@@ -7352,11 +8229,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-large-light.png",
         "diff_img": "diff-web-nav-gaveta-large.png",
-        "ssim": 0.5423,
-        "layout": 0.6278,
-        "cor": 0.9665,
-        "conteudo": 0.3216,
-        "aderencia": 0.6528,
+        "ssim": 0.5404,
+        "layout": 0.6279,
+        "cor": 0.9655,
+        "conteudo": 0.3217,
+        "aderencia": 0.6517,
         "deslocamento": 0,
         "regioes": [
           {
@@ -7378,8 +8255,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:00",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:23",
         "excecao": "DEC-035"
       },
       {
@@ -7411,8 +8288,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:02",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:25",
         "excecao": "DEC-035"
       },
       {
@@ -7435,8 +8312,8 @@
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:03",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:26",
         "excecao": "DEC-035"
       },
       {
@@ -7459,8 +8336,8 @@
         "regioes": [],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:04",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:27",
         "excecao": "DEC-035"
       },
       {
@@ -7474,11 +8351,11 @@
         "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
         "prototipo_img": "proto-NavegacaoPrincipal-padrao-medium-light.png",
         "diff_img": "diff-web-nav-rail-medium.png",
-        "ssim": 0.6269,
+        "ssim": 0.6251,
         "layout": 0.8321,
-        "cor": 0.9557,
+        "cor": 0.9549,
         "conteudo": 0.4925,
-        "aderencia": 0.7542,
+        "aderencia": 0.7532,
         "deslocamento": 0,
         "regioes": [
           {
@@ -7500,9 +8377,72 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:05",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:28",
         "excecao": "DEC-035"
+      },
+      {
+        "arquivo": "web-nav-secoes-compact.png",
+        "plataforma": "web",
+        "roteiro": "nav-secoes",
+        "tela": "NavegacaoPrincipal",
+        "estado": "secoes",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-secoes-compact-light.png",
+        "diff_img": "diff-web-nav-secoes-compact.png",
+        "ssim": 0.5259,
+        "layout": 1,
+        "cor": 0.9991,
+        "conteudo": 0.4133,
+        "aderencia": 0.7628,
+        "deslocamento": 0,
+        "regioes": [],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:29"
+      },
+      {
+        "arquivo": "web-nav-selo-compact.png",
+        "plataforma": "web",
+        "roteiro": "nav-selo",
+        "tela": "NavegacaoPrincipal",
+        "estado": "selo",
+        "tamanho": "compact",
+        "tema": "claro",
+        "prototipo": "05-design/telas/3-aprovado/compartilhado/NavegacaoPrincipal/NavegacaoPrincipal.dc.html",
+        "prototipo_img": "proto-NavegacaoPrincipal-selo-compact-light.png",
+        "diff_img": "diff-web-nav-selo-compact.png",
+        "ssim": 0.4523,
+        "layout": 0.8497,
+        "cor": 0.9153,
+        "conteudo": 0.7443,
+        "aderencia": 0.6641,
+        "deslocamento": 0,
+        "regioes": [
+          {
+            "tipo": "a mais",
+            "area": 0.1506,
+            "x": 0.062,
+            "y": 0.464,
+            "w": 0.923,
+            "h": 0.19
+          },
+          {
+            "tipo": "a mais",
+            "area": 0.0718,
+            "x": 0.062,
+            "y": 0.815,
+            "w": 0.923,
+            "h": 0.085
+          }
+        ],
+        "limiar": 0.95,
+        "status": "abaixo",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:30"
       },
       {
         "arquivo": "web-nav-tela-interna-compact.png",
@@ -7533,8 +8473,8 @@
         ],
         "limiar": 0.95,
         "status": "excecao",
-        "sha": "8fde0911",
-        "comparado_em": "2026-12-12T06:31:06",
+        "sha": "b24cc240",
+        "comparado_em": "2026-12-12T12:37:32",
         "excecao": "DEC-035"
       }
     ]

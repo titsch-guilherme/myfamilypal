@@ -5,10 +5,9 @@ tags:
   - and
   - ios
 ---
-# Convite da Ana expirado: Família ganha o selo "1"; volta ao Início para ver o selo na barra · tela NavegacaoPrincipal · estado selo
+# Convite da Ana expirado: Família ganha o selo "1" na barra · tela NavegacaoPrincipal · estado selo
 - runFlow: ../../subflows/entrar.yaml
 - runFlow: ../../subflows/abrir-familia.yaml
-- tapOn: "Início"
 - extendedWaitUntil:
     visible: ".*1 convite falhou.*"
     timeout: 10000
