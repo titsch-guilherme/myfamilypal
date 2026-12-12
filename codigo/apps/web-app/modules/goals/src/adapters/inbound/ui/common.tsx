@@ -178,7 +178,8 @@ export function SeriesChart(props: {
   const positions = entries.map((e) => (single || !first || span === 0 ? 0.5 : daysBetween(first.date, e.date) / span));
   // Four date ticks spread over the points (the prototypes repeat the last one when there are fewer).
   const step = Math.ceil((entries.length - 1) / 3);
-  const xIdx = single ? [0] : [0, 1, 2, 3].map((k) => Math.min(k * step, entries.length - 1));
+  // Up to 4 dates under the axis: every entry when there are at most 4 (no repeated label), else 4 spread ones.
+  const xIdx = single ? [0] : entries.length <= 4 ? entries.map((_, i) => i) : [0, 1, 2, 3].map((k) => Math.min(k * step, entries.length - 1));
   const summary = !first || !last
     ? props.title
     : single

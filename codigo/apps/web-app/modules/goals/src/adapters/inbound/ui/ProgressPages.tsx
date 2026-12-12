@@ -518,6 +518,7 @@ export function MeasurePage() {
   const suggest =
     !goal && !dismissed && history.data.items.length > 0 && measureId !== BODY_FAT ? (
       <Banner
+        className="mfp-goals-suggest"
         icon={<ChartIcon />}
         actions={
           <div style={{ display: 'flex', gap: 8 }}>
