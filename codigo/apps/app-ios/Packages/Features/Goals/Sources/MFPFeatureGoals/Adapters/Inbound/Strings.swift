@@ -70,7 +70,7 @@ enum T {
     static func goalsTypeBodyWeightHelp(_ weight: String) -> String { pick("Ex.: chegar a \(weight)", "E.g., reach \(weight)") }
     static var goalsTypeMeasurement: String { pick("Medida corporal", "Body measurement") }
     static var goalsTypeMeasurementHelp: String { pick("Cintura, braço, dobras ou gordura corporal, da lista de medidas", "Waist, arm, skinfolds or body fat, from the measurement list") }
-    static var goalsTypePerformance: String { pick("Desempenho", "Performance") }
+    static var goalsTypePerformance: String { pick("Outro", "Other") }
     static var goalsTypePerformanceHelp: String { pick("Nome e unidade livres. Ex.: nadar 1.500 m em 30 min; correr 5 km", "Any name and unit. E.g., swim 1,500 m in 30 min; run 5 km") }
     static var goalsPerformanceUnit: String { pick("Unidade", "Unit") }
     static var goalsSearchMeasure: String { pick("Buscar medida", "Search measurements") }
@@ -88,9 +88,12 @@ enum T {
     static var goalsErrorDeadlinePast: String { pick("O prazo precisa ser depois de hoje.", "The deadline must be after today.") }
     static func goalsIncreaseBy(_ value: String) -> String { pick("Aumentar \(value).", "Up \(value).") }
     static var goalsDeadline: String { pick("Prazo", "Deadline") }
+    static func goalsDaysLeft(_ count: Int) -> String { pick("faltam \(count) dias", "\(count) days left") }
+    static var goalsDaysLeftOne: String { pick("falta 1 dia", "1 day left") }
     static var goalsName: String { pick("Nome do objetivo", "Goal name") }
     static func goalsDefaultNameReach(_ value: String) -> String { pick("Chegar a \(value)", "Reach \(value)") }
-    static func goalsDefaultNameMeasure(_ measure: String, _ value: String) -> String { pick("\(measure) em \(value)", "\(measure) at \(value)") }
+    static func goalsDefaultNameMeasure(_ measure: String, _ value: String) -> String { pick("Reduzir \(measure) para \(value)", "Reduce \(measure) to \(value)") }
+    static func goalsDefaultNameMeasureIncrease(_ measure: String, _ value: String) -> String { pick("Aumentar \(measure) para \(value)", "Increase \(measure) to \(value)") }
     static func goalsPreviousEntries(_ count: Int, _ measure: String) -> String { pick("Os \(count) registros anteriores de \(measure) aparecem no histórico do objetivo.", "The \(count) earlier \(measure) entries appear in the goal's history.") }
     static var goalsCreate: String { pick("Criar objetivo", "Create goal") }
     static func goalsCreated(_ name: String) -> String { pick("Objetivo criado: \(name).", "Goal created: \(name).") }
@@ -182,6 +185,7 @@ enum T {
     static var assessmentProtocolCustom: String { pick("Escolher as medidas", "Choose measurements") }
     static func assessmentProtocolCustomHelp(_ count: Int) -> String { pick("Só as que você quiser, da lista de \(count) medidas.", "Just the ones you want, from the list of \(count) measurements.") }
     static var assessmentProtocolCustomName: String { pick("Avaliação livre", "Custom assessment") }
+    static var assessmentMeasuresLabel: String { pick("Medidas da avaliação", "Assessment measurements") }
     static var assessmentRequiredInProtocol: String { pick("Obrigatória no protocolo.", "Required in this protocol.") }
     static var assessmentSkinfold3Male: String { pick("3 dobras (homens)", "3-site skinfold (men)") }
     static var assessmentSkinfold3Female: String { pick("3 dobras (mulheres)", "3-site skinfold (women)") }

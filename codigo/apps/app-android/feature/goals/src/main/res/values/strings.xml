@@ -66,7 +66,7 @@
     <string name="goals_type_body_weight_help">E.g., reach %1$s</string>
     <string name="goals_type_measurement">Body measurement</string>
     <string name="goals_type_measurement_help">Waist, arm, skinfolds or body fat, from the measurement list</string>
-    <string name="goals_type_performance">Performance</string>
+    <string name="goals_type_performance">Other</string>
     <string name="goals_type_performance_help">Any name and unit. E.g., swim 1,500 m in 30 min; run 5 km</string>
     <string name="goals_performance_unit">Unit</string>
     <string name="goals_search_measure">Search measurements</string>
@@ -84,9 +84,12 @@
     <string name="goals_error_deadline_past">The deadline must be after today.</string>
     <string name="goals_increase_by">Up %1$s.</string>
     <string name="goals_deadline">Deadline</string>
+    <string name="goals_days_left">%1$s days left</string>
+    <string name="goals_days_left_one">1 day left</string>
     <string name="goals_name">Goal name</string>
     <string name="goals_default_name_reach">Reach %1$s</string>
-    <string name="goals_default_name_measure">%1$s at %2$s</string>
+    <string name="goals_default_name_measure">Reduce %1$s to %2$s</string>
+    <string name="goals_default_name_measure_increase">Increase %1$s to %2$s</string>
     <string name="goals_previous_entries">The %1$s earlier %2$s entries appear in the goal\'s history.</string>
     <string name="goals_create">Create goal</string>
     <string name="goals_created">Goal created: %1$s.</string>
@@ -180,6 +183,7 @@
     <string name="assessment_protocol_custom">Choose measurements</string>
     <string name="assessment_protocol_custom_help">Just the ones you want, from the list of %1$s measurements.</string>
     <string name="assessment_protocol_custom_name">Custom assessment</string>
+    <string name="assessment_measures_label">Assessment measurements</string>
     <string name="assessment_required_in_protocol">Required in this protocol.</string>
     <string name="assessment_skinfold3_male">3-site skinfold (men)</string>
     <string name="assessment_skinfold3_female">3-site skinfold (women)</string>

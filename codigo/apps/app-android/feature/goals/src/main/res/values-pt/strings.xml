@@ -66,7 +66,7 @@
     <string name="goals_type_body_weight_help">Ex.: chegar a %1$s</string>
     <string name="goals_type_measurement">Medida corporal</string>
     <string name="goals_type_measurement_help">Cintura, braço, dobras ou gordura corporal, da lista de medidas</string>
-    <string name="goals_type_performance">Desempenho</string>
+    <string name="goals_type_performance">Outro</string>
     <string name="goals_type_performance_help">Nome e unidade livres. Ex.: nadar 1.500 m em 30 min; correr 5 km</string>
     <string name="goals_performance_unit">Unidade</string>
     <string name="goals_search_measure">Buscar medida</string>
@@ -84,9 +84,12 @@
     <string name="goals_error_deadline_past">O prazo precisa ser depois de hoje.</string>
     <string name="goals_increase_by">Aumentar %1$s.</string>
     <string name="goals_deadline">Prazo</string>
+    <string name="goals_days_left">faltam %1$s dias</string>
+    <string name="goals_days_left_one">falta 1 dia</string>
     <string name="goals_name">Nome do objetivo</string>
     <string name="goals_default_name_reach">Chegar a %1$s</string>
-    <string name="goals_default_name_measure">%1$s em %2$s</string>
+    <string name="goals_default_name_measure">Reduzir %1$s para %2$s</string>
+    <string name="goals_default_name_measure_increase">Aumentar %1$s para %2$s</string>
     <string name="goals_previous_entries">Os %1$s registros anteriores de %2$s aparecem no histórico do objetivo.</string>
     <string name="goals_create">Criar objetivo</string>
     <string name="goals_created">Objetivo criado: %1$s.</string>
@@ -180,6 +183,7 @@
     <string name="assessment_protocol_custom">Escolher as medidas</string>
     <string name="assessment_protocol_custom_help">Só as que você quiser, da lista de %1$s medidas.</string>
     <string name="assessment_protocol_custom_name">Avaliação livre</string>
+    <string name="assessment_measures_label">Medidas da avaliação</string>
     <string name="assessment_required_in_protocol">Obrigatória no protocolo.</string>
     <string name="assessment_skinfold3_male">3 dobras (homens)</string>
     <string name="assessment_skinfold3_female">3 dobras (mulheres)</string>
