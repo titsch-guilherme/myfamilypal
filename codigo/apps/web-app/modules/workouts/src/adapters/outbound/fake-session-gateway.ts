@@ -53,6 +53,11 @@ export const EXERCISES: Readonly<Record<string, Meta>> = {
   'dumbbell-shrug': meta('dumbbell-shrug'),
 };
 
+/** The service's ranking of swap suggestions where the samples show one (ExecucaoTreino trocarNaHora). */
+const SWAP_RANK: Readonly<Record<string, ReadonlyArray<string>>> = {
+  'dumbbell-pullover': ['seated-cable-row', 'incline-dumbbell-press', 'cable-crossover'],
+};
+
 /** Last values of each exercise (the swap/add sheet and new sets). */
 const LAST: Readonly<Record<string, SessionSet>> = {
   'dumbbell-shrug': { reps: 12, loadKg: 20 },
@@ -414,14 +419,20 @@ export function createFakeSessionGateway(state: FakeSessionState, library: Libra
         };
       }).reverse();
     },
-    async exerciseChoices(_memberId, exerciseId, text): Promise<ReadonlyArray<ExerciseChoice>> {
+    async exerciseChoices(memberId, exerciseId, text): Promise<ReadonlyArray<ExerciseChoice>> {
       await sleep(latencyMs);
       const base = exerciseId ? EXERCISES[exerciseId] : undefined;
       const q = text.trim().toLocaleLowerCase('pt-BR');
-      const all = Object.values(EXERCISES).filter((e) => e.exerciseId !== exerciseId && (!q || e.exerciseName.toLocaleLowerCase('pt-BR').includes(q)));
+      // Exercises already in the member's session are not offered again.
+      const inSession = new Set((state.sessions.get(memberId)?.exercises ?? []).map((e) => e.exerciseId));
+      const all = Object.values(EXERCISES).filter((e) => e.exerciseId !== exerciseId && !inSession.has(e.exerciseId) && (!q || e.exerciseName.toLocaleLowerCase('pt-BR').includes(q)));
+      const ranked = SWAP_RANK[exerciseId ?? ''] ?? [];
+      const rank = (e: Meta) => (ranked.includes(e.exerciseId) ? ranked.indexOf(e.exerciseId) : ranked.length);
       const score = (e: Meta) => (base ? (e.primaryMuscles.some((m) => base.primaryMuscles.includes(m)) ? 0 : e.equipment === base.equipment ? 1 : 2) : 0);
       const list = base && !q ? all.filter((e) => score(e) < 2) : all;
-      return [...list].sort((a, b) => score(a) - score(b) || a.exerciseName.localeCompare(b.exerciseName, 'pt-BR')).map((e) => ({ exercise: e, ...(LAST[e.exerciseId] ? { last: LAST[e.exerciseId] } : {}) }));
+      return [...list]
+        .sort((a, b) => score(a) - score(b) || rank(a) - rank(b) || a.exerciseName.localeCompare(b.exerciseName, 'pt-BR'))
+        .map((e) => ({ exercise: e, ...(LAST[e.exerciseId] ? { last: LAST[e.exerciseId] } : {}) }));
     },
   };
 }
