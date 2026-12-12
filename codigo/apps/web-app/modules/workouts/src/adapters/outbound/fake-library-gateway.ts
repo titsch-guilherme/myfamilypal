@@ -538,3 +538,9 @@ export function createFakeLibraryGateway(state: FakeLibraryState, latencyMs = 0)
     },
   };
 }
+
+/** What the prototype states show typed by the person (fake adapters only): the plan name and the library search. */
+export const PROTO_TYPED: Readonly<Record<string, string>> = {
+  criarPlano: 'Empurrar, puxar e pernas',
+  lista: 'remada',
+};
