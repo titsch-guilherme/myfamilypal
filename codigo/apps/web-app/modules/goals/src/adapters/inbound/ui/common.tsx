@@ -52,10 +52,11 @@ export const nameOf = (household: Household, memberId: string): string =>
 export const overlineFor = (household: Household, member: Member, fallback: string): string =>
   member.kind === 'dependent' ? t.health.overlineMember(member.displayName) : fallback;
 
-export function HealthTopBar(props: { readonly overline: ReactNode; readonly title: ReactNode; readonly back?: string; readonly more?: (() => void) | undefined }) {
+/** `large: false`: the compact top bar the prototypes use on a dependent's goal (Progresso dependente). */
+export function HealthTopBar(props: { readonly overline: ReactNode; readonly title: ReactNode; readonly back?: string; readonly more?: (() => void) | undefined; readonly large?: boolean }) {
   return (
     <TopBar
-      large
+      large={props.large ?? true}
       className="mfp-goals-top-bar"
       overline={props.overline}
       title={props.title}

@@ -56,3 +56,4 @@
 .mfp-goals-top-bar { z-index: 30; }
 /* The result keeps the place of the step line the other AvaliacaoCorporal states show above the content. */
 .mfp-goals-result-page { margin-top: var(--mfp-space-4); }
+.mfp-goals-chips { display: flex; flex-wrap: wrap; gap: 8px; }
