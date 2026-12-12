@@ -601,12 +601,13 @@ export function ExerciseHistoryPage() {
             {t.exercises.sessions}
           </h2>
           <ul className="mfp-list mfp-list--divided" aria-label={t.exercises.sessions}>
-            {history.map((h) => (
+            {history.map((h, i) => (
               <li key={h.sessionId}>
                 <div className="mfp-list-item">
                   <span className="mfp-list-item__content">
-                    <span className="mfp-list-item__title">{h.workoutName ? dot(longDate(h.performedAt), h.workoutName) : longDate(h.performedAt)}</span>
-                    <span className="mfp-list-item__meta">{dot(pair ? `${doneSets(h.sets)} ${t.exercises.unitPerDumbbell(t.health.unitKg)}` : doneSets(h.sets), h.note ? t.health.noteRef(h.note) : null)}</span>
+                    <span className="mfp-list-item__title">{dot(longDate(h.performedAt), h.workoutName ?? t.workouts.freeWorkout)}</span>
+                    {/* The unit is said once, on the most recent session (prototype). */}
+                    <span className="mfp-list-item__meta">{dot(pair && i === 0 ? `${doneSets(h.sets)} ${t.exercises.unitPerDumbbell(t.health.unitKg)}` : doneSets(h.sets), h.note ? t.health.noteRef(h.note) : null)}</span>
                   </span>
                 </div>
               </li>
@@ -661,7 +662,8 @@ function HistoryChart(props: { readonly history: ReadonlyArray<ExerciseHistoryIt
   const name = props.metric === '1rm' ? t.exercises.metric1rm : props.metric === 'heaviest' ? t.exercises.metricHeaviest : t.exercises.metricVolume;
   const first = points[0]!;
   const lastP = points[points.length - 1]!;
-  const ticks = points.length <= 4 ? points : [0, Math.round((points.length - 1) / 3), Math.round((2 * (points.length - 1)) / 3), points.length - 1].map((i) => points[i]!);
+  // Every session gets its date under the chart up to six; more thin out to four.
+  const ticks = points.length <= 6 ? points : [0, Math.round((points.length - 1) / 3), Math.round((2 * (points.length - 1)) / 3), points.length - 1].map((i) => points[i]!);
   return (
     <div>
       <div className="bl-chart" role="img" aria-label={t.exercises.chartLabel(name, kg(first.v), shortDate(first.h.performedAt), kg(lastP.v), shortDate(lastP.h.performedAt))}>
