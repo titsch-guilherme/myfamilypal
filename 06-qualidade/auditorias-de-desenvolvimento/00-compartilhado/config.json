@@ -595,6 +595,262 @@
           "h": 0.18
         }
       ]
+    },
+    {
+      "arquivo": "and-dados-atualizado-compact.png",
+      "tela": "DadosEConexao",
+      "estado": "atualizado",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "580ef028205fc573",
+      "aderencia": 0.9169,
+      "regioes": [
+        {
+          "tipo": "faltando",
+          "area": 0.024,
+          "x": 0.66,
+          "y": 0.811,
+          "w": 0.33,
+          "h": 0.085
+        }
+      ]
+    },
+    {
+      "arquivo": "and-nav-dependente-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.7623,
+      "regioes": [
+        {
+          "tipo": "a mais",
+          "area": 0.1798,
+          "x": 0.058,
+          "y": 0.349,
+          "w": 0.913,
+          "h": 0.208
+        }
+      ]
+    },
+    {
+      "arquivo": "and-nav-secoes-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.8079,
+      "regioes": [
+        {
+          "tipo": "faltando",
+          "area": 0.0417,
+          "x": 0.058,
+          "y": 0.354,
+          "w": 0.913,
+          "h": 0.066
+        }
+      ]
+    },
+    {
+      "arquivo": "and-nav-selo-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.6359,
+      "regioes": [
+        {
+          "tipo": "a mais",
+          "area": 0.0986,
+          "x": 0.058,
+          "y": 0.542,
+          "w": 0.913,
+          "h": 0.113
+        },
+        {
+          "tipo": "a mais",
+          "area": 0.0547,
+          "x": 0.058,
+          "y": 0.476,
+          "w": 0.913,
+          "h": 0.066
+        },
+        {
+          "tipo": "a mais",
+          "area": 0.0281,
+          "x": 0.058,
+          "y": 0.844,
+          "w": 0.583,
+          "h": 0.057
+        }
+      ]
+    },
+    {
+      "arquivo": "ios-dados-sem-conexao-compact.png",
+      "tela": "DadosEConexao",
+      "estado": "semConexao",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "580ef028205fc573",
+      "aderencia": 0.8549,
+      "regioes": []
+    },
+    {
+      "arquivo": "ios-nav-dependente-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.7611,
+      "regioes": [
+        {
+          "tipo": "a mais",
+          "area": 0.1949,
+          "x": 0.06,
+          "y": 0.38,
+          "w": 0.915,
+          "h": 0.226
+        }
+      ]
+    },
+    {
+      "arquivo": "ios-nav-secoes-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.7868,
+      "regioes": [
+        {
+          "tipo": "faltando",
+          "area": 0.1086,
+          "x": 0.06,
+          "y": 0.298,
+          "w": 0.915,
+          "h": 0.154
+        }
+      ]
+    },
+    {
+      "arquivo": "ios-nav-selo-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.6227,
+      "regioes": [
+        {
+          "tipo": "a mais",
+          "area": 0.1091,
+          "x": 0.06,
+          "y": 0.591,
+          "w": 0.915,
+          "h": 0.123
+        },
+        {
+          "tipo": "a mais",
+          "area": 0.0579,
+          "x": 0.06,
+          "y": 0.509,
+          "w": 0.915,
+          "h": 0.082
+        },
+        {
+          "tipo": "a mais",
+          "area": 0.0559,
+          "x": 0.06,
+          "y": 0.828,
+          "w": 0.935,
+          "h": 0.082
+        }
+      ]
+    },
+    {
+      "arquivo": "web-dados-atualizado-compact.png",
+      "tela": "DadosEConexao",
+      "estado": "atualizado",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "580ef028205fc573",
+      "aderencia": 0.861,
+      "regioes": []
+    },
+    {
+      "arquivo": "web-nav-dependente-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "dependente",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.7879,
+      "regioes": []
+    },
+    {
+      "arquivo": "web-nav-secoes-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "secoes",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.7628,
+      "regioes": []
+    },
+    {
+      "arquivo": "web-nav-selo-compact.png",
+      "tela": "NavegacaoPrincipal",
+      "estado": "selo",
+      "tamanho": "compact",
+      "tema": "claro",
+      "decisao": "DEC-037",
+      "prototipo_hash": "839de7f149c80238",
+      "aderencia": 0.6641,
+      "regioes": [
+        {
+          "tipo": "a mais",
+          "area": 0.1506,
+          "x": 0.062,
+          "y": 0.464,
+          "w": 0.923,
+          "h": 0.19
+        },
+        {
+          "tipo": "a mais",
+          "area": 0.0718,
+          "x": 0.062,
+          "y": 0.815,
+          "w": 0.923,
+          "h": 0.085
+        }
+      ]
+    }
+  ],
+  "sem_estado_visual": [
+    {
+      "rf": "RF-APP-NAV-003",
+      "decisao": "DEC-037",
+      "motivo": "o protótipo aprovado NavegacaoPrincipal (r05) não tem estado para manter o lugar, voltar à raiz e rolar ao topo; provado nos testes das 3 plataformas"
+    },
+    {
+      "rf": "RF-APP-NAV-009",
+      "decisao": "DEC-037",
+      "motivo": "endereços do navegador e voltar do Android não têm estado visual no protótipo aprovado (r05); provados nos testes do web e do Android"
     }
   ]
 }

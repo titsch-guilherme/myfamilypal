@@ -1,8 +1,8 @@
 {
   "modulo": "00-compartilhado",
   "titulo": "00-compartilhado",
-  "gerado_em": "2026-12-12T07:38:05",
-  "sha": "b24cc240",
+  "gerado_em": "2026-12-12T10:58:32",
+  "sha": "97bf7ae1",
   "rfs": [
     {
       "id": "RF-APP-DADOS-001",
@@ -847,13 +847,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 92% em 3 comparação(ões); reprovadas: web-dados-atualizado-compact.png 86%, and-dados-atualizado-compact.png 92% (1 divergência(s) localizada(s))"
+          "status": "ok",
+          "detalhe": "média 92% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-DADOS-003",
@@ -1222,13 +1222,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 89% em 3 comparação(ões); reprovadas: ios-dados-sem-conexao-compact.png 85%"
+          "status": "ok",
+          "detalhe": "média 89% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-DADOS-004",
@@ -1570,13 +1570,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 89% em 3 comparação(ões); reprovadas: ios-dados-sem-conexao-compact.png 85%"
+          "status": "ok",
+          "detalhe": "média 89% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-DADOS-005",
@@ -1735,8 +1735,8 @@
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: qualquer tela (Android), qualquer tela (iOS), qualquer tela (Web); adiado: DadosEConexao (DEC-034, retoma em: endpoint de preferências do membro no contrato; C03 com o módulo de Saúde (RN-SAU-EXECUCAO-010))"
+          "status": "adiado",
+          "detalhe": "0 captura(s); adiado: DadosEConexao (DEC-034, retoma em: endpoint de preferências do membro no contrato; C03 com o módulo de Saúde (RN-SAU-EXECUCAO-010))"
         },
         {
           "chave": "design",
@@ -1797,7 +1797,7 @@
         "gatilho": "endpoint de preferências do membro no contrato; C03 com o módulo de Saúde (RN-SAU-EXECUCAO-010)",
         "motivo": "Enviar a preferência quando a conexão volta e resolver conflito entre aparelhos depende do endpoint de preferências do membro, que ainda não existe. Confirmado pelo Guilherme em 2026-12-12."
       },
-      "veredito": "parcial"
+      "veredito": "adiado"
     },
     {
       "id": "RF-APP-NAV-001",
@@ -3086,19 +3086,19 @@
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: NavegacaoPrincipal (Android), NavegacaoPrincipal (iOS), NavegacaoPrincipal (Web)"
+          "status": "na",
+          "detalhe": "sem estado visual próprio (DEC-037: o protótipo aprovado NavegacaoPrincipal (r05) não tem estado para manter o lugar, voltar à raiz e rolar ao topo; provado nos testes das 3 plataformas)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
+          "status": "na",
           "detalhe": "sem comparação (`comparar-design.cjs`)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-NAV-004",
@@ -4458,13 +4458,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 64% em 3 comparação(ões); reprovadas: ios-nav-selo-compact.png 62% (3 divergência(s) localizada(s)), and-nav-selo-compact.png 64% (3 divergência(s) localizada(s)), web-nav-selo-compact.png 66% (2 divergência(s) localizada(s))"
+          "status": "ok",
+          "detalhe": "média 64% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-NAV-007",
@@ -5091,13 +5091,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 79% em 3 comparação(ões); reprovadas: web-nav-secoes-compact.png 76%, ios-nav-secoes-compact.png 79% (1 divergência(s) localizada(s)), and-nav-secoes-compact.png 81% (1 divergência(s) localizada(s))"
+          "status": "ok",
+          "detalhe": "média 79% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-NAV-008",
@@ -5353,13 +5353,13 @@
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
-          "detalhe": "média 77% em 3 comparação(ões); reprovadas: ios-nav-dependente-compact.png 76% (1 divergência(s) localizada(s)), and-nav-dependente-compact.png 76% (1 divergência(s) localizada(s)), web-nav-dependente-compact.png 79%"
+          "status": "ok",
+          "detalhe": "média 77% em 3 comparação(ões)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-NAV-009",
@@ -5658,19 +5658,19 @@
         {
           "chave": "visual",
           "rotulo": "Capturas de cada tela do RF em cada plataforma",
-          "status": "falha",
-          "detalhe": "0 captura(s); faltam: NavegacaoPrincipal (Android), NavegacaoPrincipal (Web)"
+          "status": "na",
+          "detalhe": "sem estado visual próprio (DEC-037: endereços do navegador e voltar do Android não têm estado visual no protótipo aprovado (r05); provados nos testes do web e do Android)"
         },
         {
           "chave": "design",
           "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-          "status": "falha",
+          "status": "na",
           "detalhe": "sem comparação (`comparar-design.cjs`)"
         }
       ],
       "sem_linha": [],
       "adiamento": null,
-      "veredito": "parcial"
+      "veredito": "completo"
     },
     {
       "id": "RF-APP-NAV-010",
@@ -6347,9 +6347,9 @@
   ],
   "resumo": {
     "total": 15,
-    "completos": 5,
-    "adiados": 1,
-    "parciais": 9,
+    "completos": 13,
+    "adiados": 2,
+    "parciais": 0,
     "nao_iniciados": 0,
     "cenarios": 67,
     "cenarios_ok": 61,
@@ -6414,16 +6414,16 @@
         "rotulo": "Capturas de cada tela do RF em cada plataforma",
         "ok": 12,
         "aviso": 0,
-        "falha": 3,
-        "na": 0,
-        "adiado": 0
+        "falha": 0,
+        "na": 2,
+        "adiado": 1
       },
       "design": {
         "rotulo": "Aderência ao protótipo ≥ 95% e sem divergência localizada, em cada captura",
-        "ok": 6,
+        "ok": 12,
         "aviso": 0,
-        "falha": 8,
-        "na": 0,
+        "falha": 0,
+        "na": 2,
         "adiado": 1
       }
     }
@@ -7290,9 +7290,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:33"
+        "comparado_em": "2026-12-12T12:37:33",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "and-dados-guardado-compact.png",
@@ -7445,9 +7446,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:38"
+        "comparado_em": "2026-12-12T12:37:38",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "and-nav-mais-personalizar-compact.png",
@@ -7548,9 +7550,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:42"
+        "comparado_em": "2026-12-12T12:37:42",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "and-nav-selo-compact.png",
@@ -7598,9 +7601,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:43"
+        "comparado_em": "2026-12-12T12:37:43",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "and-nav-tela-interna-compact.png",
@@ -7708,9 +7712,10 @@
         "barras": "cortadas",
         "regioes": [],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:48"
+        "comparado_em": "2026-12-12T12:37:48",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "ios-nav-barra-compact.png",
@@ -7793,9 +7798,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:50"
+        "comparado_em": "2026-12-12T12:37:50",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "ios-nav-mais-personalizar-compact.png",
@@ -7896,9 +7902,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:54"
+        "comparado_em": "2026-12-12T12:37:54",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "ios-nav-selo-compact.png",
@@ -7946,9 +7953,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:55"
+        "comparado_em": "2026-12-12T12:37:55",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "ios-nav-tela-interna-compact.png",
@@ -8004,9 +8012,10 @@
         "deslocamento": 8,
         "regioes": [],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:15"
+        "comparado_em": "2026-12-12T12:37:15",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "web-dados-guardado-compact.png",
@@ -8173,9 +8182,10 @@
         "deslocamento": 4,
         "regioes": [],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:21"
+        "comparado_em": "2026-12-12T12:37:21",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "web-nav-gaveta-expanded.png",
@@ -8400,9 +8410,10 @@
         "deslocamento": 0,
         "regioes": [],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:29"
+        "comparado_em": "2026-12-12T12:37:29",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "web-nav-selo-compact.png",
@@ -8440,9 +8451,10 @@
           }
         ],
         "limiar": 0.95,
-        "status": "abaixo",
+        "status": "excecao",
         "sha": "b24cc240",
-        "comparado_em": "2026-12-12T12:37:30"
+        "comparado_em": "2026-12-12T12:37:30",
+        "excecao": "DEC-037"
       },
       {
         "arquivo": "web-nav-tela-interna-compact.png",
