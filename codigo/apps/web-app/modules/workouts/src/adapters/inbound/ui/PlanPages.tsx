@@ -112,13 +112,13 @@ export function PlanPage() {
     setDraft({ workoutId: workout.workoutId, exercises: next });
     await save.mutateAsync([workout, next]);
   };
-  const removeAt = async (index: number) => {
+  const removeAt = async (index: number, keepShown = false) => {
     if (!workout) return;
     const before = exercises;
     const gone = exercises[index];
     setOverlay(null);
     await commit(removeExercise(exercises, index));
-    if (gone) snackbar({ text: t.workouts.removed(gone.exerciseName, dayLabel), action: { label: t.common.undo, onAction: () => void commit([...before]) } });
+    if (gone) snackbar({ text: t.workouts.removed(gone.exerciseName, dayLabel), action: { label: t.common.undo, onAction: () => void commit([...before]) }, ...(keepShown ? { duration: 0 } : {}) });
   };
 
   // Opens what a prototype state shows (fake adapters only), once the data is there.
@@ -131,7 +131,8 @@ export function PlanPage() {
     if (proto === 'copiarDe') setOverlay({ kind: 'copyFrom' });
     if (proto === 'series') setOverlay({ kind: 'sets', index: 1 });
     if (proto === 'trocar') setOverlay({ kind: 'swap', index: 1 });
-    if (proto === 'removido') void removeAt(3);
+    // The prototype state keeps the snackbar on screen (fake adapters only).
+    if (proto === 'removido') void removeAt(3, true);
     if (proto === 'copiar' && plan) setOverlay({ kind: 'copy', scope: 'plan', id: plan.planId, name: plan.name });
     if (proto === 'copiado') {
       const marina = hh?.members.find((m) => m.kind === 'adult' && m.memberId !== hh.viewerMemberId);
@@ -455,7 +456,7 @@ export function PlanPage() {
           <ul className="mfp-list tp-sheet-list">
             <li>
               <button type="button" className={listItemClass(false, 'mfp-list-item--interactive')} onClick={() => setOverlay({ kind: 'copy', scope: 'plan', id: plan.planId, name: plan.name })}>
-                <ListItemContent leading={<CopyIcon className="mfp-list-item__icon" />} title={t.workouts.copyTo} />
+                <ListItemContent title={t.workouts.copyTo} />
               </button>
             </li>
             <li>
@@ -475,17 +476,17 @@ export function PlanPage() {
           <ul className="mfp-list tp-sheet-list">
             <li>
               <Link to={withParams(`${ROOT}/${workout.workoutId}/edit`, keep)} className={listItemClass(false, 'mfp-list-item--interactive')}>
-                <ListItemContent leading={<EditIcon className="mfp-list-item__icon" />} title={t.workouts.editWorkout} />
+                <ListItemContent title={t.workouts.editWorkout} />
               </Link>
             </li>
             <li>
               <button type="button" className={listItemClass(false, 'mfp-list-item--interactive')} onClick={() => setOverlay({ kind: 'copy', scope: 'workout', id: workout.workoutId, name: workout.name })}>
-                <ListItemContent leading={<CopyIcon className="mfp-list-item__icon" />} title={t.workouts.copyTo} />
+                <ListItemContent title={t.workouts.copyTo} />
               </button>
             </li>
             <li>
               <button type="button" className={listItemClass(false, 'mfp-list-item--interactive tp-danger')} onClick={() => setOverlay({ kind: 'deleteWorkout' })}>
-                <ListItemContent leading={<TrashIcon className="mfp-list-item__icon" />} title={t.workouts.deleteWorkout} />
+                <ListItemContent title={t.workouts.deleteWorkout} />
               </button>
             </li>
           </ul>
