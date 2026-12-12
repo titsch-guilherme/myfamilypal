@@ -24,8 +24,13 @@ export const logType = (l: LogType): string => logTypeName(l, locale() as 'pt-BR
 
 /** "Costas · bíceps · halter único": the first two muscles and the equipment of a list row. */
 export function exerciseMeta(e: ExerciseSummary): string {
-  const muscles = [...new Set([...e.primaryMuscles, ...(e.secondaryMuscles ?? [])])].slice(0, 2).map((m, i) => (i === 0 ? muscle(m) : lowerFirst(muscle(m))));
-  return dot(...muscles, lowerFirst(equipment(e.equipment)));
+  const secondary = (e.secondaryMuscles ?? []).filter((m) => !e.primaryMuscles.includes(m));
+  return dot(e.primaryMuscles.map((m, i) => (i === 0 ? muscle(m) : lowerFirst(muscle(m)))).join(', '), secondary.map((m) => lowerFirst(muscle(m))).join(', ') || null, lowerFirst(equipment(e.equipment)));
+}
+
+/** "Quadríceps, glúteos · halter único": the primary muscles and the equipment (the swap sheet of the plan). */
+export function exerciseMetaShort(e: ExerciseSummary): string {
+  return dot(e.primaryMuscles.map((m, i) => (i === 0 ? muscle(m) : lowerFirst(muscle(m)))).join(', '), lowerFirst(equipment(e.equipment)));
 }
 
 /** "1 h 02", "1 h", "58 min". */

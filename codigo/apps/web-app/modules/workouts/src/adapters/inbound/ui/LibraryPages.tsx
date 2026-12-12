@@ -7,7 +7,7 @@ import { routes, uiLocale } from '@mfp/web-navigation';
 import { useQuery } from '@tanstack/react-query';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router';
-import { useLibraryUseCases, useProtoState } from '../../../di/workouts-dependencies.tsx';
+import { useLibraryUseCases, useProtoState, useProtoTyped } from '../../../di/workouts-dependencies.tsx';
 import { EQUIPMENT_FILTERS, MUSCLE_FILTERS, equipmentOfFilter, matchesFilters, musclesOfFilter, type EquipmentFilterId, type MuscleFilterId } from '../../../domain/exercises.ts';
 import { swapExercise, workoutInput } from '../../../domain/plan.ts';
 import { EQUIPMENT, MUSCLES, type DoneSet, type Equipment, type Exercise, type ExerciseHistoryItem, type ExerciseSummary, type LogType, type Muscle, type PersonalRecord, type RecordKind } from '../../../domain/workouts.ts';
@@ -70,9 +70,10 @@ export function LibraryPage() {
   const navigate = useNavigate();
   const ctx = useContext_();
   const memberId = member?.memberId ?? '';
-  const text = params.get('q') ?? (proto === 'vazio' ? 'subida no caixote com mochila' : '');
+  const typed = useProtoTyped();
+  const text = params.get('q') ?? typed;
   const equipFilter = (params.get('equip') ?? (proto === 'filtro' ? 'dumbbells' : null)) as EquipmentFilterId | null;
-  const [picked, setPicked] = useState<string[]>(() => (proto === 'lista' || proto === 'filtro' ? ['one-arm-dumbbell-row', 'dumbbell-pullover'] : []));
+  const [picked, setPicked] = useState<string[]>(() => (proto === 'lista' ? ['one-arm-dumbbell-row', 'barbell-bent-over-row'] : proto === 'filtro' ? ['one-arm-dumbbell-row', 'dumbbell-pullover'] : []));
   const [swapPick, setSwapPick] = useState<string | null>(null);
   const workout = useQuery({ queryKey: keys.workout(ctx.swap?.workoutId ?? ''), queryFn: ({ signal }) => uc.getWorkout(ctx.swap!.workoutId, { signal }), enabled: !!ctx.swap });
   const swapping = ctx.swap && workout.data ? workout.data.exercises[ctx.swap.index] : undefined;
@@ -187,7 +188,7 @@ export function LibraryPage() {
           {t.exercises.sameMuscles(list(source.data.primaryMuscles.map((m) => lowerFirst(muscle(m)))))}
         </p>
       ) : null}
-      {recent.length ? (
+      {recent.length || (!ctx.swap && text && shown[0]?.lastUsedAt) ? (
         <p className="mfp-text-overline mfp-text-secondary" style={{ margin: 0 }}>
           {t.exercises.recent}
         </p>
@@ -212,7 +213,8 @@ export function LibraryPage() {
             <li key={e.exerciseId}>
               <div className="mfp-list-item">
                 <span className="mfp-list-item__leading">
-                  <ExerciseArt equipment={e.equipment} className="bl-art" />
+                  {/* The library rows carry the generic exercise art (no illustration in the catalog yet), as the prototype. */}
+                  <ExerciseArt equipment="dumbbell_pair" className="bl-art" />
                 </span>
                 {ctx.swap ? (
                   <label className="mfp-list-item__content bl-pick" htmlFor={`bl-swap-${e.exerciseId}`} style={{ cursor: 'pointer' }}>

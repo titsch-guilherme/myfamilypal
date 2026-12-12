@@ -216,8 +216,8 @@ export function createFakeLibraryState(variant: string | null = null, locale: Lo
   const used = new Map<string, string>([
     ['one-arm-dumbbell-row', dec(7, 8)],
     ['dumbbell-pullover', dec(7, 7)],
-    ['seated-cable-row', nov(29, 8)],
-    ['barbell-bent-over-row', nov(29, 7)],
+    ['barbell-bent-over-row', nov(29, 8)],
+    ['seated-cable-row', nov(29, 7)],
     ['fx-remada-invertida', nov(25)],
     ['walking-lunge', nov(30)],
     ['fx-subida-caixote', nov(30, 6)],
@@ -543,4 +543,5 @@ export function createFakeLibraryGateway(state: FakeLibraryState, latencyMs = 0)
 export const PROTO_TYPED: Readonly<Record<string, string>> = {
   criarPlano: 'Empurrar, puxar e pernas',
   lista: 'remada',
+  vazio: 'subida no caixote com mochila',
 };
