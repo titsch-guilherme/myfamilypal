@@ -1,6 +1,6 @@
 {
   "modulo": "03-saude-e-exercicios",
-  "atualizado": "2026-12-12T10:45:41",
+  "atualizado": "2026-12-12T10:47:12",
   "itens": {
     "MOD:03-saude-e-exercicios": {
       "tipo": "MOD",
@@ -1524,14 +1524,22 @@
           "decisao": "aprovado",
           "feedback": "",
           "hash": "4185dd2309e1a19e"
+        },
+        {
+          "rodada": "2026-12-12-r10",
+          "data": "2026-12-12",
+          "revisor": "Guilherme",
+          "decisao": "aprovado",
+          "feedback": "",
+          "hash": "0113a7f7dfb832d0"
         }
       ],
       "decisao": "aprovado",
-      "rodada": "2026-12-10-r03",
-      "data": "2026-12-10",
+      "rodada": "2026-12-12-r10",
+      "data": "2026-12-12",
       "revisor": "Guilherme",
       "feedback": "",
-      "hash": "4185dd2309e1a19e"
+      "hash": "0113a7f7dfb832d0"
     },
     "RF:RF-SAU-OBJETIVO-003": {
       "tipo": "RF",
@@ -1587,14 +1595,22 @@
           "decisao": "aprovado",
           "feedback": "",
           "hash": "c32451a732ec2803"
+        },
+        {
+          "rodada": "2026-12-12-r10",
+          "data": "2026-12-12",
+          "revisor": "Guilherme",
+          "decisao": "aprovado",
+          "feedback": "",
+          "hash": "9a5aa5e62f94625c"
         }
       ],
       "decisao": "aprovado",
-      "rodada": "2026-12-09-r02",
-      "data": "2026-12-10",
+      "rodada": "2026-12-12-r10",
+      "data": "2026-12-12",
       "revisor": "Guilherme",
       "feedback": "",
-      "hash": "c32451a732ec2803"
+      "hash": "9a5aa5e62f94625c"
     },
     "RF:RF-SAU-OBJETIVO-006": {
       "tipo": "RF",
@@ -1666,14 +1682,22 @@
           "decisao": "aprovado",
           "feedback": "",
           "hash": "a841dcf5ce5b2e10"
+        },
+        {
+          "rodada": "2026-12-12-r10",
+          "data": "2026-12-12",
+          "revisor": "Guilherme",
+          "decisao": "aprovado",
+          "feedback": "",
+          "hash": "0d9e8e14df3c9069"
         }
       ],
       "decisao": "aprovado",
-      "rodada": "2026-12-10-r03",
-      "data": "2026-12-10",
+      "rodada": "2026-12-12-r10",
+      "data": "2026-12-12",
       "revisor": "Guilherme",
       "feedback": "",
-      "hash": "a841dcf5ce5b2e10"
+      "hash": "0d9e8e14df3c9069"
     },
     "RF:RF-SAU-PROGRESSO-001": {
       "tipo": "RF",
@@ -2638,19 +2662,27 @@
           "decisao": "aprovado",
           "feedback": "",
           "hash": "0813a0dfbe180500"
+        },
+        {
+          "rodada": "2026-12-12-r10",
+          "data": "2026-12-12",
+          "revisor": "Guilherme",
+          "decisao": "aprovado",
+          "feedback": "",
+          "hash": "2a69dbac2e114189"
         }
       ],
       "decisao": "aprovado",
-      "rodada": "2026-12-12-r09",
+      "rodada": "2026-12-12-r10",
       "data": "2026-12-12",
       "revisor": "Guilherme",
       "feedback": "",
-      "hash": "0813a0dfbe180500",
+      "hash": "2a69dbac2e114189",
       "rfs_hash": {
         "RF-SAU-OBJETIVO-001": "060df55050e770a8",
-        "RF-SAU-OBJETIVO-002": "4185dd2309e1a19e",
+        "RF-SAU-OBJETIVO-002": "0113a7f7dfb832d0",
         "RF-SAU-OBJETIVO-004": "500c5e86e69e2ae5",
-        "RF-SAU-OBJETIVO-005": "c32451a732ec2803",
+        "RF-SAU-OBJETIVO-005": "9a5aa5e62f94625c",
         "RF-SAU-OBJETIVO-006": "0a700181987496be",
         "RF-SAU-OBJETIVO-007": "9f5f041b707d6dd0"
       }
@@ -2735,14 +2767,22 @@
           "decisao": "aprovado",
           "feedback": "",
           "hash": "57204a10de86e0de"
+        },
+        {
+          "rodada": "2026-12-12-r10",
+          "data": "2026-12-12",
+          "revisor": "Guilherme",
+          "decisao": "aprovado",
+          "feedback": "",
+          "hash": "fe381c381a2bf863"
         }
       ],
       "decisao": "aprovado",
-      "rodada": "2026-12-12-r09",
+      "rodada": "2026-12-12-r10",
       "data": "2026-12-12",
       "revisor": "Guilherme",
       "feedback": "",
-      "hash": "57204a10de86e0de"
+      "hash": "fe381c381a2bf863"
     }
   },
   "rodadas": [
@@ -2859,6 +2899,20 @@
         "em": "2026-12-12T10:45:41",
         "confirmado_por": "Guilherme, thread Projeto para criar app de gestão familiar, 2026-12-12 14:56 UTC (\"todos aprovados\")"
       }
+    },
+    {
+      "rodada": "2026-12-12-r10",
+      "gerada_em": "2026-12-12T10:46:59",
+      "itens": 123,
+      "registrada_em": "2026-12-12T10:47:12",
+      "revisor": "Guilherme",
+      "aprovados": 5,
+      "rejeitados": 0,
+      "pendentes": 0,
+      "propagado": {
+        "em": "2026-12-12T10:47:12",
+        "confirmado_por": "Guilherme, thread Projeto para criar app de gestão familiar, 2026-12-12 14:56 UTC (\"todos aprovados\", DEC-037)"
+      }
     }
   ],
   "auditorias": [
@@ -2924,7 +2978,7 @@
     },
     {
       "data": "2026-12-12",
-      "gerado_em": "2026-12-12T06:57:50",
+      "gerado_em": "2026-12-12T10:47:12",
       "total_rf": 47,
       "prontos": 47,
       "percentual": 100.0,
@@ -2935,7 +2989,7 @@
         "PQ": 6,
         "RF": 47,
         "CAP": 5,
-        "ART": 2,
+        "ART": 3,
         "TELA": 7,
         "FLUXO": 2,
         "COMP": 25,
