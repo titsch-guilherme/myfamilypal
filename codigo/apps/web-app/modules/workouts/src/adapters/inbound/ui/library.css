@@ -110,3 +110,5 @@
 .tp-sets-sheet > .mfp-set-table { margin-inline: calc(-1 * var(--mfp-space-5)); }
 .tp-swap-list .mfp-list-item { padding-block: 8px; min-height: 0; }
 .bl-form .mfp-chip__check { display: none; }
+/* The swap sheet rows draw a smaller art (44 px), as the prototype. */
+.tp-ex__art--sm { width: 44px; height: 44px; margin-block: 2px; }

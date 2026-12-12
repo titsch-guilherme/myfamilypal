@@ -146,11 +146,15 @@ export function searchLibrary<T extends SearchableExercise>(all: ReadonlyArray<T
   const key = (e: T): Array<number | string> => {
     const used = e.lastUsedAt ? -Date.parse(e.lastUsedAt) : Number.POSITIVE_INFINITY;
     // Inside a tier, the closer primary muscles first (Jaccard: Agachamento goblet before Levantamento terra for Leg press).
-    const overlap = (x: ExerciseSummary, y: ExerciseSummary) => {
-      const all = new Set([...x.primaryMuscles, ...y.primaryMuscles]);
-      return all.size ? x.primaryMuscles.filter((m) => y.primaryMuscles.includes(m)).length / all.size : 0;
+    // Then the closer secondary muscles too (Remada baixa no cabo before Barra fixa for Remada curvada).
+    const jaccard = (a: ReadonlyArray<string>, b: ReadonlyArray<string>) => {
+      const all = new Set([...a, ...b]);
+      return all.size ? a.filter((m) => b.includes(m)).length / all.size : 0;
     };
-    const swap = source ? [similarityTier(e, source), e.equipment === source.equipment ? 0 : 1, -overlap(e, source)] : [];
+    const muscles = (x: ExerciseSummary) => [...new Set([...x.primaryMuscles, ...(x.secondaryMuscles ?? [])])];
+    const swap = source
+      ? [similarityTier(e, source), -jaccard(e.primaryMuscles, source.primaryMuscles), -jaccard(muscles(e), muscles(source)), e.equipment === source.equipment ? 0 : 1]
+      : [];
     // A swap ranks by closeness only (RN-SAU-TREINO-014), then by name; the plain search puts the member's recent ones first.
     return source ? [...swap, isExact(e, query.text) ? 0 : 1] : [isExact(e, query.text) ? 0 : 1, e.lastUsedAt ? 0 : 1, used];
   };
